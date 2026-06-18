@@ -1,0 +1,8 @@
+-keep,allowobfuscation,allowshrinking class com.ora.health.ui.calendar.CalendarViewModel
+-keep,allowobfuscation,allowshrinking class com.ora.health.ui.calendar.CalendarViewModel
+-keep,allowobfuscation,allowshrinking class com.ora.health.ui.insights.InsightsViewModel
+-keep,allowobfuscation,allowshrinking class com.ora.health.ui.insights.InsightsViewModel
+-keep,allowobfuscation,allowshrinking class com.ora.health.ui.log.LogViewModel
+-keep,allowobfuscation,allowshrinking class com.ora.health.ui.log.LogViewModel
+-keep,allowobfuscation,allowshrinking class com.ora.health.ui.onboarding.OnboardingViewModel
+-keep,allowobfuscation,allowshrinking class com.ora.health.ui.onboarding.OnboardingViewModel

@@ -1,0 +1,1 @@
+-keep,allowobfuscation,allowshrinking class com.ora.health.ui.calendar.CalendarViewModel

@@ -1,0 +1,34 @@
+[
+    {
+        "merged": "com.ora.health.app-debug-81:/mipmap-anydpi-v26_ic_launcher.xml.flat",
+        "source": "com.ora.health.app-main-83:/mipmap-anydpi-v26/ic_launcher.xml"
+    },
+    {
+        "merged": "com.ora.health.app-debug-81:/drawable_ic_notification.xml.flat",
+        "source": "com.ora.health.app-main-83:/drawable/ic_notification.xml"
+    },
+    {
+        "merged": "com.ora.health.app-debug-81:/drawable_ic_launcher_foreground.xml.flat",
+        "source": "com.ora.health.app-main-83:/drawable/ic_launcher_foreground.xml"
+    },
+    {
+        "merged": "com.ora.health.app-debug-81:/xml_ora_widget_info.xml.flat",
+        "source": "com.ora.health.app-main-83:/xml/ora_widget_info.xml"
+    },
+    {
+        "merged": "com.ora.health.app-debug-81:/drawable_ic_launcher_background.xml.flat",
+        "source": "com.ora.health.app-main-83:/drawable/ic_launcher_background.xml"
+    },
+    {
+        "merged": "com.ora.health.app-debug-81:/xml_data_extraction_rules.xml.flat",
+        "source": "com.ora.health.app-main-83:/xml/data_extraction_rules.xml"
+    },
+    {
+        "merged": "com.ora.health.app-debug-81:/mipmap-anydpi-v26_ic_launcher_round.xml.flat",
+        "source": "com.ora.health.app-main-83:/mipmap-anydpi-v26/ic_launcher_round.xml"
+    },
+    {
+        "merged": "com.ora.health.app-debug-81:/xml_file_paths.xml.flat",
+        "source": "com.ora.health.app-main-83:/xml/file_paths.xml"
+    }
+]

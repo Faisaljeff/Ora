@@ -1,0 +1,34 @@
+1<?xml version="1.0" encoding="utf-8"?>
+2<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+3    package="com.ora.health.test" >
+4
+5    <uses-sdk
+5-->D:\Women's App\Ora\app\build\intermediates\tmp\manifest\androidTest\debug\tempFile1ProcessTestManifest6892971490830551503.xml:5:5-74
+6        android:minSdkVersion="26"
+6-->D:\Women's App\Ora\app\build\intermediates\tmp\manifest\androidTest\debug\tempFile1ProcessTestManifest6892971490830551503.xml:5:15-41
+7        android:targetSdkVersion="35" />
+7-->D:\Women's App\Ora\app\build\intermediates\tmp\manifest\androidTest\debug\tempFile1ProcessTestManifest6892971490830551503.xml:5:42-71
+8
+9    <instrumentation
+9-->D:\Women's App\Ora\app\build\intermediates\tmp\manifest\androidTest\debug\tempFile1ProcessTestManifest6892971490830551503.xml:11:5-15:64
+10        android:name="android.test.InstrumentationTestRunner"
+10-->D:\Women's App\Ora\app\build\intermediates\tmp\manifest\androidTest\debug\tempFile1ProcessTestManifest6892971490830551503.xml:11:22-75
+11        android:functionalTest="false"
+11-->D:\Women's App\Ora\app\build\intermediates\tmp\manifest\androidTest\debug\tempFile1ProcessTestManifest6892971490830551503.xml:14:22-52
+12        android:handleProfiling="false"
+12-->D:\Women's App\Ora\app\build\intermediates\tmp\manifest\androidTest\debug\tempFile1ProcessTestManifest6892971490830551503.xml:13:22-53
+13        android:label="Tests for com.ora.health"
+13-->D:\Women's App\Ora\app\build\intermediates\tmp\manifest\androidTest\debug\tempFile1ProcessTestManifest6892971490830551503.xml:15:22-62
+14        android:targetPackage="com.ora.health" />
+14-->D:\Women's App\Ora\app\build\intermediates\tmp\manifest\androidTest\debug\tempFile1ProcessTestManifest6892971490830551503.xml:12:22-60
+15
+16    <application
+16-->D:\Women's App\Ora\app\build\intermediates\tmp\manifest\androidTest\debug\tempFile1ProcessTestManifest6892971490830551503.xml:7:5-9:19
+17        android:debuggable="true"
+18        android:extractNativeLibs="false" >
+19        <uses-library android:name="android.test.runner" />
+19-->D:\Women's App\Ora\app\build\intermediates\tmp\manifest\androidTest\debug\tempFile1ProcessTestManifest6892971490830551503.xml:8:9-60
+19-->D:\Women's App\Ora\app\build\intermediates\tmp\manifest\androidTest\debug\tempFile1ProcessTestManifest6892971490830551503.xml:8:23-57
+20    </application>
+21
+22</manifest>

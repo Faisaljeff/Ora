@@ -1,0 +1,489 @@
+1<?xml version="1.0" encoding="utf-8"?>
+2<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+3    package="com.ora.health"
+4    android:versionCode="1"
+5    android:versionName="1.0.0" >
+6
+7    <uses-sdk
+8        android:minSdkVersion="26"
+9        android:targetSdkVersion="35" />
+10
+11    <uses-permission android:name="android.permission.INTERNET" />
+11-->D:\Women's App\Ora\app\src\main\AndroidManifest.xml:4:5-67
+11-->D:\Women's App\Ora\app\src\main\AndroidManifest.xml:4:22-64
+12    <uses-permission android:name="android.permission.USE_BIOMETRIC" />
+12-->D:\Women's App\Ora\app\src\main\AndroidManifest.xml:5:5-72
+12-->D:\Women's App\Ora\app\src\main\AndroidManifest.xml:5:22-69
+13    <uses-permission android:name="android.permission.USE_FINGERPRINT" />
+13-->D:\Women's App\Ora\app\src\main\AndroidManifest.xml:6:5-74
+13-->D:\Women's App\Ora\app\src\main\AndroidManifest.xml:6:22-71
+14    <!-- Required on API 33+ to post notifications -->
+15    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+15-->D:\Women's App\Ora\app\src\main\AndroidManifest.xml:8:5-77
+15-->D:\Women's App\Ora\app\src\main\AndroidManifest.xml:8:22-74
+16    <uses-permission android:name="android.permission.WAKE_LOCK" />
+16-->[androidx.work:work-runtime:2.10.0] C:\Users\faisa\.gradle\caches\8.9\transforms\3bf06bc4c1bd36b84e10dd92e31d7b44\transformed\work-runtime-2.10.0\AndroidManifest.xml:23:5-68
+16-->[androidx.work:work-runtime:2.10.0] C:\Users\faisa\.gradle\caches\8.9\transforms\3bf06bc4c1bd36b84e10dd92e31d7b44\transformed\work-runtime-2.10.0\AndroidManifest.xml:23:22-65
+17    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+17-->[androidx.work:work-runtime:2.10.0] C:\Users\faisa\.gradle\caches\8.9\transforms\3bf06bc4c1bd36b84e10dd92e31d7b44\transformed\work-runtime-2.10.0\AndroidManifest.xml:24:5-79
+17-->[androidx.work:work-runtime:2.10.0] C:\Users\faisa\.gradle\caches\8.9\transforms\3bf06bc4c1bd36b84e10dd92e31d7b44\transformed\work-runtime-2.10.0\AndroidManifest.xml:24:22-76
+18    <uses-permission android:name="android.permission.RECEIVE_BOOT_COMPLETED" />
+18-->[androidx.work:work-runtime:2.10.0] C:\Users\faisa\.gradle\caches\8.9\transforms\3bf06bc4c1bd36b84e10dd92e31d7b44\transformed\work-runtime-2.10.0\AndroidManifest.xml:25:5-81
+18-->[androidx.work:work-runtime:2.10.0] C:\Users\faisa\.gradle\caches\8.9\transforms\3bf06bc4c1bd36b84e10dd92e31d7b44\transformed\work-runtime-2.10.0\AndroidManifest.xml:25:22-78
+19    <uses-permission android:name="android.permission.FOREGROUND_SERVICE" />
+19-->[androidx.work:work-runtime:2.10.0] C:\Users\faisa\.gradle\caches\8.9\transforms\3bf06bc4c1bd36b84e10dd92e31d7b44\transformed\work-runtime-2.10.0\AndroidManifest.xml:26:5-77
+19-->[androidx.work:work-runtime:2.10.0] C:\Users\faisa\.gradle\caches\8.9\transforms\3bf06bc4c1bd36b84e10dd92e31d7b44\transformed\work-runtime-2.10.0\AndroidManifest.xml:26:22-74
+20
+21    <permission
+21-->[androidx.core:core:1.15.0] C:\Users\faisa\.gradle\caches\8.9\transforms\453af01b435a16401c32221f0fa4624a\transformed\core-1.15.0\AndroidManifest.xml:22:5-24:47
+22        android:name="com.ora.health.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+22-->[androidx.core:core:1.15.0] C:\Users\faisa\.gradle\caches\8.9\transforms\453af01b435a16401c32221f0fa4624a\transformed\core-1.15.0\AndroidManifest.xml:23:9-81
+23        android:protectionLevel="signature" />
+23-->[androidx.core:core:1.15.0] C:\Users\faisa\.gradle\caches\8.9\transforms\453af01b435a16401c32221f0fa4624a\transformed\core-1.15.0\AndroidManifest.xml:24:9-44
+24
+25    <uses-permission android:name="com.ora.health.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION" />
+25-->[androidx.core:core:1.15.0] C:\Users\faisa\.gradle\caches\8.9\transforms\453af01b435a16401c32221f0fa4624a\transformed\core-1.15.0\AndroidManifest.xml:26:5-97
+25-->[androidx.core:core:1.15.0] C:\Users\faisa\.gradle\caches\8.9\transforms\453af01b435a16401c32221f0fa4624a\transformed\core-1.15.0\AndroidManifest.xml:26:22-94
+26
+27    <application
+27-->D:\Women's App\Ora\app\src\main\AndroidManifest.xml:10:5-67:19
+28        android:name="com.ora.health.OraApplication"
+28-->D:\Women's App\Ora\app\src\main\AndroidManifest.xml:11:9-39
+29        android:allowBackup="false"
+29-->D:\Women's App\Ora\app\src\main\AndroidManifest.xml:12:9-36
+30        android:appComponentFactory="androidx.core.app.CoreComponentFactory"
+30-->[androidx.core:core:1.15.0] C:\Users\faisa\.gradle\caches\8.9\transforms\453af01b435a16401c32221f0fa4624a\transformed\core-1.15.0\AndroidManifest.xml:28:18-86
+31        android:dataExtractionRules="@xml/data_extraction_rules"
+31-->D:\Women's App\Ora\app\src\main\AndroidManifest.xml:13:9-65
+32        android:debuggable="true"
+33        android:extractNativeLibs="false"
+34        android:fullBackupContent="false"
+34-->D:\Women's App\Ora\app\src\main\AndroidManifest.xml:14:9-42
+35        android:icon="@mipmap/ic_launcher"
+35-->D:\Women's App\Ora\app\src\main\AndroidManifest.xml:15:9-43
+36        android:label="@string/app_name"
+36-->D:\Women's App\Ora\app\src\main\AndroidManifest.xml:16:9-41
+37        android:roundIcon="@mipmap/ic_launcher_round"
+37-->D:\Women's App\Ora\app\src\main\AndroidManifest.xml:17:9-54
+38        android:supportsRtl="true"
+38-->D:\Women's App\Ora\app\src\main\AndroidManifest.xml:18:9-35
+39        android:theme="@style/Theme.Ora" >
+39-->D:\Women's App\Ora\app\src\main\AndroidManifest.xml:19:9-41
+40        <activity
+40-->D:\Women's App\Ora\app\src\main\AndroidManifest.xml:21:9-29:20
+41            android:name="com.ora.health.MainActivity"
+41-->D:\Women's App\Ora\app\src\main\AndroidManifest.xml:22:13-41
+42            android:exported="true"
+42-->D:\Women's App\Ora\app\src\main\AndroidManifest.xml:23:13-36
+43            android:windowSoftInputMode="adjustResize" >
+43-->D:\Women's App\Ora\app\src\main\AndroidManifest.xml:24:13-55
+44            <intent-filter>
+44-->D:\Women's App\Ora\app\src\main\AndroidManifest.xml:25:13-28:29
+45                <action android:name="android.intent.action.MAIN" />
+45-->D:\Women's App\Ora\app\src\main\AndroidManifest.xml:26:17-69
+45-->D:\Women's App\Ora\app\src\main\AndroidManifest.xml:26:25-66
+46
+47                <category android:name="android.intent.category.LAUNCHER" />
+47-->D:\Women's App\Ora\app\src\main\AndroidManifest.xml:27:17-77
+47-->D:\Women's App\Ora\app\src\main\AndroidManifest.xml:27:27-74
+48            </intent-filter>
+49        </activity>
+50
+51        <!-- WorkManager initialiser — uses default initialisation -->
+52        <provider
+53            android:name="androidx.startup.InitializationProvider"
+53-->D:\Women's App\Ora\app\src\main\AndroidManifest.xml:33:13-67
+54            android:authorities="com.ora.health.androidx-startup"
+54-->D:\Women's App\Ora\app\src\main\AndroidManifest.xml:34:13-68
+55            android:exported="false" >
+55-->D:\Women's App\Ora\app\src\main\AndroidManifest.xml:35:13-37
+56            <meta-data
+56-->D:\Women's App\Ora\app\src\main\AndroidManifest.xml:38:13-40:52
+57                android:name="androidx.work.WorkManagerInitializer"
+57-->D:\Women's App\Ora\app\src\main\AndroidManifest.xml:39:17-68
+58                android:value="androidx.startup" />
+58-->D:\Women's App\Ora\app\src\main\AndroidManifest.xml:40:17-49
+59            <meta-data
+59-->[io.github.jan-tennert.supabase:gotrue-kt-android-debug:2.5.4] C:\Users\faisa\.gradle\caches\8.9\transforms\e1dbf98d6c43dcc3ef09d0d4d1f484de\transformed\gotrue-kt-debug\AndroidManifest.xml:14:13-16:52
+60                android:name="io.github.jan.supabase.gotrue.SupabaseInitializer"
+60-->[io.github.jan-tennert.supabase:gotrue-kt-android-debug:2.5.4] C:\Users\faisa\.gradle\caches\8.9\transforms\e1dbf98d6c43dcc3ef09d0d4d1f484de\transformed\gotrue-kt-debug\AndroidManifest.xml:15:17-81
+61                android:value="androidx.startup" />
+61-->[io.github.jan-tennert.supabase:gotrue-kt-android-debug:2.5.4] C:\Users\faisa\.gradle\caches\8.9\transforms\e1dbf98d6c43dcc3ef09d0d4d1f484de\transformed\gotrue-kt-debug\AndroidManifest.xml:16:17-49
+62            <meta-data
+62-->[androidx.emoji2:emoji2:1.3.0] C:\Users\faisa\.gradle\caches\8.9\transforms\7b27c514fcd4b73caa0701ca158feb8b\transformed\emoji2-1.3.0\AndroidManifest.xml:29:13-31:52
+63                android:name="androidx.emoji2.text.EmojiCompatInitializer"
+63-->[androidx.emoji2:emoji2:1.3.0] C:\Users\faisa\.gradle\caches\8.9\transforms\7b27c514fcd4b73caa0701ca158feb8b\transformed\emoji2-1.3.0\AndroidManifest.xml:30:17-75
+64                android:value="androidx.startup" />
+64-->[androidx.emoji2:emoji2:1.3.0] C:\Users\faisa\.gradle\caches\8.9\transforms\7b27c514fcd4b73caa0701ca158feb8b\transformed\emoji2-1.3.0\AndroidManifest.xml:31:17-49
+65            <meta-data
+65-->[androidx.lifecycle:lifecycle-process:2.8.7] C:\Users\faisa\.gradle\caches\8.9\transforms\24bb6170ccba83c30df9adbdcccb1ae2\transformed\lifecycle-process-2.8.7\AndroidManifest.xml:29:13-31:52
+66                android:name="androidx.lifecycle.ProcessLifecycleInitializer"
+66-->[androidx.lifecycle:lifecycle-process:2.8.7] C:\Users\faisa\.gradle\caches\8.9\transforms\24bb6170ccba83c30df9adbdcccb1ae2\transformed\lifecycle-process-2.8.7\AndroidManifest.xml:30:17-78
+67                android:value="androidx.startup" />
+67-->[androidx.lifecycle:lifecycle-process:2.8.7] C:\Users\faisa\.gradle\caches\8.9\transforms\24bb6170ccba83c30df9adbdcccb1ae2\transformed\lifecycle-process-2.8.7\AndroidManifest.xml:31:17-49
+68            <meta-data
+68-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\faisa\.gradle\caches\8.9\transforms\4839a20c82caaa1ba3d60275d4985568\transformed\profileinstaller-1.3.1\AndroidManifest.xml:29:13-31:52
+69                android:name="androidx.profileinstaller.ProfileInstallerInitializer"
+69-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\faisa\.gradle\caches\8.9\transforms\4839a20c82caaa1ba3d60275d4985568\transformed\profileinstaller-1.3.1\AndroidManifest.xml:30:17-85
+70                android:value="androidx.startup" />
+70-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\faisa\.gradle\caches\8.9\transforms\4839a20c82caaa1ba3d60275d4985568\transformed\profileinstaller-1.3.1\AndroidManifest.xml:31:17-49
+71            <meta-data
+71-->[com.russhwolf:multiplatform-settings-no-arg-android-debug:1.1.1] C:\Users\faisa\.gradle\caches\8.9\transforms\3ea604c1a6ba0d419ba7530932de26a0\transformed\multiplatform-settings-no-arg-debug\AndroidManifest.xml:29:13-31:52
+72                android:name="com.russhwolf.settings.SettingsInitializer"
+72-->[com.russhwolf:multiplatform-settings-no-arg-android-debug:1.1.1] C:\Users\faisa\.gradle\caches\8.9\transforms\3ea604c1a6ba0d419ba7530932de26a0\transformed\multiplatform-settings-no-arg-debug\AndroidManifest.xml:30:17-74
+73                android:value="androidx.startup" />
+73-->[com.russhwolf:multiplatform-settings-no-arg-android-debug:1.1.1] C:\Users\faisa\.gradle\caches\8.9\transforms\3ea604c1a6ba0d419ba7530932de26a0\transformed\multiplatform-settings-no-arg-debug\AndroidManifest.xml:31:17-49
+74        </provider>
+75
+76        <!-- FileProvider — exposes exports/ from cacheDir for the share sheet -->
+77        <provider
+78            android:name="androidx.core.content.FileProvider"
+78-->D:\Women's App\Ora\app\src\main\AndroidManifest.xml:45:13-62
+79            android:authorities="com.ora.health.fileprovider"
+79-->D:\Women's App\Ora\app\src\main\AndroidManifest.xml:46:13-64
+80            android:exported="false"
+80-->D:\Women's App\Ora\app\src\main\AndroidManifest.xml:47:13-37
+81            android:grantUriPermissions="true" >
+81-->D:\Women's App\Ora\app\src\main\AndroidManifest.xml:48:13-47
+82            <meta-data
+82-->D:\Women's App\Ora\app\src\main\AndroidManifest.xml:49:13-51:54
+83                android:name="android.support.FILE_PROVIDER_PATHS"
+83-->D:\Women's App\Ora\app\src\main\AndroidManifest.xml:50:17-67
+84                android:resource="@xml/file_paths" />
+84-->D:\Women's App\Ora\app\src\main\AndroidManifest.xml:51:17-51
+85        </provider>
+86
+87        <!-- Home-screen widget (Glance) -->
+88        <receiver
+88-->D:\Women's App\Ora\app\src\main\AndroidManifest.xml:55:9-65:20
+89            android:name="com.ora.health.widget.OraWidgetReceiver"
+89-->D:\Women's App\Ora\app\src\main\AndroidManifest.xml:56:13-53
+90            android:exported="false" >
+90-->D:\Women's App\Ora\app\src\main\AndroidManifest.xml:57:13-37
+91            <intent-filter>
+91-->D:\Women's App\Ora\app\src\main\AndroidManifest.xml:59:13-61:29
+92                <action android:name="android.appwidget.action.APPWIDGET_UPDATE" />
+92-->D:\Women's App\Ora\app\src\main\AndroidManifest.xml:60:17-84
+92-->D:\Women's App\Ora\app\src\main\AndroidManifest.xml:60:25-81
+93            </intent-filter>
+94
+95            <meta-data
+95-->D:\Women's App\Ora\app\src\main\AndroidManifest.xml:62:13-64:59
+96                android:name="android.appwidget.provider"
+96-->D:\Women's App\Ora\app\src\main\AndroidManifest.xml:63:17-58
+97                android:resource="@xml/ora_widget_info" />
+97-->D:\Women's App\Ora\app\src\main\AndroidManifest.xml:64:17-56
+98        </receiver>
+99
+100        <activity
+100-->[androidx.glance:glance-appwidget:1.1.1] C:\Users\faisa\.gradle\caches\8.9\transforms\031b4dc404b609a19cc91116665e68b2\transformed\glance-appwidget-1.1.1\AndroidManifest.xml:23:9-28:62
+101            android:name="androidx.glance.appwidget.action.ActionTrampolineActivity"
+101-->[androidx.glance:glance-appwidget:1.1.1] C:\Users\faisa\.gradle\caches\8.9\transforms\031b4dc404b609a19cc91116665e68b2\transformed\glance-appwidget-1.1.1\AndroidManifest.xml:24:13-85
+102            android:enabled="true"
+102-->[androidx.glance:glance-appwidget:1.1.1] C:\Users\faisa\.gradle\caches\8.9\transforms\031b4dc404b609a19cc91116665e68b2\transformed\glance-appwidget-1.1.1\AndroidManifest.xml:25:13-35
+103            android:excludeFromRecents="true"
+103-->[androidx.glance:glance-appwidget:1.1.1] C:\Users\faisa\.gradle\caches\8.9\transforms\031b4dc404b609a19cc91116665e68b2\transformed\glance-appwidget-1.1.1\AndroidManifest.xml:26:13-46
+104            android:exported="false"
+104-->[androidx.glance:glance-appwidget:1.1.1] C:\Users\faisa\.gradle\caches\8.9\transforms\031b4dc404b609a19cc91116665e68b2\transformed\glance-appwidget-1.1.1\AndroidManifest.xml:27:13-37
+105            android:theme="@android:style/Theme.NoDisplay" />
+105-->[androidx.glance:glance-appwidget:1.1.1] C:\Users\faisa\.gradle\caches\8.9\transforms\031b4dc404b609a19cc91116665e68b2\transformed\glance-appwidget-1.1.1\AndroidManifest.xml:28:13-59
+106        <activity
+106-->[androidx.glance:glance-appwidget:1.1.1] C:\Users\faisa\.gradle\caches\8.9\transforms\031b4dc404b609a19cc91116665e68b2\transformed\glance-appwidget-1.1.1\AndroidManifest.xml:29:9-36:81
+107            android:name="androidx.glance.appwidget.action.InvisibleActionTrampolineActivity"
+107-->[androidx.glance:glance-appwidget:1.1.1] C:\Users\faisa\.gradle\caches\8.9\transforms\031b4dc404b609a19cc91116665e68b2\transformed\glance-appwidget-1.1.1\AndroidManifest.xml:30:13-94
+108            android:enabled="true"
+108-->[androidx.glance:glance-appwidget:1.1.1] C:\Users\faisa\.gradle\caches\8.9\transforms\031b4dc404b609a19cc91116665e68b2\transformed\glance-appwidget-1.1.1\AndroidManifest.xml:31:13-35
+109            android:exported="false"
+109-->[androidx.glance:glance-appwidget:1.1.1] C:\Users\faisa\.gradle\caches\8.9\transforms\031b4dc404b609a19cc91116665e68b2\transformed\glance-appwidget-1.1.1\AndroidManifest.xml:32:13-37
+110            android:launchMode="singleInstance"
+110-->[androidx.glance:glance-appwidget:1.1.1] C:\Users\faisa\.gradle\caches\8.9\transforms\031b4dc404b609a19cc91116665e68b2\transformed\glance-appwidget-1.1.1\AndroidManifest.xml:33:13-48
+111            android:noHistory="true"
+111-->[androidx.glance:glance-appwidget:1.1.1] C:\Users\faisa\.gradle\caches\8.9\transforms\031b4dc404b609a19cc91116665e68b2\transformed\glance-appwidget-1.1.1\AndroidManifest.xml:34:13-37
+112            android:taskAffinity="androidx.glance.appwidget.ListAdapterCallbackTrampoline"
+112-->[androidx.glance:glance-appwidget:1.1.1] C:\Users\faisa\.gradle\caches\8.9\transforms\031b4dc404b609a19cc91116665e68b2\transformed\glance-appwidget-1.1.1\AndroidManifest.xml:35:13-91
+113            android:theme="@style/Widget.Glance.AppWidget.CallbackTrampoline" />
+113-->[androidx.glance:glance-appwidget:1.1.1] C:\Users\faisa\.gradle\caches\8.9\transforms\031b4dc404b609a19cc91116665e68b2\transformed\glance-appwidget-1.1.1\AndroidManifest.xml:36:13-78
+114
+115        <receiver
+115-->[androidx.glance:glance-appwidget:1.1.1] C:\Users\faisa\.gradle\caches\8.9\transforms\031b4dc404b609a19cc91116665e68b2\transformed\glance-appwidget-1.1.1\AndroidManifest.xml:38:9-41:40
+116            android:name="androidx.glance.appwidget.action.ActionCallbackBroadcastReceiver"
+116-->[androidx.glance:glance-appwidget:1.1.1] C:\Users\faisa\.gradle\caches\8.9\transforms\031b4dc404b609a19cc91116665e68b2\transformed\glance-appwidget-1.1.1\AndroidManifest.xml:39:13-92
+117            android:enabled="true"
+117-->[androidx.glance:glance-appwidget:1.1.1] C:\Users\faisa\.gradle\caches\8.9\transforms\031b4dc404b609a19cc91116665e68b2\transformed\glance-appwidget-1.1.1\AndroidManifest.xml:40:13-35
+118            android:exported="false" />
+118-->[androidx.glance:glance-appwidget:1.1.1] C:\Users\faisa\.gradle\caches\8.9\transforms\031b4dc404b609a19cc91116665e68b2\transformed\glance-appwidget-1.1.1\AndroidManifest.xml:41:13-37
+119        <receiver
+119-->[androidx.glance:glance-appwidget:1.1.1] C:\Users\faisa\.gradle\caches\8.9\transforms\031b4dc404b609a19cc91116665e68b2\transformed\glance-appwidget-1.1.1\AndroidManifest.xml:42:9-45:40
+120            android:name="androidx.glance.appwidget.UnmanagedSessionReceiver"
+120-->[androidx.glance:glance-appwidget:1.1.1] C:\Users\faisa\.gradle\caches\8.9\transforms\031b4dc404b609a19cc91116665e68b2\transformed\glance-appwidget-1.1.1\AndroidManifest.xml:43:13-78
+121            android:enabled="true"
+121-->[androidx.glance:glance-appwidget:1.1.1] C:\Users\faisa\.gradle\caches\8.9\transforms\031b4dc404b609a19cc91116665e68b2\transformed\glance-appwidget-1.1.1\AndroidManifest.xml:44:13-35
+122            android:exported="false" />
+122-->[androidx.glance:glance-appwidget:1.1.1] C:\Users\faisa\.gradle\caches\8.9\transforms\031b4dc404b609a19cc91116665e68b2\transformed\glance-appwidget-1.1.1\AndroidManifest.xml:45:13-37
+123        <receiver
+123-->[androidx.glance:glance-appwidget:1.1.1] C:\Users\faisa\.gradle\caches\8.9\transforms\031b4dc404b609a19cc91116665e68b2\transformed\glance-appwidget-1.1.1\AndroidManifest.xml:46:9-53:20
+124            android:name="androidx.glance.appwidget.MyPackageReplacedReceiver"
+124-->[androidx.glance:glance-appwidget:1.1.1] C:\Users\faisa\.gradle\caches\8.9\transforms\031b4dc404b609a19cc91116665e68b2\transformed\glance-appwidget-1.1.1\AndroidManifest.xml:47:13-79
+125            android:enabled="true"
+125-->[androidx.glance:glance-appwidget:1.1.1] C:\Users\faisa\.gradle\caches\8.9\transforms\031b4dc404b609a19cc91116665e68b2\transformed\glance-appwidget-1.1.1\AndroidManifest.xml:48:13-35
+126            android:exported="false" >
+126-->[androidx.glance:glance-appwidget:1.1.1] C:\Users\faisa\.gradle\caches\8.9\transforms\031b4dc404b609a19cc91116665e68b2\transformed\glance-appwidget-1.1.1\AndroidManifest.xml:49:13-37
+127            <intent-filter>
+127-->[androidx.glance:glance-appwidget:1.1.1] C:\Users\faisa\.gradle\caches\8.9\transforms\031b4dc404b609a19cc91116665e68b2\transformed\glance-appwidget-1.1.1\AndroidManifest.xml:50:13-52:29
+128                <action android:name="android.intent.action.MY_PACKAGE_REPLACED" />
+128-->[androidx.glance:glance-appwidget:1.1.1] C:\Users\faisa\.gradle\caches\8.9\transforms\031b4dc404b609a19cc91116665e68b2\transformed\glance-appwidget-1.1.1\AndroidManifest.xml:51:17-84
+128-->[androidx.glance:glance-appwidget:1.1.1] C:\Users\faisa\.gradle\caches\8.9\transforms\031b4dc404b609a19cc91116665e68b2\transformed\glance-appwidget-1.1.1\AndroidManifest.xml:51:25-81
+129            </intent-filter>
+130        </receiver>
+131
+132        <service
+132-->[androidx.glance:glance-appwidget:1.1.1] C:\Users\faisa\.gradle\caches\8.9\transforms\031b4dc404b609a19cc91116665e68b2\transformed\glance-appwidget-1.1.1\AndroidManifest.xml:55:9-58:72
+133            android:name="androidx.glance.appwidget.GlanceRemoteViewsService"
+133-->[androidx.glance:glance-appwidget:1.1.1] C:\Users\faisa\.gradle\caches\8.9\transforms\031b4dc404b609a19cc91116665e68b2\transformed\glance-appwidget-1.1.1\AndroidManifest.xml:56:13-78
+134            android:exported="true"
+134-->[androidx.glance:glance-appwidget:1.1.1] C:\Users\faisa\.gradle\caches\8.9\transforms\031b4dc404b609a19cc91116665e68b2\transformed\glance-appwidget-1.1.1\AndroidManifest.xml:57:13-36
+135            android:permission="android.permission.BIND_REMOTEVIEWS" />
+135-->[androidx.glance:glance-appwidget:1.1.1] C:\Users\faisa\.gradle\caches\8.9\transforms\031b4dc404b609a19cc91116665e68b2\transformed\glance-appwidget-1.1.1\AndroidManifest.xml:58:13-69
+136        <service
+136-->[androidx.work:work-runtime:2.10.0] C:\Users\faisa\.gradle\caches\8.9\transforms\3bf06bc4c1bd36b84e10dd92e31d7b44\transformed\work-runtime-2.10.0\AndroidManifest.xml:39:9-45:35
+137            android:name="androidx.work.impl.background.systemalarm.SystemAlarmService"
+137-->[androidx.work:work-runtime:2.10.0] C:\Users\faisa\.gradle\caches\8.9\transforms\3bf06bc4c1bd36b84e10dd92e31d7b44\transformed\work-runtime-2.10.0\AndroidManifest.xml:40:13-88
+138            android:directBootAware="false"
+138-->[androidx.work:work-runtime:2.10.0] C:\Users\faisa\.gradle\caches\8.9\transforms\3bf06bc4c1bd36b84e10dd92e31d7b44\transformed\work-runtime-2.10.0\AndroidManifest.xml:41:13-44
+139            android:enabled="@bool/enable_system_alarm_service_default"
+139-->[androidx.work:work-runtime:2.10.0] C:\Users\faisa\.gradle\caches\8.9\transforms\3bf06bc4c1bd36b84e10dd92e31d7b44\transformed\work-runtime-2.10.0\AndroidManifest.xml:42:13-72
+140            android:exported="false" />
+140-->[androidx.work:work-runtime:2.10.0] C:\Users\faisa\.gradle\caches\8.9\transforms\3bf06bc4c1bd36b84e10dd92e31d7b44\transformed\work-runtime-2.10.0\AndroidManifest.xml:43:13-37
+141        <service
+141-->[androidx.work:work-runtime:2.10.0] C:\Users\faisa\.gradle\caches\8.9\transforms\3bf06bc4c1bd36b84e10dd92e31d7b44\transformed\work-runtime-2.10.0\AndroidManifest.xml:46:9-52:35
+142            android:name="androidx.work.impl.background.systemjob.SystemJobService"
+142-->[androidx.work:work-runtime:2.10.0] C:\Users\faisa\.gradle\caches\8.9\transforms\3bf06bc4c1bd36b84e10dd92e31d7b44\transformed\work-runtime-2.10.0\AndroidManifest.xml:47:13-84
+143            android:directBootAware="false"
+143-->[androidx.work:work-runtime:2.10.0] C:\Users\faisa\.gradle\caches\8.9\transforms\3bf06bc4c1bd36b84e10dd92e31d7b44\transformed\work-runtime-2.10.0\AndroidManifest.xml:48:13-44
+144            android:enabled="@bool/enable_system_job_service_default"
+144-->[androidx.work:work-runtime:2.10.0] C:\Users\faisa\.gradle\caches\8.9\transforms\3bf06bc4c1bd36b84e10dd92e31d7b44\transformed\work-runtime-2.10.0\AndroidManifest.xml:49:13-70
+145            android:exported="true"
+145-->[androidx.work:work-runtime:2.10.0] C:\Users\faisa\.gradle\caches\8.9\transforms\3bf06bc4c1bd36b84e10dd92e31d7b44\transformed\work-runtime-2.10.0\AndroidManifest.xml:50:13-36
+146            android:permission="android.permission.BIND_JOB_SERVICE" />
+146-->[androidx.work:work-runtime:2.10.0] C:\Users\faisa\.gradle\caches\8.9\transforms\3bf06bc4c1bd36b84e10dd92e31d7b44\transformed\work-runtime-2.10.0\AndroidManifest.xml:51:13-69
+147        <service
+147-->[androidx.work:work-runtime:2.10.0] C:\Users\faisa\.gradle\caches\8.9\transforms\3bf06bc4c1bd36b84e10dd92e31d7b44\transformed\work-runtime-2.10.0\AndroidManifest.xml:53:9-59:35
+148            android:name="androidx.work.impl.foreground.SystemForegroundService"
+148-->[androidx.work:work-runtime:2.10.0] C:\Users\faisa\.gradle\caches\8.9\transforms\3bf06bc4c1bd36b84e10dd92e31d7b44\transformed\work-runtime-2.10.0\AndroidManifest.xml:54:13-81
+149            android:directBootAware="false"
+149-->[androidx.work:work-runtime:2.10.0] C:\Users\faisa\.gradle\caches\8.9\transforms\3bf06bc4c1bd36b84e10dd92e31d7b44\transformed\work-runtime-2.10.0\AndroidManifest.xml:55:13-44
+150            android:enabled="@bool/enable_system_foreground_service_default"
+150-->[androidx.work:work-runtime:2.10.0] C:\Users\faisa\.gradle\caches\8.9\transforms\3bf06bc4c1bd36b84e10dd92e31d7b44\transformed\work-runtime-2.10.0\AndroidManifest.xml:56:13-77
+151            android:exported="false" />
+151-->[androidx.work:work-runtime:2.10.0] C:\Users\faisa\.gradle\caches\8.9\transforms\3bf06bc4c1bd36b84e10dd92e31d7b44\transformed\work-runtime-2.10.0\AndroidManifest.xml:57:13-37
+152
+153        <receiver
+153-->[androidx.work:work-runtime:2.10.0] C:\Users\faisa\.gradle\caches\8.9\transforms\3bf06bc4c1bd36b84e10dd92e31d7b44\transformed\work-runtime-2.10.0\AndroidManifest.xml:61:9-66:35
+154            android:name="androidx.work.impl.utils.ForceStopRunnable$BroadcastReceiver"
+154-->[androidx.work:work-runtime:2.10.0] C:\Users\faisa\.gradle\caches\8.9\transforms\3bf06bc4c1bd36b84e10dd92e31d7b44\transformed\work-runtime-2.10.0\AndroidManifest.xml:62:13-88
+155            android:directBootAware="false"
+155-->[androidx.work:work-runtime:2.10.0] C:\Users\faisa\.gradle\caches\8.9\transforms\3bf06bc4c1bd36b84e10dd92e31d7b44\transformed\work-runtime-2.10.0\AndroidManifest.xml:63:13-44
+156            android:enabled="true"
+156-->[androidx.work:work-runtime:2.10.0] C:\Users\faisa\.gradle\caches\8.9\transforms\3bf06bc4c1bd36b84e10dd92e31d7b44\transformed\work-runtime-2.10.0\AndroidManifest.xml:64:13-35
+157            android:exported="false" />
+157-->[androidx.work:work-runtime:2.10.0] C:\Users\faisa\.gradle\caches\8.9\transforms\3bf06bc4c1bd36b84e10dd92e31d7b44\transformed\work-runtime-2.10.0\AndroidManifest.xml:65:13-37
+158        <receiver
+158-->[androidx.work:work-runtime:2.10.0] C:\Users\faisa\.gradle\caches\8.9\transforms\3bf06bc4c1bd36b84e10dd92e31d7b44\transformed\work-runtime-2.10.0\AndroidManifest.xml:67:9-77:20
+159            android:name="androidx.work.impl.background.systemalarm.ConstraintProxy$BatteryChargingProxy"
+159-->[androidx.work:work-runtime:2.10.0] C:\Users\faisa\.gradle\caches\8.9\transforms\3bf06bc4c1bd36b84e10dd92e31d7b44\transformed\work-runtime-2.10.0\AndroidManifest.xml:68:13-106
+160            android:directBootAware="false"
+160-->[androidx.work:work-runtime:2.10.0] C:\Users\faisa\.gradle\caches\8.9\transforms\3bf06bc4c1bd36b84e10dd92e31d7b44\transformed\work-runtime-2.10.0\AndroidManifest.xml:69:13-44
+161            android:enabled="false"
+161-->[androidx.work:work-runtime:2.10.0] C:\Users\faisa\.gradle\caches\8.9\transforms\3bf06bc4c1bd36b84e10dd92e31d7b44\transformed\work-runtime-2.10.0\AndroidManifest.xml:70:13-36
+162            android:exported="false" >
+162-->[androidx.work:work-runtime:2.10.0] C:\Users\faisa\.gradle\caches\8.9\transforms\3bf06bc4c1bd36b84e10dd92e31d7b44\transformed\work-runtime-2.10.0\AndroidManifest.xml:71:13-37
+163            <intent-filter>
+163-->[androidx.work:work-runtime:2.10.0] C:\Users\faisa\.gradle\caches\8.9\transforms\3bf06bc4c1bd36b84e10dd92e31d7b44\transformed\work-runtime-2.10.0\AndroidManifest.xml:73:13-76:29
+164                <action android:name="android.intent.action.ACTION_POWER_CONNECTED" />
+164-->[androidx.work:work-runtime:2.10.0] C:\Users\faisa\.gradle\caches\8.9\transforms\3bf06bc4c1bd36b84e10dd92e31d7b44\transformed\work-runtime-2.10.0\AndroidManifest.xml:74:17-87
+164-->[androidx.work:work-runtime:2.10.0] C:\Users\faisa\.gradle\caches\8.9\transforms\3bf06bc4c1bd36b84e10dd92e31d7b44\transformed\work-runtime-2.10.0\AndroidManifest.xml:74:25-84
+165                <action android:name="android.intent.action.ACTION_POWER_DISCONNECTED" />
+165-->[androidx.work:work-runtime:2.10.0] C:\Users\faisa\.gradle\caches\8.9\transforms\3bf06bc4c1bd36b84e10dd92e31d7b44\transformed\work-runtime-2.10.0\AndroidManifest.xml:75:17-90
+165-->[androidx.work:work-runtime:2.10.0] C:\Users\faisa\.gradle\caches\8.9\transforms\3bf06bc4c1bd36b84e10dd92e31d7b44\transformed\work-runtime-2.10.0\AndroidManifest.xml:75:25-87
+166            </intent-filter>
+167        </receiver>
+168        <receiver
+168-->[androidx.work:work-runtime:2.10.0] C:\Users\faisa\.gradle\caches\8.9\transforms\3bf06bc4c1bd36b84e10dd92e31d7b44\transformed\work-runtime-2.10.0\AndroidManifest.xml:78:9-88:20
+169            android:name="androidx.work.impl.background.systemalarm.ConstraintProxy$BatteryNotLowProxy"
+169-->[androidx.work:work-runtime:2.10.0] C:\Users\faisa\.gradle\caches\8.9\transforms\3bf06bc4c1bd36b84e10dd92e31d7b44\transformed\work-runtime-2.10.0\AndroidManifest.xml:79:13-104
+170            android:directBootAware="false"
+170-->[androidx.work:work-runtime:2.10.0] C:\Users\faisa\.gradle\caches\8.9\transforms\3bf06bc4c1bd36b84e10dd92e31d7b44\transformed\work-runtime-2.10.0\AndroidManifest.xml:80:13-44
+171            android:enabled="false"
+171-->[androidx.work:work-runtime:2.10.0] C:\Users\faisa\.gradle\caches\8.9\transforms\3bf06bc4c1bd36b84e10dd92e31d7b44\transformed\work-runtime-2.10.0\AndroidManifest.xml:81:13-36
+172            android:exported="false" >
+172-->[androidx.work:work-runtime:2.10.0] C:\Users\faisa\.gradle\caches\8.9\transforms\3bf06bc4c1bd36b84e10dd92e31d7b44\transformed\work-runtime-2.10.0\AndroidManifest.xml:82:13-37
+173            <intent-filter>
+173-->[androidx.work:work-runtime:2.10.0] C:\Users\faisa\.gradle\caches\8.9\transforms\3bf06bc4c1bd36b84e10dd92e31d7b44\transformed\work-runtime-2.10.0\AndroidManifest.xml:84:13-87:29
+174                <action android:name="android.intent.action.BATTERY_OKAY" />
+174-->[androidx.work:work-runtime:2.10.0] C:\Users\faisa\.gradle\caches\8.9\transforms\3bf06bc4c1bd36b84e10dd92e31d7b44\transformed\work-runtime-2.10.0\AndroidManifest.xml:85:17-77
+174-->[androidx.work:work-runtime:2.10.0] C:\Users\faisa\.gradle\caches\8.9\transforms\3bf06bc4c1bd36b84e10dd92e31d7b44\transformed\work-runtime-2.10.0\AndroidManifest.xml:85:25-74
+175                <action android:name="android.intent.action.BATTERY_LOW" />
+175-->[androidx.work:work-runtime:2.10.0] C:\Users\faisa\.gradle\caches\8.9\transforms\3bf06bc4c1bd36b84e10dd92e31d7b44\transformed\work-runtime-2.10.0\AndroidManifest.xml:86:17-76
+175-->[androidx.work:work-runtime:2.10.0] C:\Users\faisa\.gradle\caches\8.9\transforms\3bf06bc4c1bd36b84e10dd92e31d7b44\transformed\work-runtime-2.10.0\AndroidManifest.xml:86:25-73
+176            </intent-filter>
+177        </receiver>
+178        <receiver
+178-->[androidx.work:work-runtime:2.10.0] C:\Users\faisa\.gradle\caches\8.9\transforms\3bf06bc4c1bd36b84e10dd92e31d7b44\transformed\work-runtime-2.10.0\AndroidManifest.xml:89:9-99:20
+179            android:name="androidx.work.impl.background.systemalarm.ConstraintProxy$StorageNotLowProxy"
+179-->[androidx.work:work-runtime:2.10.0] C:\Users\faisa\.gradle\caches\8.9\transforms\3bf06bc4c1bd36b84e10dd92e31d7b44\transformed\work-runtime-2.10.0\AndroidManifest.xml:90:13-104
+180            android:directBootAware="false"
+180-->[androidx.work:work-runtime:2.10.0] C:\Users\faisa\.gradle\caches\8.9\transforms\3bf06bc4c1bd36b84e10dd92e31d7b44\transformed\work-runtime-2.10.0\AndroidManifest.xml:91:13-44
+181            android:enabled="false"
+181-->[androidx.work:work-runtime:2.10.0] C:\Users\faisa\.gradle\caches\8.9\transforms\3bf06bc4c1bd36b84e10dd92e31d7b44\transformed\work-runtime-2.10.0\AndroidManifest.xml:92:13-36
+182            android:exported="false" >
+182-->[androidx.work:work-runtime:2.10.0] C:\Users\faisa\.gradle\caches\8.9\transforms\3bf06bc4c1bd36b84e10dd92e31d7b44\transformed\work-runtime-2.10.0\AndroidManifest.xml:93:13-37
+183            <intent-filter>
+183-->[androidx.work:work-runtime:2.10.0] C:\Users\faisa\.gradle\caches\8.9\transforms\3bf06bc4c1bd36b84e10dd92e31d7b44\transformed\work-runtime-2.10.0\AndroidManifest.xml:95:13-98:29
+184                <action android:name="android.intent.action.DEVICE_STORAGE_LOW" />
+184-->[androidx.work:work-runtime:2.10.0] C:\Users\faisa\.gradle\caches\8.9\transforms\3bf06bc4c1bd36b84e10dd92e31d7b44\transformed\work-runtime-2.10.0\AndroidManifest.xml:96:17-83
+184-->[androidx.work:work-runtime:2.10.0] C:\Users\faisa\.gradle\caches\8.9\transforms\3bf06bc4c1bd36b84e10dd92e31d7b44\transformed\work-runtime-2.10.0\AndroidManifest.xml:96:25-80
+185                <action android:name="android.intent.action.DEVICE_STORAGE_OK" />
+185-->[androidx.work:work-runtime:2.10.0] C:\Users\faisa\.gradle\caches\8.9\transforms\3bf06bc4c1bd36b84e10dd92e31d7b44\transformed\work-runtime-2.10.0\AndroidManifest.xml:97:17-82
+185-->[androidx.work:work-runtime:2.10.0] C:\Users\faisa\.gradle\caches\8.9\transforms\3bf06bc4c1bd36b84e10dd92e31d7b44\transformed\work-runtime-2.10.0\AndroidManifest.xml:97:25-79
+186            </intent-filter>
+187        </receiver>
+188        <receiver
+188-->[androidx.work:work-runtime:2.10.0] C:\Users\faisa\.gradle\caches\8.9\transforms\3bf06bc4c1bd36b84e10dd92e31d7b44\transformed\work-runtime-2.10.0\AndroidManifest.xml:100:9-109:20
+189            android:name="androidx.work.impl.background.systemalarm.ConstraintProxy$NetworkStateProxy"
+189-->[androidx.work:work-runtime:2.10.0] C:\Users\faisa\.gradle\caches\8.9\transforms\3bf06bc4c1bd36b84e10dd92e31d7b44\transformed\work-runtime-2.10.0\AndroidManifest.xml:101:13-103
+190            android:directBootAware="false"
+190-->[androidx.work:work-runtime:2.10.0] C:\Users\faisa\.gradle\caches\8.9\transforms\3bf06bc4c1bd36b84e10dd92e31d7b44\transformed\work-runtime-2.10.0\AndroidManifest.xml:102:13-44
+191            android:enabled="false"
+191-->[androidx.work:work-runtime:2.10.0] C:\Users\faisa\.gradle\caches\8.9\transforms\3bf06bc4c1bd36b84e10dd92e31d7b44\transformed\work-runtime-2.10.0\AndroidManifest.xml:103:13-36
+192            android:exported="false" >
+192-->[androidx.work:work-runtime:2.10.0] C:\Users\faisa\.gradle\caches\8.9\transforms\3bf06bc4c1bd36b84e10dd92e31d7b44\transformed\work-runtime-2.10.0\AndroidManifest.xml:104:13-37
+193            <intent-filter>
+193-->[androidx.work:work-runtime:2.10.0] C:\Users\faisa\.gradle\caches\8.9\transforms\3bf06bc4c1bd36b84e10dd92e31d7b44\transformed\work-runtime-2.10.0\AndroidManifest.xml:106:13-108:29
+194                <action android:name="android.net.conn.CONNECTIVITY_CHANGE" />
+194-->[androidx.work:work-runtime:2.10.0] C:\Users\faisa\.gradle\caches\8.9\transforms\3bf06bc4c1bd36b84e10dd92e31d7b44\transformed\work-runtime-2.10.0\AndroidManifest.xml:107:17-79
+194-->[androidx.work:work-runtime:2.10.0] C:\Users\faisa\.gradle\caches\8.9\transforms\3bf06bc4c1bd36b84e10dd92e31d7b44\transformed\work-runtime-2.10.0\AndroidManifest.xml:107:25-76
+195            </intent-filter>
+196        </receiver>
+197        <receiver
+197-->[androidx.work:work-runtime:2.10.0] C:\Users\faisa\.gradle\caches\8.9\transforms\3bf06bc4c1bd36b84e10dd92e31d7b44\transformed\work-runtime-2.10.0\AndroidManifest.xml:110:9-121:20
+198            android:name="androidx.work.impl.background.systemalarm.RescheduleReceiver"
+198-->[androidx.work:work-runtime:2.10.0] C:\Users\faisa\.gradle\caches\8.9\transforms\3bf06bc4c1bd36b84e10dd92e31d7b44\transformed\work-runtime-2.10.0\AndroidManifest.xml:111:13-88
+199            android:directBootAware="false"
+199-->[androidx.work:work-runtime:2.10.0] C:\Users\faisa\.gradle\caches\8.9\transforms\3bf06bc4c1bd36b84e10dd92e31d7b44\transformed\work-runtime-2.10.0\AndroidManifest.xml:112:13-44
+200            android:enabled="false"
+200-->[androidx.work:work-runtime:2.10.0] C:\Users\faisa\.gradle\caches\8.9\transforms\3bf06bc4c1bd36b84e10dd92e31d7b44\transformed\work-runtime-2.10.0\AndroidManifest.xml:113:13-36
+201            android:exported="false" >
+201-->[androidx.work:work-runtime:2.10.0] C:\Users\faisa\.gradle\caches\8.9\transforms\3bf06bc4c1bd36b84e10dd92e31d7b44\transformed\work-runtime-2.10.0\AndroidManifest.xml:114:13-37
+202            <intent-filter>
+202-->[androidx.work:work-runtime:2.10.0] C:\Users\faisa\.gradle\caches\8.9\transforms\3bf06bc4c1bd36b84e10dd92e31d7b44\transformed\work-runtime-2.10.0\AndroidManifest.xml:116:13-120:29
+203                <action android:name="android.intent.action.BOOT_COMPLETED" />
+203-->[androidx.work:work-runtime:2.10.0] C:\Users\faisa\.gradle\caches\8.9\transforms\3bf06bc4c1bd36b84e10dd92e31d7b44\transformed\work-runtime-2.10.0\AndroidManifest.xml:117:17-79
+203-->[androidx.work:work-runtime:2.10.0] C:\Users\faisa\.gradle\caches\8.9\transforms\3bf06bc4c1bd36b84e10dd92e31d7b44\transformed\work-runtime-2.10.0\AndroidManifest.xml:117:25-76
+204                <action android:name="android.intent.action.TIME_SET" />
+204-->[androidx.work:work-runtime:2.10.0] C:\Users\faisa\.gradle\caches\8.9\transforms\3bf06bc4c1bd36b84e10dd92e31d7b44\transformed\work-runtime-2.10.0\AndroidManifest.xml:118:17-73
+204-->[androidx.work:work-runtime:2.10.0] C:\Users\faisa\.gradle\caches\8.9\transforms\3bf06bc4c1bd36b84e10dd92e31d7b44\transformed\work-runtime-2.10.0\AndroidManifest.xml:118:25-70
+205                <action android:name="android.intent.action.TIMEZONE_CHANGED" />
+205-->[androidx.work:work-runtime:2.10.0] C:\Users\faisa\.gradle\caches\8.9\transforms\3bf06bc4c1bd36b84e10dd92e31d7b44\transformed\work-runtime-2.10.0\AndroidManifest.xml:119:17-81
+205-->[androidx.work:work-runtime:2.10.0] C:\Users\faisa\.gradle\caches\8.9\transforms\3bf06bc4c1bd36b84e10dd92e31d7b44\transformed\work-runtime-2.10.0\AndroidManifest.xml:119:25-78
+206            </intent-filter>
+207        </receiver>
+208        <receiver
+208-->[androidx.work:work-runtime:2.10.0] C:\Users\faisa\.gradle\caches\8.9\transforms\3bf06bc4c1bd36b84e10dd92e31d7b44\transformed\work-runtime-2.10.0\AndroidManifest.xml:122:9-131:20
+209            android:name="androidx.work.impl.background.systemalarm.ConstraintProxyUpdateReceiver"
+209-->[androidx.work:work-runtime:2.10.0] C:\Users\faisa\.gradle\caches\8.9\transforms\3bf06bc4c1bd36b84e10dd92e31d7b44\transformed\work-runtime-2.10.0\AndroidManifest.xml:123:13-99
+210            android:directBootAware="false"
+210-->[androidx.work:work-runtime:2.10.0] C:\Users\faisa\.gradle\caches\8.9\transforms\3bf06bc4c1bd36b84e10dd92e31d7b44\transformed\work-runtime-2.10.0\AndroidManifest.xml:124:13-44
+211            android:enabled="@bool/enable_system_alarm_service_default"
+211-->[androidx.work:work-runtime:2.10.0] C:\Users\faisa\.gradle\caches\8.9\transforms\3bf06bc4c1bd36b84e10dd92e31d7b44\transformed\work-runtime-2.10.0\AndroidManifest.xml:125:13-72
+212            android:exported="false" >
+212-->[androidx.work:work-runtime:2.10.0] C:\Users\faisa\.gradle\caches\8.9\transforms\3bf06bc4c1bd36b84e10dd92e31d7b44\transformed\work-runtime-2.10.0\AndroidManifest.xml:126:13-37
+213            <intent-filter>
+213-->[androidx.work:work-runtime:2.10.0] C:\Users\faisa\.gradle\caches\8.9\transforms\3bf06bc4c1bd36b84e10dd92e31d7b44\transformed\work-runtime-2.10.0\AndroidManifest.xml:128:13-130:29
+214                <action android:name="androidx.work.impl.background.systemalarm.UpdateProxies" />
+214-->[androidx.work:work-runtime:2.10.0] C:\Users\faisa\.gradle\caches\8.9\transforms\3bf06bc4c1bd36b84e10dd92e31d7b44\transformed\work-runtime-2.10.0\AndroidManifest.xml:129:17-98
+214-->[androidx.work:work-runtime:2.10.0] C:\Users\faisa\.gradle\caches\8.9\transforms\3bf06bc4c1bd36b84e10dd92e31d7b44\transformed\work-runtime-2.10.0\AndroidManifest.xml:129:25-95
+215            </intent-filter>
+216        </receiver>
+217        <receiver
+217-->[androidx.work:work-runtime:2.10.0] C:\Users\faisa\.gradle\caches\8.9\transforms\3bf06bc4c1bd36b84e10dd92e31d7b44\transformed\work-runtime-2.10.0\AndroidManifest.xml:132:9-142:20
+218            android:name="androidx.work.impl.diagnostics.DiagnosticsReceiver"
+218-->[androidx.work:work-runtime:2.10.0] C:\Users\faisa\.gradle\caches\8.9\transforms\3bf06bc4c1bd36b84e10dd92e31d7b44\transformed\work-runtime-2.10.0\AndroidManifest.xml:133:13-78
+219            android:directBootAware="false"
+219-->[androidx.work:work-runtime:2.10.0] C:\Users\faisa\.gradle\caches\8.9\transforms\3bf06bc4c1bd36b84e10dd92e31d7b44\transformed\work-runtime-2.10.0\AndroidManifest.xml:134:13-44
+220            android:enabled="true"
+220-->[androidx.work:work-runtime:2.10.0] C:\Users\faisa\.gradle\caches\8.9\transforms\3bf06bc4c1bd36b84e10dd92e31d7b44\transformed\work-runtime-2.10.0\AndroidManifest.xml:135:13-35
+221            android:exported="true"
+221-->[androidx.work:work-runtime:2.10.0] C:\Users\faisa\.gradle\caches\8.9\transforms\3bf06bc4c1bd36b84e10dd92e31d7b44\transformed\work-runtime-2.10.0\AndroidManifest.xml:136:13-36
+222            android:permission="android.permission.DUMP" >
+222-->[androidx.work:work-runtime:2.10.0] C:\Users\faisa\.gradle\caches\8.9\transforms\3bf06bc4c1bd36b84e10dd92e31d7b44\transformed\work-runtime-2.10.0\AndroidManifest.xml:137:13-57
+223            <intent-filter>
+223-->[androidx.work:work-runtime:2.10.0] C:\Users\faisa\.gradle\caches\8.9\transforms\3bf06bc4c1bd36b84e10dd92e31d7b44\transformed\work-runtime-2.10.0\AndroidManifest.xml:139:13-141:29
+224                <action android:name="androidx.work.diagnostics.REQUEST_DIAGNOSTICS" />
+224-->[androidx.work:work-runtime:2.10.0] C:\Users\faisa\.gradle\caches\8.9\transforms\3bf06bc4c1bd36b84e10dd92e31d7b44\transformed\work-runtime-2.10.0\AndroidManifest.xml:140:17-88
+224-->[androidx.work:work-runtime:2.10.0] C:\Users\faisa\.gradle\caches\8.9\transforms\3bf06bc4c1bd36b84e10dd92e31d7b44\transformed\work-runtime-2.10.0\AndroidManifest.xml:140:25-85
+225            </intent-filter>
+226        </receiver>
+227
+228        <service
+228-->[androidx.core:core-remoteviews:1.1.0] C:\Users\faisa\.gradle\caches\8.9\transforms\af0dcc0b59277955ee5a74ea3f695f86\transformed\core-remoteviews-1.1.0\AndroidManifest.xml:24:9-27:63
+229            android:name="androidx.core.widget.RemoteViewsCompatService"
+229-->[androidx.core:core-remoteviews:1.1.0] C:\Users\faisa\.gradle\caches\8.9\transforms\af0dcc0b59277955ee5a74ea3f695f86\transformed\core-remoteviews-1.1.0\AndroidManifest.xml:25:13-73
+230            android:permission="android.permission.BIND_REMOTEVIEWS" />
+230-->[androidx.core:core-remoteviews:1.1.0] C:\Users\faisa\.gradle\caches\8.9\transforms\af0dcc0b59277955ee5a74ea3f695f86\transformed\core-remoteviews-1.1.0\AndroidManifest.xml:26:13-69
+231
+232        <activity
+232-->[androidx.compose.ui:ui-tooling-android:1.7.6] C:\Users\faisa\.gradle\caches\8.9\transforms\6485b74a52cd627da80047c0f66a6b5c\transformed\ui-tooling-release\AndroidManifest.xml:23:9-25:39
+233            android:name="androidx.compose.ui.tooling.PreviewActivity"
+233-->[androidx.compose.ui:ui-tooling-android:1.7.6] C:\Users\faisa\.gradle\caches\8.9\transforms\6485b74a52cd627da80047c0f66a6b5c\transformed\ui-tooling-release\AndroidManifest.xml:24:13-71
+234            android:exported="true" />
+234-->[androidx.compose.ui:ui-tooling-android:1.7.6] C:\Users\faisa\.gradle\caches\8.9\transforms\6485b74a52cd627da80047c0f66a6b5c\transformed\ui-tooling-release\AndroidManifest.xml:25:13-36
+235
+236        <service
+236-->[androidx.room:room-runtime:2.6.1] C:\Users\faisa\.gradle\caches\8.9\transforms\c3af29fe7bba6d9f93c8fa062400d1c7\transformed\room-runtime-2.6.1\AndroidManifest.xml:24:9-28:63
+237            android:name="androidx.room.MultiInstanceInvalidationService"
+237-->[androidx.room:room-runtime:2.6.1] C:\Users\faisa\.gradle\caches\8.9\transforms\c3af29fe7bba6d9f93c8fa062400d1c7\transformed\room-runtime-2.6.1\AndroidManifest.xml:25:13-74
+238            android:directBootAware="true"
+238-->[androidx.room:room-runtime:2.6.1] C:\Users\faisa\.gradle\caches\8.9\transforms\c3af29fe7bba6d9f93c8fa062400d1c7\transformed\room-runtime-2.6.1\AndroidManifest.xml:26:13-43
+239            android:exported="false" />
+239-->[androidx.room:room-runtime:2.6.1] C:\Users\faisa\.gradle\caches\8.9\transforms\c3af29fe7bba6d9f93c8fa062400d1c7\transformed\room-runtime-2.6.1\AndroidManifest.xml:27:13-37
+240
+241        <receiver
+241-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\faisa\.gradle\caches\8.9\transforms\4839a20c82caaa1ba3d60275d4985568\transformed\profileinstaller-1.3.1\AndroidManifest.xml:34:9-52:20
+242            android:name="androidx.profileinstaller.ProfileInstallReceiver"
+242-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\faisa\.gradle\caches\8.9\transforms\4839a20c82caaa1ba3d60275d4985568\transformed\profileinstaller-1.3.1\AndroidManifest.xml:35:13-76
+243            android:directBootAware="false"
+243-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\faisa\.gradle\caches\8.9\transforms\4839a20c82caaa1ba3d60275d4985568\transformed\profileinstaller-1.3.1\AndroidManifest.xml:36:13-44
+244            android:enabled="true"
+244-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\faisa\.gradle\caches\8.9\transforms\4839a20c82caaa1ba3d60275d4985568\transformed\profileinstaller-1.3.1\AndroidManifest.xml:37:13-35
+245            android:exported="true"
+245-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\faisa\.gradle\caches\8.9\transforms\4839a20c82caaa1ba3d60275d4985568\transformed\profileinstaller-1.3.1\AndroidManifest.xml:38:13-36
+246            android:permission="android.permission.DUMP" >
+246-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\faisa\.gradle\caches\8.9\transforms\4839a20c82caaa1ba3d60275d4985568\transformed\profileinstaller-1.3.1\AndroidManifest.xml:39:13-57
+247            <intent-filter>
+247-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\faisa\.gradle\caches\8.9\transforms\4839a20c82caaa1ba3d60275d4985568\transformed\profileinstaller-1.3.1\AndroidManifest.xml:40:13-42:29
+248                <action android:name="androidx.profileinstaller.action.INSTALL_PROFILE" />
+248-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\faisa\.gradle\caches\8.9\transforms\4839a20c82caaa1ba3d60275d4985568\transformed\profileinstaller-1.3.1\AndroidManifest.xml:41:17-91
+248-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\faisa\.gradle\caches\8.9\transforms\4839a20c82caaa1ba3d60275d4985568\transformed\profileinstaller-1.3.1\AndroidManifest.xml:41:25-88
+249            </intent-filter>
+250            <intent-filter>
+250-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\faisa\.gradle\caches\8.9\transforms\4839a20c82caaa1ba3d60275d4985568\transformed\profileinstaller-1.3.1\AndroidManifest.xml:43:13-45:29
+251                <action android:name="androidx.profileinstaller.action.SKIP_FILE" />
+251-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\faisa\.gradle\caches\8.9\transforms\4839a20c82caaa1ba3d60275d4985568\transformed\profileinstaller-1.3.1\AndroidManifest.xml:44:17-85
+251-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\faisa\.gradle\caches\8.9\transforms\4839a20c82caaa1ba3d60275d4985568\transformed\profileinstaller-1.3.1\AndroidManifest.xml:44:25-82
+252            </intent-filter>
+253            <intent-filter>
+253-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\faisa\.gradle\caches\8.9\transforms\4839a20c82caaa1ba3d60275d4985568\transformed\profileinstaller-1.3.1\AndroidManifest.xml:46:13-48:29
+254                <action android:name="androidx.profileinstaller.action.SAVE_PROFILE" />
+254-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\faisa\.gradle\caches\8.9\transforms\4839a20c82caaa1ba3d60275d4985568\transformed\profileinstaller-1.3.1\AndroidManifest.xml:47:17-88
+254-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\faisa\.gradle\caches\8.9\transforms\4839a20c82caaa1ba3d60275d4985568\transformed\profileinstaller-1.3.1\AndroidManifest.xml:47:25-85
+255            </intent-filter>
+256            <intent-filter>
+256-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\faisa\.gradle\caches\8.9\transforms\4839a20c82caaa1ba3d60275d4985568\transformed\profileinstaller-1.3.1\AndroidManifest.xml:49:13-51:29
+257                <action android:name="androidx.profileinstaller.action.BENCHMARK_OPERATION" />
+257-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\faisa\.gradle\caches\8.9\transforms\4839a20c82caaa1ba3d60275d4985568\transformed\profileinstaller-1.3.1\AndroidManifest.xml:50:17-95
+257-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\faisa\.gradle\caches\8.9\transforms\4839a20c82caaa1ba3d60275d4985568\transformed\profileinstaller-1.3.1\AndroidManifest.xml:50:25-92
+258            </intent-filter>
+259        </receiver>
+260    </application>
+261
+262</manifest>

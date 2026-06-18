@@ -1,0 +1,4 @@
+com.ora.health.test.app-androidTest-0 D:\Women's App\Ora\app\build\generated\res\resValues\androidTest\debug
+com.ora.health.test.app-mergeDebugAndroidTestResources-1 D:\Women's App\Ora\app\build\intermediates\incremental\debugAndroidTest\mergeDebugAndroidTestResources\merged.dir
+com.ora.health.test.app-mergeDebugAndroidTestResources-2 D:\Women's App\Ora\app\build\intermediates\incremental\debugAndroidTest\mergeDebugAndroidTestResources\stripped.dir
+com.ora.health.test.app-debugAndroidTest-3 D:\Women's App\Ora\app\build\intermediates\merged_res\debugAndroidTest\mergeDebugAndroidTestResources

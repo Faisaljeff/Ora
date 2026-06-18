@@ -1,0 +1,874 @@
+-- Merging decision tree log ---
+provider#androidx.startup.InitializationProvider
+INJECTED from D:\Women's App\Ora\app\src\main\AndroidManifest.xml:32:9-41:20
+MERGED from [androidx.work:work-runtime:2.10.0] C:\Users\faisa\.gradle\caches\8.9\transforms\3bf06bc4c1bd36b84e10dd92e31d7b44\transformed\work-runtime-2.10.0\AndroidManifest.xml:29:9-37:20
+MERGED from [androidx.work:work-runtime:2.10.0] C:\Users\faisa\.gradle\caches\8.9\transforms\3bf06bc4c1bd36b84e10dd92e31d7b44\transformed\work-runtime-2.10.0\AndroidManifest.xml:29:9-37:20
+MERGED from [io.github.jan-tennert.supabase:gotrue-kt-android-debug:2.5.4] C:\Users\faisa\.gradle\caches\8.9\transforms\e1dbf98d6c43dcc3ef09d0d4d1f484de\transformed\gotrue-kt-debug\AndroidManifest.xml:9:9-17:20
+MERGED from [io.github.jan-tennert.supabase:gotrue-kt-android-debug:2.5.4] C:\Users\faisa\.gradle\caches\8.9\transforms\e1dbf98d6c43dcc3ef09d0d4d1f484de\transformed\gotrue-kt-debug\AndroidManifest.xml:9:9-17:20
+MERGED from [androidx.emoji2:emoji2:1.3.0] C:\Users\faisa\.gradle\caches\8.9\transforms\7b27c514fcd4b73caa0701ca158feb8b\transformed\emoji2-1.3.0\AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.emoji2:emoji2:1.3.0] C:\Users\faisa\.gradle\caches\8.9\transforms\7b27c514fcd4b73caa0701ca158feb8b\transformed\emoji2-1.3.0\AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.lifecycle:lifecycle-process:2.8.7] C:\Users\faisa\.gradle\caches\8.9\transforms\24bb6170ccba83c30df9adbdcccb1ae2\transformed\lifecycle-process-2.8.7\AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.lifecycle:lifecycle-process:2.8.7] C:\Users\faisa\.gradle\caches\8.9\transforms\24bb6170ccba83c30df9adbdcccb1ae2\transformed\lifecycle-process-2.8.7\AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\faisa\.gradle\caches\8.9\transforms\4839a20c82caaa1ba3d60275d4985568\transformed\profileinstaller-1.3.1\AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\faisa\.gradle\caches\8.9\transforms\4839a20c82caaa1ba3d60275d4985568\transformed\profileinstaller-1.3.1\AndroidManifest.xml:24:9-32:20
+MERGED from [com.russhwolf:multiplatform-settings-no-arg-android-debug:1.1.1] C:\Users\faisa\.gradle\caches\8.9\transforms\3ea604c1a6ba0d419ba7530932de26a0\transformed\multiplatform-settings-no-arg-debug\AndroidManifest.xml:24:9-32:20
+MERGED from [com.russhwolf:multiplatform-settings-no-arg-android-debug:1.1.1] C:\Users\faisa\.gradle\caches\8.9\transforms\3ea604c1a6ba0d419ba7530932de26a0\transformed\multiplatform-settings-no-arg-debug\AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\faisa\.gradle\caches\8.9\transforms\92b1b792f703c15deb6658ed26368dc8\transformed\startup-runtime-1.1.1\AndroidManifest.xml:26:9-30:34
+MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\faisa\.gradle\caches\8.9\transforms\92b1b792f703c15deb6658ed26368dc8\transformed\startup-runtime-1.1.1\AndroidManifest.xml:26:9-30:34
+	tools:node
+		ADDED from D:\Women's App\Ora\app\src\main\AndroidManifest.xml:36:13-31
+	android:authorities
+		INJECTED from D:\Women's App\Ora\app\src\main\AndroidManifest.xml
+		ADDED from D:\Women's App\Ora\app\src\main\AndroidManifest.xml:34:13-68
+	xmlns:tools
+		ADDED from D:\Women's App\Ora\app\src\main\AndroidManifest.xml:37:13-59
+	android:exported
+		ADDED from D:\Women's App\Ora\app\src\main\AndroidManifest.xml:35:13-37
+	android:name
+		ADDED from D:\Women's App\Ora\app\src\main\AndroidManifest.xml:33:13-67
+provider#androidx.core.content.FileProvider
+INJECTED from D:\Women's App\Ora\app\src\main\AndroidManifest.xml:44:9-52:20
+	android:grantUriPermissions
+		ADDED from D:\Women's App\Ora\app\src\main\AndroidManifest.xml:48:13-47
+	android:authorities
+		INJECTED from D:\Women's App\Ora\app\src\main\AndroidManifest.xml
+		ADDED from D:\Women's App\Ora\app\src\main\AndroidManifest.xml:46:13-64
+	android:exported
+		ADDED from D:\Women's App\Ora\app\src\main\AndroidManifest.xml:47:13-37
+	android:name
+		ADDED from D:\Women's App\Ora\app\src\main\AndroidManifest.xml:45:13-62
+manifest
+ADDED from D:\Women's App\Ora\app\src\main\AndroidManifest.xml:2:1-69:12
+INJECTED from D:\Women's App\Ora\app\src\main\AndroidManifest.xml:2:1-69:12
+INJECTED from D:\Women's App\Ora\app\src\main\AndroidManifest.xml:2:1-69:12
+INJECTED from D:\Women's App\Ora\app\src\main\AndroidManifest.xml:2:1-69:12
+MERGED from [androidx.glance:glance:1.1.1] C:\Users\faisa\.gradle\caches\8.9\transforms\a1b0541d709de18cc38b4755ad739607\transformed\glance-1.1.1\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.glance:glance-material3:1.1.1] C:\Users\faisa\.gradle\caches\8.9\transforms\faaf45b6477de6bba51c8c360d8d46fc\transformed\glance-material3-1.1.1\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.glance:glance-appwidget:1.1.1] C:\Users\faisa\.gradle\caches\8.9\transforms\031b4dc404b609a19cc91116665e68b2\transformed\glance-appwidget-1.1.1\AndroidManifest.xml:17:1-61:12
+MERGED from [androidx.biometric:biometric:1.2.0-alpha05] C:\Users\faisa\.gradle\caches\8.9\transforms\377f41221eb70db543aeb045a08cf7cb\transformed\biometric-1.2.0-alpha05\AndroidManifest.xml:17:1-27:12
+MERGED from [androidx.appcompat:appcompat:1.2.0] C:\Users\faisa\.gradle\caches\8.9\transforms\713b78f375fc59d7ddce9d4199535c7b\transformed\appcompat-1.2.0\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.work:work-runtime-ktx:2.10.0] C:\Users\faisa\.gradle\caches\8.9\transforms\3ef9fc28fa348581ac564626d2cc803a\transformed\work-runtime-ktx-2.10.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.hilt:hilt-work:1.2.0] C:\Users\faisa\.gradle\caches\8.9\transforms\c25dbd8bd17d232b18fd549a3f8e1cd7\transformed\hilt-work-1.2.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.work:work-runtime:2.10.0] C:\Users\faisa\.gradle\caches\8.9\transforms\3bf06bc4c1bd36b84e10dd92e31d7b44\transformed\work-runtime-2.10.0\AndroidManifest.xml:17:1-145:12
+MERGED from [androidx.core:core-remoteviews:1.1.0] C:\Users\faisa\.gradle\caches\8.9\transforms\af0dcc0b59277955ee5a74ea3f695f86\transformed\core-remoteviews-1.1.0\AndroidManifest.xml:17:1-30:12
+MERGED from [androidx.hilt:hilt-navigation-compose:1.2.0] C:\Users\faisa\.gradle\caches\8.9\transforms\39c8df7bcbb39a02f02e798e378fec4d\transformed\hilt-navigation-compose-1.2.0\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.hilt:hilt-navigation:1.2.0] C:\Users\faisa\.gradle\caches\8.9\transforms\cabc076f9e21ebf20f755a89207c3c0b\transformed\hilt-navigation-1.2.0\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.navigation:navigation-common:2.8.5] C:\Users\faisa\.gradle\caches\8.9\transforms\38a64b816bc22ada98bdd9eca4b1a978\transformed\navigation-common-2.8.5\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.navigation:navigation-runtime:2.8.5] C:\Users\faisa\.gradle\caches\8.9\transforms\0227398eae540d32a680ec3050fe8a46\transformed\navigation-runtime-2.8.5\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.navigation:navigation-common-ktx:2.8.5] C:\Users\faisa\.gradle\caches\8.9\transforms\f5c48e4be7050d4d22113ea546347a9a\transformed\navigation-common-ktx-2.8.5\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.navigation:navigation-runtime-ktx:2.8.5] C:\Users\faisa\.gradle\caches\8.9\transforms\533dc65c76cd20071b96165c56e2770d\transformed\navigation-runtime-ktx-2.8.5\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.navigation:navigation-compose:2.8.5] C:\Users\faisa\.gradle\caches\8.9\transforms\579940790f281e5a49a401f8d0a2de37\transformed\navigation-compose-2.8.5\AndroidManifest.xml:2:1-7:12
+MERGED from [com.google.dagger:hilt-android:2.53] C:\Users\faisa\.gradle\caches\8.9\transforms\c5345734e0a3bdc666981955700937a0\transformed\hilt-android-2.53\AndroidManifest.xml:16:1-19:12
+MERGED from [androidx.fragment:fragment:1.5.1] C:\Users\faisa\.gradle\caches\8.9\transforms\cccb30c3c692feeb0dded4ee96f84934\transformed\fragment-1.5.1\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.activity:activity:1.9.3] C:\Users\faisa\.gradle\caches\8.9\transforms\ef53350ba4ca89d4a8ba7d7297bedf53\transformed\activity-1.9.3\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.activity:activity-ktx:1.9.3] C:\Users\faisa\.gradle\caches\8.9\transforms\de6477f66ccd5aa01c7e87e3e9180fb9\transformed\activity-ktx-1.9.3\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.material3:material3-android:1.3.1] C:\Users\faisa\.gradle\caches\8.9\transforms\999fd708bcb3ab9ae3514e827a6c0e48\transformed\material3-release\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.compose.material:material-android:1.7.6] C:\Users\faisa\.gradle\caches\8.9\transforms\c0f94ca9c97ddd0b610dd6e3496ab22d\transformed\material-release\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.material:material-ripple-android:1.7.6] C:\Users\faisa\.gradle\caches\8.9\transforms\a093c52b0395bba09526642bf40635bf\transformed\material-ripple-release\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.foundation:foundation-android:1.7.6] C:\Users\faisa\.gradle\caches\8.9\transforms\6c69891fa5f8a7f38e7bd1506e0cacb7\transformed\foundation-release\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.foundation:foundation-layout-android:1.7.6] C:\Users\faisa\.gradle\caches\8.9\transforms\ed2dde040812a096087eb5a5b2e89a8a\transformed\foundation-layout-release\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.animation:animation-core-android:1.7.6] C:\Users\faisa\.gradle\caches\8.9\transforms\a10f040610a14118fb0cb726c2e77073\transformed\animation-core-release\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.animation:animation-android:1.7.6] C:\Users\faisa\.gradle\caches\8.9\transforms\bf971ac638d720955f019d17d6956102\transformed\animation-release\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-tooling-data-android:1.7.6] C:\Users\faisa\.gradle\caches\8.9\transforms\97d2154e47a8911f60c487209e88a709\transformed\ui-tooling-data-release\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-text-android:1.7.6] C:\Users\faisa\.gradle\caches\8.9\transforms\4d577b1853ab2430aaad930cb23da7b9\transformed\ui-text-release\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-util-android:1.7.6] C:\Users\faisa\.gradle\caches\8.9\transforms\bdad5014595c4424691500c77a309033\transformed\ui-util-release\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-geometry-android:1.7.6] C:\Users\faisa\.gradle\caches\8.9\transforms\23db5a64243d969b7772facfbd4785e6\transformed\ui-geometry-release\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-unit-android:1.7.6] C:\Users\faisa\.gradle\caches\8.9\transforms\d8034ac41929f85c572acae81f92b523\transformed\ui-unit-release\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-tooling-preview-android:1.7.6] C:\Users\faisa\.gradle\caches\8.9\transforms\ef29ad48c8e5d06515b6b8adf7eadbd8\transformed\ui-tooling-preview-release\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.compose.ui:ui-graphics-android:1.7.6] C:\Users\faisa\.gradle\caches\8.9\transforms\dbb9877dbee6f767f7e9eced9cd19d08\transformed\ui-graphics-release\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-tooling-android:1.7.6] C:\Users\faisa\.gradle\caches\8.9\transforms\6485b74a52cd627da80047c0f66a6b5c\transformed\ui-tooling-release\AndroidManifest.xml:17:1-28:12
+MERGED from [androidx.activity:activity-compose:1.9.3] C:\Users\faisa\.gradle\caches\8.9\transforms\8e53184538ae453a6d1292286122120c\transformed\activity-compose-1.9.3\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.loader:loader:1.0.0] C:\Users\faisa\.gradle\caches\8.9\transforms\f0f54038b9cf827ca9750e117853752b\transformed\loader-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.savedstate:savedstate-ktx:1.2.1] C:\Users\faisa\.gradle\caches\8.9\transforms\dc9d1c182bd4d4cd96eb35aadd6265e9\transformed\savedstate-ktx-1.2.1\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.savedstate:savedstate:1.2.1] C:\Users\faisa\.gradle\caches\8.9\transforms\18aacfc3b388ebecba7124350bcf41d5\transformed\savedstate-1.2.1\AndroidManifest.xml:17:1-22:12
+MERGED from [io.github.jan-tennert.supabase:postgrest-kt-android-debug:2.5.4] C:\Users\faisa\.gradle\caches\8.9\transforms\7296b13f599b4cb7d86a6fc58f122b22\transformed\postgrest-kt-debug\AndroidManifest.xml:2:1-7:12
+MERGED from [io.github.jan-tennert.supabase:gotrue-kt-android-debug:2.5.4] C:\Users\faisa\.gradle\caches\8.9\transforms\e1dbf98d6c43dcc3ef09d0d4d1f484de\transformed\gotrue-kt-debug\AndroidManifest.xml:2:1-20:12
+MERGED from [io.github.jan-tennert.supabase:supabase-kt-android-debug:2.5.4] C:\Users\faisa\.gradle\caches\8.9\transforms\d82bdb7b1f7530462e26d83665c40d8f\transformed\supabase-kt-debug\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.emoji2:emoji2:1.3.0] C:\Users\faisa\.gradle\caches\8.9\transforms\7b27c514fcd4b73caa0701ca158feb8b\transformed\emoji2-1.3.0\AndroidManifest.xml:17:1-35:12
+MERGED from [androidx.lifecycle:lifecycle-process:2.8.7] C:\Users\faisa\.gradle\caches\8.9\transforms\24bb6170ccba83c30df9adbdcccb1ae2\transformed\lifecycle-process-2.8.7\AndroidManifest.xml:17:1-35:12
+MERGED from [androidx.lifecycle:lifecycle-livedata-core-ktx:2.8.7] C:\Users\faisa\.gradle\caches\8.9\transforms\f32c51606bbbba497e75f3abbbd87c00\transformed\lifecycle-livedata-core-ktx-2.8.7\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.lifecycle:lifecycle-runtime-ktx-android:2.8.7] C:\Users\faisa\.gradle\caches\8.9\transforms\90f0292174ae5e23eaa41208c7e9a31a\transformed\lifecycle-runtime-ktx-release\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel:2.8.7] C:\Users\faisa\.gradle\caches\8.9\transforms\3e8853524ec7008007408d05bc2f4ed3\transformed\lifecycle-viewmodel-2.8.7\AndroidManifest.xml:2:1-5:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-android:2.8.7] C:\Users\faisa\.gradle\caches\8.9\transforms\8f0149ef349a3257131ff1b93704114c\transformed\lifecycle-viewmodel-release\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-runtime-android:2.8.7] C:\Users\faisa\.gradle\caches\8.9\transforms\1264ea342e41a1c26882b07e3e0cec8e\transformed\lifecycle-runtime-release\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-service:2.8.7] C:\Users\faisa\.gradle\caches\8.9\transforms\d8dce2c3674c11770637029b58c10123\transformed\lifecycle-service-2.8.7\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.lifecycle:lifecycle-livedata:2.8.7] C:\Users\faisa\.gradle\caches\8.9\transforms\ee153eeb3903ff03e183af99c2dd939e\transformed\lifecycle-livedata-2.8.7\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-ktx:2.8.7] C:\Users\faisa\.gradle\caches\8.9\transforms\ee055fc20c7f8bf943fa7da167060faf\transformed\lifecycle-viewmodel-ktx-2.8.7\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-savedstate:2.8.7] C:\Users\faisa\.gradle\caches\8.9\transforms\c046c0d2ed472df14d01c86385fa8fb0\transformed\lifecycle-viewmodel-savedstate-2.8.7\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.8.7] C:\Users\faisa\.gradle\caches\8.9\transforms\e9e4d568893764fa52d2241a77a119c9\transformed\lifecycle-livedata-core-2.8.7\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-runtime-compose-android:2.8.7] C:\Users\faisa\.gradle\caches\8.9\transforms\3565fa88b64ff5b1e3dd73d069725367\transformed\lifecycle-runtime-compose-release\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-compose-android:2.8.7] C:\Users\faisa\.gradle\caches\8.9\transforms\12c192c2e2a25015dba1852021079cae\transformed\lifecycle-viewmodel-compose-release\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.material:material-icons-extended-android:1.7.6] C:\Users\faisa\.gradle\caches\8.9\transforms\808dfaa24efdfcc90fd6d2305f1e6f23\transformed\material-icons-extended-release\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.material:material-icons-core-android:1.7.6] C:\Users\faisa\.gradle\caches\8.9\transforms\6fd6ff937792bd4ec19bfbe6b5a1bec5\transformed\material-icons-core-release\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-android:1.7.6] C:\Users\faisa\.gradle\caches\8.9\transforms\bc77b365bd9914e0a3bcd104cb77b817\transformed\ui-release\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.viewpager:viewpager:1.0.0] C:\Users\faisa\.gradle\caches\8.9\transforms\f73edcd3398d5789043ebd68e77de457\transformed\viewpager-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.appcompat:appcompat-resources:1.2.0] C:\Users\faisa\.gradle\caches\8.9\transforms\ffb82d9f7f205713e11e4f81d4acf8d2\transformed\appcompat-resources-1.2.0\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.drawerlayout:drawerlayout:1.0.0] C:\Users\faisa\.gradle\caches\8.9\transforms\ff218d7abb69e6918f3e44a9f0493904\transformed\drawerlayout-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.browser:browser:1.8.0] C:\Users\faisa\.gradle\caches\8.9\transforms\ded1f2260863626ea384645a1b09aa3a\transformed\browser-1.8.0\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.autofill:autofill:1.0.0] C:\Users\faisa\.gradle\caches\8.9\transforms\29ae50430d32cc4ba02fdd63f92a8d4b\transformed\autofill-1.0.0\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.graphics:graphics-path:1.0.1] C:\Users\faisa\.gradle\caches\8.9\transforms\8ab4388d03ed245cd8e1517de80ea358\transformed\graphics-path-1.0.1\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.customview:customview:1.0.0] C:\Users\faisa\.gradle\caches\8.9\transforms\dd205b21469313e90f6c852e4e27f84d\transformed\customview-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.vectordrawable:vectordrawable-animated:1.1.0] C:\Users\faisa\.gradle\caches\8.9\transforms\f40609d99338f9fa7467d6f246cb0fc5\transformed\vectordrawable-animated-1.1.0\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.vectordrawable:vectordrawable:1.1.0] C:\Users\faisa\.gradle\caches\8.9\transforms\7e72e02183b092c8fde6c5973706e5f1\transformed\vectordrawable-1.1.0\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.core:core:1.15.0] C:\Users\faisa\.gradle\caches\8.9\transforms\453af01b435a16401c32221f0fa4624a\transformed\core-1.15.0\AndroidManifest.xml:17:1-30:12
+MERGED from [androidx.customview:customview-poolingcontainer:1.0.0] C:\Users\faisa\.gradle\caches\8.9\transforms\fa40df80e01688fb060cd607bab8a32a\transformed\customview-poolingcontainer-1.0.0\AndroidManifest.xml:17:1-23:12
+MERGED from [androidx.core:core-ktx:1.15.0] C:\Users\faisa\.gradle\caches\8.9\transforms\8e8dadba0abe6303e7f4994d616f0274\transformed\core-ktx-1.15.0\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.room:room-runtime:2.6.1] C:\Users\faisa\.gradle\caches\8.9\transforms\c3af29fe7bba6d9f93c8fa062400d1c7\transformed\room-runtime-2.6.1\AndroidManifest.xml:17:1-31:12
+MERGED from [androidx.room:room-ktx:2.6.1] C:\Users\faisa\.gradle\caches\8.9\transforms\4123dbedf107cb4881c9ac1f8b1eb827\transformed\room-ktx-2.6.1\AndroidManifest.xml:17:1-22:12
+MERGED from [net.zetetic:android-database-sqlcipher:4.5.4] C:\Users\faisa\.gradle\caches\8.9\transforms\4c13a3819387bc3a7b344958a1314bbb\transformed\android-database-sqlcipher-4.5.4\AndroidManifest.xml:2:1-9:12
+MERGED from [androidx.sqlite:sqlite-framework-android:2.5.0] C:\Users\faisa\.gradle\caches\8.9\transforms\1574e8779ef97ac697978e5a129c4ee4\transformed\sqlite-framework-release\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.sqlite:sqlite-android:2.5.0] C:\Users\faisa\.gradle\caches\8.9\transforms\00bd4f8299ec9e72548f32370986ee00\transformed\sqlite-release\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.sqlite:sqlite-ktx:2.5.0] C:\Users\faisa\.gradle\caches\8.9\transforms\ca5d2ea2f05e5ec9db236c847e7805e6\transformed\sqlite-ktx-2.5.0\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.datastore:datastore-core-android:1.1.2] C:\Users\faisa\.gradle\caches\8.9\transforms\0059f0bd15e6805f59e5997b558614a2\transformed\datastore-core-release\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.datastore:datastore-android:1.1.2] C:\Users\faisa\.gradle\caches\8.9\transforms\6af94c03a3d2c3a1070a057fabd2b84c\transformed\datastore-release\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.datastore:datastore-preferences-android:1.1.2] C:\Users\faisa\.gradle\caches\8.9\transforms\7a1a44d5cdde8a2795c72b3ed610f9c3\transformed\datastore-preferences-release\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.compose.runtime:runtime-saveable-android:1.7.6] C:\Users\faisa\.gradle\caches\8.9\transforms\acc1cd522d44f5927d70255acb011897\transformed\runtime-saveable-release\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.runtime:runtime-android:1.7.6] C:\Users\faisa\.gradle\caches\8.9\transforms\c8e73958bb79695b237528f6be7f2134\transformed\runtime-release\AndroidManifest.xml:2:1-7:12
+MERGED from [com.russhwolf:multiplatform-settings-coroutines-android-debug:1.1.1] C:\Users\faisa\.gradle\caches\8.9\transforms\c240ad541e340211d4fee3dd6683cdf9\transformed\multiplatform-settings-coroutines-debug\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.security:security-crypto:1.1.0-alpha06] C:\Users\faisa\.gradle\caches\8.9\transforms\7a52ddc554e815f8d580a17b52847c46\transformed\security-crypto-1.1.0-alpha06\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.arch.core:core-runtime:2.2.0] C:\Users\faisa\.gradle\caches\8.9\transforms\335aab159891b8e6be5670331414502f\transformed\core-runtime-2.2.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.interpolator:interpolator:1.0.0] C:\Users\faisa\.gradle\caches\8.9\transforms\7b316192c362940772b48758ca60062e\transformed\interpolator-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\faisa\.gradle\caches\8.9\transforms\4839a20c82caaa1ba3d60275d4985568\transformed\profileinstaller-1.3.1\AndroidManifest.xml:17:1-55:12
+MERGED from [com.russhwolf:multiplatform-settings-no-arg-android-debug:1.1.1] C:\Users\faisa\.gradle\caches\8.9\transforms\3ea604c1a6ba0d419ba7530932de26a0\transformed\multiplatform-settings-no-arg-debug\AndroidManifest.xml:17:1-35:12
+MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\faisa\.gradle\caches\8.9\transforms\92b1b792f703c15deb6658ed26368dc8\transformed\startup-runtime-1.1.1\AndroidManifest.xml:17:1-33:12
+MERGED from [androidx.tracing:tracing-ktx:1.2.0] C:\Users\faisa\.gradle\caches\8.9\transforms\93ee69d68886d0fa25ad55f58898768c\transformed\tracing-ktx-1.2.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.tracing:tracing:1.2.0] C:\Users\faisa\.gradle\caches\8.9\transforms\705472210e949c5b4f9b53d2834293c9\transformed\tracing-1.2.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] C:\Users\faisa\.gradle\caches\8.9\transforms\6f02a5364973ae5ab75701952907fa1b\transformed\versionedparcelable-1.1.1\AndroidManifest.xml:17:1-27:12
+MERGED from [androidx.cursoradapter:cursoradapter:1.0.0] C:\Users\faisa\.gradle\caches\8.9\transforms\ecb3cdc2cba23ad82c4559194a62bfb5\transformed\cursoradapter-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.annotation:annotation-experimental:1.4.1] C:\Users\faisa\.gradle\caches\8.9\transforms\07586a85fda10c4ed481ebd9544b5764\transformed\annotation-experimental-1.4.1\AndroidManifest.xml:2:1-7:12
+MERGED from [com.soywiz.korlibs.krypto:krypto-android:4.0.10] C:\Users\faisa\.gradle\caches\8.9\transforms\37a15a822dc1ec6cc018421a7e2fd730\transformed\krypto-debug\AndroidManifest.xml:2:1-9:12
+MERGED from [co.touchlab:kermit-android-debug:2.0.4] C:\Users\faisa\.gradle\caches\8.9\transforms\6e7caea1eb1cf9438714a9ee61f10cb4\transformed\kermit-debug\AndroidManifest.xml:2:1-7:12
+MERGED from [com.russhwolf:multiplatform-settings-android-debug:1.1.1] C:\Users\faisa\.gradle\caches\8.9\transforms\40280ee4035801f901c183c0789bcb6d\transformed\multiplatform-settings-debug\AndroidManifest.xml:2:1-7:12
+MERGED from [co.touchlab:kermit-core-android-debug:2.0.4] C:\Users\faisa\.gradle\caches\8.9\transforms\36cdc74c8c65c3e17832cbb99c1a4cc8\transformed\kermit-core-debug\AndroidManifest.xml:2:1-7:12
+MERGED from [com.google.dagger:dagger-lint-aar:2.53] C:\Users\faisa\.gradle\caches\8.9\transforms\612afe5ecf1bb6f37983719a53408740\transformed\dagger-lint-aar-2.53\AndroidManifest.xml:16:1-19:12
+	package
+		INJECTED from D:\Women's App\Ora\app\src\main\AndroidManifest.xml
+	android:versionName
+		INJECTED from D:\Women's App\Ora\app\src\main\AndroidManifest.xml
+	android:versionCode
+		INJECTED from D:\Women's App\Ora\app\src\main\AndroidManifest.xml
+	xmlns:android
+		ADDED from D:\Women's App\Ora\app\src\main\AndroidManifest.xml:2:11-69
+uses-permission#android.permission.INTERNET
+ADDED from D:\Women's App\Ora\app\src\main\AndroidManifest.xml:4:5-67
+	android:name
+		ADDED from D:\Women's App\Ora\app\src\main\AndroidManifest.xml:4:22-64
+uses-permission#android.permission.USE_BIOMETRIC
+ADDED from D:\Women's App\Ora\app\src\main\AndroidManifest.xml:5:5-72
+MERGED from [androidx.biometric:biometric:1.2.0-alpha05] C:\Users\faisa\.gradle\caches\8.9\transforms\377f41221eb70db543aeb045a08cf7cb\transformed\biometric-1.2.0-alpha05\AndroidManifest.xml:22:5-72
+MERGED from [androidx.biometric:biometric:1.2.0-alpha05] C:\Users\faisa\.gradle\caches\8.9\transforms\377f41221eb70db543aeb045a08cf7cb\transformed\biometric-1.2.0-alpha05\AndroidManifest.xml:22:5-72
+	android:name
+		ADDED from D:\Women's App\Ora\app\src\main\AndroidManifest.xml:5:22-69
+uses-permission#android.permission.USE_FINGERPRINT
+ADDED from D:\Women's App\Ora\app\src\main\AndroidManifest.xml:6:5-74
+MERGED from [androidx.biometric:biometric:1.2.0-alpha05] C:\Users\faisa\.gradle\caches\8.9\transforms\377f41221eb70db543aeb045a08cf7cb\transformed\biometric-1.2.0-alpha05\AndroidManifest.xml:25:5-74
+MERGED from [androidx.biometric:biometric:1.2.0-alpha05] C:\Users\faisa\.gradle\caches\8.9\transforms\377f41221eb70db543aeb045a08cf7cb\transformed\biometric-1.2.0-alpha05\AndroidManifest.xml:25:5-74
+	android:name
+		ADDED from D:\Women's App\Ora\app\src\main\AndroidManifest.xml:6:22-71
+uses-permission#android.permission.POST_NOTIFICATIONS
+ADDED from D:\Women's App\Ora\app\src\main\AndroidManifest.xml:8:5-77
+	android:name
+		ADDED from D:\Women's App\Ora\app\src\main\AndroidManifest.xml:8:22-74
+application
+ADDED from D:\Women's App\Ora\app\src\main\AndroidManifest.xml:10:5-67:19
+INJECTED from D:\Women's App\Ora\app\src\main\AndroidManifest.xml:10:5-67:19
+MERGED from [androidx.glance:glance-appwidget:1.1.1] C:\Users\faisa\.gradle\caches\8.9\transforms\031b4dc404b609a19cc91116665e68b2\transformed\glance-appwidget-1.1.1\AndroidManifest.xml:22:5-59:19
+MERGED from [androidx.glance:glance-appwidget:1.1.1] C:\Users\faisa\.gradle\caches\8.9\transforms\031b4dc404b609a19cc91116665e68b2\transformed\glance-appwidget-1.1.1\AndroidManifest.xml:22:5-59:19
+MERGED from [androidx.work:work-runtime:2.10.0] C:\Users\faisa\.gradle\caches\8.9\transforms\3bf06bc4c1bd36b84e10dd92e31d7b44\transformed\work-runtime-2.10.0\AndroidManifest.xml:28:5-143:19
+MERGED from [androidx.work:work-runtime:2.10.0] C:\Users\faisa\.gradle\caches\8.9\transforms\3bf06bc4c1bd36b84e10dd92e31d7b44\transformed\work-runtime-2.10.0\AndroidManifest.xml:28:5-143:19
+MERGED from [androidx.core:core-remoteviews:1.1.0] C:\Users\faisa\.gradle\caches\8.9\transforms\af0dcc0b59277955ee5a74ea3f695f86\transformed\core-remoteviews-1.1.0\AndroidManifest.xml:23:5-28:19
+MERGED from [androidx.core:core-remoteviews:1.1.0] C:\Users\faisa\.gradle\caches\8.9\transforms\af0dcc0b59277955ee5a74ea3f695f86\transformed\core-remoteviews-1.1.0\AndroidManifest.xml:23:5-28:19
+MERGED from [androidx.compose.ui:ui-tooling-android:1.7.6] C:\Users\faisa\.gradle\caches\8.9\transforms\6485b74a52cd627da80047c0f66a6b5c\transformed\ui-tooling-release\AndroidManifest.xml:22:5-26:19
+MERGED from [androidx.compose.ui:ui-tooling-android:1.7.6] C:\Users\faisa\.gradle\caches\8.9\transforms\6485b74a52cd627da80047c0f66a6b5c\transformed\ui-tooling-release\AndroidManifest.xml:22:5-26:19
+MERGED from [io.github.jan-tennert.supabase:gotrue-kt-android-debug:2.5.4] C:\Users\faisa\.gradle\caches\8.9\transforms\e1dbf98d6c43dcc3ef09d0d4d1f484de\transformed\gotrue-kt-debug\AndroidManifest.xml:8:5-18:19
+MERGED from [io.github.jan-tennert.supabase:gotrue-kt-android-debug:2.5.4] C:\Users\faisa\.gradle\caches\8.9\transforms\e1dbf98d6c43dcc3ef09d0d4d1f484de\transformed\gotrue-kt-debug\AndroidManifest.xml:8:5-18:19
+MERGED from [androidx.emoji2:emoji2:1.3.0] C:\Users\faisa\.gradle\caches\8.9\transforms\7b27c514fcd4b73caa0701ca158feb8b\transformed\emoji2-1.3.0\AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.emoji2:emoji2:1.3.0] C:\Users\faisa\.gradle\caches\8.9\transforms\7b27c514fcd4b73caa0701ca158feb8b\transformed\emoji2-1.3.0\AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.lifecycle:lifecycle-process:2.8.7] C:\Users\faisa\.gradle\caches\8.9\transforms\24bb6170ccba83c30df9adbdcccb1ae2\transformed\lifecycle-process-2.8.7\AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.lifecycle:lifecycle-process:2.8.7] C:\Users\faisa\.gradle\caches\8.9\transforms\24bb6170ccba83c30df9adbdcccb1ae2\transformed\lifecycle-process-2.8.7\AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.core:core:1.15.0] C:\Users\faisa\.gradle\caches\8.9\transforms\453af01b435a16401c32221f0fa4624a\transformed\core-1.15.0\AndroidManifest.xml:28:5-89
+MERGED from [androidx.core:core:1.15.0] C:\Users\faisa\.gradle\caches\8.9\transforms\453af01b435a16401c32221f0fa4624a\transformed\core-1.15.0\AndroidManifest.xml:28:5-89
+MERGED from [androidx.room:room-runtime:2.6.1] C:\Users\faisa\.gradle\caches\8.9\transforms\c3af29fe7bba6d9f93c8fa062400d1c7\transformed\room-runtime-2.6.1\AndroidManifest.xml:23:5-29:19
+MERGED from [androidx.room:room-runtime:2.6.1] C:\Users\faisa\.gradle\caches\8.9\transforms\c3af29fe7bba6d9f93c8fa062400d1c7\transformed\room-runtime-2.6.1\AndroidManifest.xml:23:5-29:19
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\faisa\.gradle\caches\8.9\transforms\4839a20c82caaa1ba3d60275d4985568\transformed\profileinstaller-1.3.1\AndroidManifest.xml:23:5-53:19
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\faisa\.gradle\caches\8.9\transforms\4839a20c82caaa1ba3d60275d4985568\transformed\profileinstaller-1.3.1\AndroidManifest.xml:23:5-53:19
+MERGED from [com.russhwolf:multiplatform-settings-no-arg-android-debug:1.1.1] C:\Users\faisa\.gradle\caches\8.9\transforms\3ea604c1a6ba0d419ba7530932de26a0\transformed\multiplatform-settings-no-arg-debug\AndroidManifest.xml:23:5-33:19
+MERGED from [com.russhwolf:multiplatform-settings-no-arg-android-debug:1.1.1] C:\Users\faisa\.gradle\caches\8.9\transforms\3ea604c1a6ba0d419ba7530932de26a0\transformed\multiplatform-settings-no-arg-debug\AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\faisa\.gradle\caches\8.9\transforms\92b1b792f703c15deb6658ed26368dc8\transformed\startup-runtime-1.1.1\AndroidManifest.xml:25:5-31:19
+MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\faisa\.gradle\caches\8.9\transforms\92b1b792f703c15deb6658ed26368dc8\transformed\startup-runtime-1.1.1\AndroidManifest.xml:25:5-31:19
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] C:\Users\faisa\.gradle\caches\8.9\transforms\6f02a5364973ae5ab75701952907fa1b\transformed\versionedparcelable-1.1.1\AndroidManifest.xml:24:5-25:19
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] C:\Users\faisa\.gradle\caches\8.9\transforms\6f02a5364973ae5ab75701952907fa1b\transformed\versionedparcelable-1.1.1\AndroidManifest.xml:24:5-25:19
+	android:extractNativeLibs
+		INJECTED from D:\Women's App\Ora\app\src\main\AndroidManifest.xml
+	android:appComponentFactory
+		ADDED from [androidx.core:core:1.15.0] C:\Users\faisa\.gradle\caches\8.9\transforms\453af01b435a16401c32221f0fa4624a\transformed\core-1.15.0\AndroidManifest.xml:28:18-86
+	android:supportsRtl
+		ADDED from D:\Women's App\Ora\app\src\main\AndroidManifest.xml:18:9-35
+	android:label
+		ADDED from D:\Women's App\Ora\app\src\main\AndroidManifest.xml:16:9-41
+	android:fullBackupContent
+		ADDED from D:\Women's App\Ora\app\src\main\AndroidManifest.xml:14:9-42
+	android:roundIcon
+		ADDED from D:\Women's App\Ora\app\src\main\AndroidManifest.xml:17:9-54
+	android:icon
+		ADDED from D:\Women's App\Ora\app\src\main\AndroidManifest.xml:15:9-43
+	android:allowBackup
+		ADDED from D:\Women's App\Ora\app\src\main\AndroidManifest.xml:12:9-36
+	android:theme
+		ADDED from D:\Women's App\Ora\app\src\main\AndroidManifest.xml:19:9-41
+	android:dataExtractionRules
+		ADDED from D:\Women's App\Ora\app\src\main\AndroidManifest.xml:13:9-65
+	android:name
+		ADDED from D:\Women's App\Ora\app\src\main\AndroidManifest.xml:11:9-39
+activity#com.ora.health.MainActivity
+ADDED from D:\Women's App\Ora\app\src\main\AndroidManifest.xml:21:9-29:20
+	android:windowSoftInputMode
+		ADDED from D:\Women's App\Ora\app\src\main\AndroidManifest.xml:24:13-55
+	android:exported
+		ADDED from D:\Women's App\Ora\app\src\main\AndroidManifest.xml:23:13-36
+	android:name
+		ADDED from D:\Women's App\Ora\app\src\main\AndroidManifest.xml:22:13-41
+intent-filter#action:name:android.intent.action.MAIN+category:name:android.intent.category.LAUNCHER
+ADDED from D:\Women's App\Ora\app\src\main\AndroidManifest.xml:25:13-28:29
+action#android.intent.action.MAIN
+ADDED from D:\Women's App\Ora\app\src\main\AndroidManifest.xml:26:17-69
+	android:name
+		ADDED from D:\Women's App\Ora\app\src\main\AndroidManifest.xml:26:25-66
+category#android.intent.category.LAUNCHER
+ADDED from D:\Women's App\Ora\app\src\main\AndroidManifest.xml:27:17-77
+	android:name
+		ADDED from D:\Women's App\Ora\app\src\main\AndroidManifest.xml:27:27-74
+receiver#com.ora.health.widget.OraWidgetReceiver
+ADDED from D:\Women's App\Ora\app\src\main\AndroidManifest.xml:55:9-65:20
+	xmlns:tools
+		ADDED from D:\Women's App\Ora\app\src\main\AndroidManifest.xml:58:13-59
+	android:exported
+		ADDED from D:\Women's App\Ora\app\src\main\AndroidManifest.xml:57:13-37
+	android:name
+		ADDED from D:\Women's App\Ora\app\src\main\AndroidManifest.xml:56:13-53
+intent-filter#action:name:android.appwidget.action.APPWIDGET_UPDATE
+ADDED from D:\Women's App\Ora\app\src\main\AndroidManifest.xml:59:13-61:29
+action#android.appwidget.action.APPWIDGET_UPDATE
+ADDED from D:\Women's App\Ora\app\src\main\AndroidManifest.xml:60:17-84
+	android:name
+		ADDED from D:\Women's App\Ora\app\src\main\AndroidManifest.xml:60:25-81
+meta-data#android.appwidget.provider
+ADDED from D:\Women's App\Ora\app\src\main\AndroidManifest.xml:62:13-64:59
+	android:resource
+		ADDED from D:\Women's App\Ora\app\src\main\AndroidManifest.xml:64:17-56
+	android:name
+		ADDED from D:\Women's App\Ora\app\src\main\AndroidManifest.xml:63:17-58
+meta-data#androidx.work.WorkManagerInitializer
+ADDED from D:\Women's App\Ora\app\src\main\AndroidManifest.xml:38:13-40:52
+MERGED from [androidx.work:work-runtime:2.10.0] C:\Users\faisa\.gradle\caches\8.9\transforms\3bf06bc4c1bd36b84e10dd92e31d7b44\transformed\work-runtime-2.10.0\AndroidManifest.xml:34:13-36:52
+MERGED from [androidx.work:work-runtime:2.10.0] C:\Users\faisa\.gradle\caches\8.9\transforms\3bf06bc4c1bd36b84e10dd92e31d7b44\transformed\work-runtime-2.10.0\AndroidManifest.xml:34:13-36:52
+	android:value
+		ADDED from D:\Women's App\Ora\app\src\main\AndroidManifest.xml:40:17-49
+	android:name
+		ADDED from D:\Women's App\Ora\app\src\main\AndroidManifest.xml:39:17-68
+meta-data#android.support.FILE_PROVIDER_PATHS
+ADDED from D:\Women's App\Ora\app\src\main\AndroidManifest.xml:49:13-51:54
+	android:resource
+		ADDED from D:\Women's App\Ora\app\src\main\AndroidManifest.xml:51:17-51
+	android:name
+		ADDED from D:\Women's App\Ora\app\src\main\AndroidManifest.xml:50:17-67
+uses-sdk
+INJECTED from D:\Women's App\Ora\app\src\main\AndroidManifest.xml reason: use-sdk injection requested
+INJECTED from D:\Women's App\Ora\app\src\main\AndroidManifest.xml
+INJECTED from D:\Women's App\Ora\app\src\main\AndroidManifest.xml
+MERGED from [androidx.glance:glance:1.1.1] C:\Users\faisa\.gradle\caches\8.9\transforms\a1b0541d709de18cc38b4755ad739607\transformed\glance-1.1.1\AndroidManifest.xml:5:5-44
+MERGED from [androidx.glance:glance:1.1.1] C:\Users\faisa\.gradle\caches\8.9\transforms\a1b0541d709de18cc38b4755ad739607\transformed\glance-1.1.1\AndroidManifest.xml:5:5-44
+MERGED from [androidx.glance:glance-material3:1.1.1] C:\Users\faisa\.gradle\caches\8.9\transforms\faaf45b6477de6bba51c8c360d8d46fc\transformed\glance-material3-1.1.1\AndroidManifest.xml:5:5-44
+MERGED from [androidx.glance:glance-material3:1.1.1] C:\Users\faisa\.gradle\caches\8.9\transforms\faaf45b6477de6bba51c8c360d8d46fc\transformed\glance-material3-1.1.1\AndroidManifest.xml:5:5-44
+MERGED from [androidx.glance:glance-appwidget:1.1.1] C:\Users\faisa\.gradle\caches\8.9\transforms\031b4dc404b609a19cc91116665e68b2\transformed\glance-appwidget-1.1.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.glance:glance-appwidget:1.1.1] C:\Users\faisa\.gradle\caches\8.9\transforms\031b4dc404b609a19cc91116665e68b2\transformed\glance-appwidget-1.1.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.biometric:biometric:1.2.0-alpha05] C:\Users\faisa\.gradle\caches\8.9\transforms\377f41221eb70db543aeb045a08cf7cb\transformed\biometric-1.2.0-alpha05\AndroidManifest.xml:20:5-44
+MERGED from [androidx.biometric:biometric:1.2.0-alpha05] C:\Users\faisa\.gradle\caches\8.9\transforms\377f41221eb70db543aeb045a08cf7cb\transformed\biometric-1.2.0-alpha05\AndroidManifest.xml:20:5-44
+MERGED from [androidx.appcompat:appcompat:1.2.0] C:\Users\faisa\.gradle\caches\8.9\transforms\713b78f375fc59d7ddce9d4199535c7b\transformed\appcompat-1.2.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.appcompat:appcompat:1.2.0] C:\Users\faisa\.gradle\caches\8.9\transforms\713b78f375fc59d7ddce9d4199535c7b\transformed\appcompat-1.2.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.work:work-runtime-ktx:2.10.0] C:\Users\faisa\.gradle\caches\8.9\transforms\3ef9fc28fa348581ac564626d2cc803a\transformed\work-runtime-ktx-2.10.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.work:work-runtime-ktx:2.10.0] C:\Users\faisa\.gradle\caches\8.9\transforms\3ef9fc28fa348581ac564626d2cc803a\transformed\work-runtime-ktx-2.10.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.hilt:hilt-work:1.2.0] C:\Users\faisa\.gradle\caches\8.9\transforms\c25dbd8bd17d232b18fd549a3f8e1cd7\transformed\hilt-work-1.2.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.hilt:hilt-work:1.2.0] C:\Users\faisa\.gradle\caches\8.9\transforms\c25dbd8bd17d232b18fd549a3f8e1cd7\transformed\hilt-work-1.2.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.work:work-runtime:2.10.0] C:\Users\faisa\.gradle\caches\8.9\transforms\3bf06bc4c1bd36b84e10dd92e31d7b44\transformed\work-runtime-2.10.0\AndroidManifest.xml:21:5-44
+MERGED from [androidx.work:work-runtime:2.10.0] C:\Users\faisa\.gradle\caches\8.9\transforms\3bf06bc4c1bd36b84e10dd92e31d7b44\transformed\work-runtime-2.10.0\AndroidManifest.xml:21:5-44
+MERGED from [androidx.core:core-remoteviews:1.1.0] C:\Users\faisa\.gradle\caches\8.9\transforms\af0dcc0b59277955ee5a74ea3f695f86\transformed\core-remoteviews-1.1.0\AndroidManifest.xml:21:5-44
+MERGED from [androidx.core:core-remoteviews:1.1.0] C:\Users\faisa\.gradle\caches\8.9\transforms\af0dcc0b59277955ee5a74ea3f695f86\transformed\core-remoteviews-1.1.0\AndroidManifest.xml:21:5-44
+MERGED from [androidx.hilt:hilt-navigation-compose:1.2.0] C:\Users\faisa\.gradle\caches\8.9\transforms\39c8df7bcbb39a02f02e798e378fec4d\transformed\hilt-navigation-compose-1.2.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.hilt:hilt-navigation-compose:1.2.0] C:\Users\faisa\.gradle\caches\8.9\transforms\39c8df7bcbb39a02f02e798e378fec4d\transformed\hilt-navigation-compose-1.2.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.hilt:hilt-navigation:1.2.0] C:\Users\faisa\.gradle\caches\8.9\transforms\cabc076f9e21ebf20f755a89207c3c0b\transformed\hilt-navigation-1.2.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.hilt:hilt-navigation:1.2.0] C:\Users\faisa\.gradle\caches\8.9\transforms\cabc076f9e21ebf20f755a89207c3c0b\transformed\hilt-navigation-1.2.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.navigation:navigation-common:2.8.5] C:\Users\faisa\.gradle\caches\8.9\transforms\38a64b816bc22ada98bdd9eca4b1a978\transformed\navigation-common-2.8.5\AndroidManifest.xml:20:5-44
+MERGED from [androidx.navigation:navigation-common:2.8.5] C:\Users\faisa\.gradle\caches\8.9\transforms\38a64b816bc22ada98bdd9eca4b1a978\transformed\navigation-common-2.8.5\AndroidManifest.xml:20:5-44
+MERGED from [androidx.navigation:navigation-runtime:2.8.5] C:\Users\faisa\.gradle\caches\8.9\transforms\0227398eae540d32a680ec3050fe8a46\transformed\navigation-runtime-2.8.5\AndroidManifest.xml:20:5-44
+MERGED from [androidx.navigation:navigation-runtime:2.8.5] C:\Users\faisa\.gradle\caches\8.9\transforms\0227398eae540d32a680ec3050fe8a46\transformed\navigation-runtime-2.8.5\AndroidManifest.xml:20:5-44
+MERGED from [androidx.navigation:navigation-common-ktx:2.8.5] C:\Users\faisa\.gradle\caches\8.9\transforms\f5c48e4be7050d4d22113ea546347a9a\transformed\navigation-common-ktx-2.8.5\AndroidManifest.xml:5:5-44
+MERGED from [androidx.navigation:navigation-common-ktx:2.8.5] C:\Users\faisa\.gradle\caches\8.9\transforms\f5c48e4be7050d4d22113ea546347a9a\transformed\navigation-common-ktx-2.8.5\AndroidManifest.xml:5:5-44
+MERGED from [androidx.navigation:navigation-runtime-ktx:2.8.5] C:\Users\faisa\.gradle\caches\8.9\transforms\533dc65c76cd20071b96165c56e2770d\transformed\navigation-runtime-ktx-2.8.5\AndroidManifest.xml:5:5-44
+MERGED from [androidx.navigation:navigation-runtime-ktx:2.8.5] C:\Users\faisa\.gradle\caches\8.9\transforms\533dc65c76cd20071b96165c56e2770d\transformed\navigation-runtime-ktx-2.8.5\AndroidManifest.xml:5:5-44
+MERGED from [androidx.navigation:navigation-compose:2.8.5] C:\Users\faisa\.gradle\caches\8.9\transforms\579940790f281e5a49a401f8d0a2de37\transformed\navigation-compose-2.8.5\AndroidManifest.xml:5:5-44
+MERGED from [androidx.navigation:navigation-compose:2.8.5] C:\Users\faisa\.gradle\caches\8.9\transforms\579940790f281e5a49a401f8d0a2de37\transformed\navigation-compose-2.8.5\AndroidManifest.xml:5:5-44
+MERGED from [com.google.dagger:hilt-android:2.53] C:\Users\faisa\.gradle\caches\8.9\transforms\c5345734e0a3bdc666981955700937a0\transformed\hilt-android-2.53\AndroidManifest.xml:18:3-42
+MERGED from [com.google.dagger:hilt-android:2.53] C:\Users\faisa\.gradle\caches\8.9\transforms\c5345734e0a3bdc666981955700937a0\transformed\hilt-android-2.53\AndroidManifest.xml:18:3-42
+MERGED from [androidx.fragment:fragment:1.5.1] C:\Users\faisa\.gradle\caches\8.9\transforms\cccb30c3c692feeb0dded4ee96f84934\transformed\fragment-1.5.1\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.fragment:fragment:1.5.1] C:\Users\faisa\.gradle\caches\8.9\transforms\cccb30c3c692feeb0dded4ee96f84934\transformed\fragment-1.5.1\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.activity:activity:1.9.3] C:\Users\faisa\.gradle\caches\8.9\transforms\ef53350ba4ca89d4a8ba7d7297bedf53\transformed\activity-1.9.3\AndroidManifest.xml:20:5-44
+MERGED from [androidx.activity:activity:1.9.3] C:\Users\faisa\.gradle\caches\8.9\transforms\ef53350ba4ca89d4a8ba7d7297bedf53\transformed\activity-1.9.3\AndroidManifest.xml:20:5-44
+MERGED from [androidx.activity:activity-ktx:1.9.3] C:\Users\faisa\.gradle\caches\8.9\transforms\de6477f66ccd5aa01c7e87e3e9180fb9\transformed\activity-ktx-1.9.3\AndroidManifest.xml:5:5-44
+MERGED from [androidx.activity:activity-ktx:1.9.3] C:\Users\faisa\.gradle\caches\8.9\transforms\de6477f66ccd5aa01c7e87e3e9180fb9\transformed\activity-ktx-1.9.3\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.material3:material3-android:1.3.1] C:\Users\faisa\.gradle\caches\8.9\transforms\999fd708bcb3ab9ae3514e827a6c0e48\transformed\material3-release\AndroidManifest.xml:20:5-44
+MERGED from [androidx.compose.material3:material3-android:1.3.1] C:\Users\faisa\.gradle\caches\8.9\transforms\999fd708bcb3ab9ae3514e827a6c0e48\transformed\material3-release\AndroidManifest.xml:20:5-44
+MERGED from [androidx.compose.material:material-android:1.7.6] C:\Users\faisa\.gradle\caches\8.9\transforms\c0f94ca9c97ddd0b610dd6e3496ab22d\transformed\material-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.material:material-android:1.7.6] C:\Users\faisa\.gradle\caches\8.9\transforms\c0f94ca9c97ddd0b610dd6e3496ab22d\transformed\material-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.material:material-ripple-android:1.7.6] C:\Users\faisa\.gradle\caches\8.9\transforms\a093c52b0395bba09526642bf40635bf\transformed\material-ripple-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.material:material-ripple-android:1.7.6] C:\Users\faisa\.gradle\caches\8.9\transforms\a093c52b0395bba09526642bf40635bf\transformed\material-ripple-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.foundation:foundation-android:1.7.6] C:\Users\faisa\.gradle\caches\8.9\transforms\6c69891fa5f8a7f38e7bd1506e0cacb7\transformed\foundation-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.foundation:foundation-android:1.7.6] C:\Users\faisa\.gradle\caches\8.9\transforms\6c69891fa5f8a7f38e7bd1506e0cacb7\transformed\foundation-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.foundation:foundation-layout-android:1.7.6] C:\Users\faisa\.gradle\caches\8.9\transforms\ed2dde040812a096087eb5a5b2e89a8a\transformed\foundation-layout-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.foundation:foundation-layout-android:1.7.6] C:\Users\faisa\.gradle\caches\8.9\transforms\ed2dde040812a096087eb5a5b2e89a8a\transformed\foundation-layout-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.animation:animation-core-android:1.7.6] C:\Users\faisa\.gradle\caches\8.9\transforms\a10f040610a14118fb0cb726c2e77073\transformed\animation-core-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.animation:animation-core-android:1.7.6] C:\Users\faisa\.gradle\caches\8.9\transforms\a10f040610a14118fb0cb726c2e77073\transformed\animation-core-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.animation:animation-android:1.7.6] C:\Users\faisa\.gradle\caches\8.9\transforms\bf971ac638d720955f019d17d6956102\transformed\animation-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.animation:animation-android:1.7.6] C:\Users\faisa\.gradle\caches\8.9\transforms\bf971ac638d720955f019d17d6956102\transformed\animation-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-tooling-data-android:1.7.6] C:\Users\faisa\.gradle\caches\8.9\transforms\97d2154e47a8911f60c487209e88a709\transformed\ui-tooling-data-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-tooling-data-android:1.7.6] C:\Users\faisa\.gradle\caches\8.9\transforms\97d2154e47a8911f60c487209e88a709\transformed\ui-tooling-data-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-text-android:1.7.6] C:\Users\faisa\.gradle\caches\8.9\transforms\4d577b1853ab2430aaad930cb23da7b9\transformed\ui-text-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-text-android:1.7.6] C:\Users\faisa\.gradle\caches\8.9\transforms\4d577b1853ab2430aaad930cb23da7b9\transformed\ui-text-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-util-android:1.7.6] C:\Users\faisa\.gradle\caches\8.9\transforms\bdad5014595c4424691500c77a309033\transformed\ui-util-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-util-android:1.7.6] C:\Users\faisa\.gradle\caches\8.9\transforms\bdad5014595c4424691500c77a309033\transformed\ui-util-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-geometry-android:1.7.6] C:\Users\faisa\.gradle\caches\8.9\transforms\23db5a64243d969b7772facfbd4785e6\transformed\ui-geometry-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-geometry-android:1.7.6] C:\Users\faisa\.gradle\caches\8.9\transforms\23db5a64243d969b7772facfbd4785e6\transformed\ui-geometry-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-unit-android:1.7.6] C:\Users\faisa\.gradle\caches\8.9\transforms\d8034ac41929f85c572acae81f92b523\transformed\ui-unit-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-unit-android:1.7.6] C:\Users\faisa\.gradle\caches\8.9\transforms\d8034ac41929f85c572acae81f92b523\transformed\ui-unit-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-tooling-preview-android:1.7.6] C:\Users\faisa\.gradle\caches\8.9\transforms\ef29ad48c8e5d06515b6b8adf7eadbd8\transformed\ui-tooling-preview-release\AndroidManifest.xml:20:5-44
+MERGED from [androidx.compose.ui:ui-tooling-preview-android:1.7.6] C:\Users\faisa\.gradle\caches\8.9\transforms\ef29ad48c8e5d06515b6b8adf7eadbd8\transformed\ui-tooling-preview-release\AndroidManifest.xml:20:5-44
+MERGED from [androidx.compose.ui:ui-graphics-android:1.7.6] C:\Users\faisa\.gradle\caches\8.9\transforms\dbb9877dbee6f767f7e9eced9cd19d08\transformed\ui-graphics-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-graphics-android:1.7.6] C:\Users\faisa\.gradle\caches\8.9\transforms\dbb9877dbee6f767f7e9eced9cd19d08\transformed\ui-graphics-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-tooling-android:1.7.6] C:\Users\faisa\.gradle\caches\8.9\transforms\6485b74a52cd627da80047c0f66a6b5c\transformed\ui-tooling-release\AndroidManifest.xml:20:5-44
+MERGED from [androidx.compose.ui:ui-tooling-android:1.7.6] C:\Users\faisa\.gradle\caches\8.9\transforms\6485b74a52cd627da80047c0f66a6b5c\transformed\ui-tooling-release\AndroidManifest.xml:20:5-44
+MERGED from [androidx.activity:activity-compose:1.9.3] C:\Users\faisa\.gradle\caches\8.9\transforms\8e53184538ae453a6d1292286122120c\transformed\activity-compose-1.9.3\AndroidManifest.xml:5:5-44
+MERGED from [androidx.activity:activity-compose:1.9.3] C:\Users\faisa\.gradle\caches\8.9\transforms\8e53184538ae453a6d1292286122120c\transformed\activity-compose-1.9.3\AndroidManifest.xml:5:5-44
+MERGED from [androidx.loader:loader:1.0.0] C:\Users\faisa\.gradle\caches\8.9\transforms\f0f54038b9cf827ca9750e117853752b\transformed\loader-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.loader:loader:1.0.0] C:\Users\faisa\.gradle\caches\8.9\transforms\f0f54038b9cf827ca9750e117853752b\transformed\loader-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.savedstate:savedstate-ktx:1.2.1] C:\Users\faisa\.gradle\caches\8.9\transforms\dc9d1c182bd4d4cd96eb35aadd6265e9\transformed\savedstate-ktx-1.2.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.savedstate:savedstate-ktx:1.2.1] C:\Users\faisa\.gradle\caches\8.9\transforms\dc9d1c182bd4d4cd96eb35aadd6265e9\transformed\savedstate-ktx-1.2.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.savedstate:savedstate:1.2.1] C:\Users\faisa\.gradle\caches\8.9\transforms\18aacfc3b388ebecba7124350bcf41d5\transformed\savedstate-1.2.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.savedstate:savedstate:1.2.1] C:\Users\faisa\.gradle\caches\8.9\transforms\18aacfc3b388ebecba7124350bcf41d5\transformed\savedstate-1.2.1\AndroidManifest.xml:20:5-44
+MERGED from [io.github.jan-tennert.supabase:postgrest-kt-android-debug:2.5.4] C:\Users\faisa\.gradle\caches\8.9\transforms\7296b13f599b4cb7d86a6fc58f122b22\transformed\postgrest-kt-debug\AndroidManifest.xml:5:5-44
+MERGED from [io.github.jan-tennert.supabase:postgrest-kt-android-debug:2.5.4] C:\Users\faisa\.gradle\caches\8.9\transforms\7296b13f599b4cb7d86a6fc58f122b22\transformed\postgrest-kt-debug\AndroidManifest.xml:5:5-44
+MERGED from [io.github.jan-tennert.supabase:gotrue-kt-android-debug:2.5.4] C:\Users\faisa\.gradle\caches\8.9\transforms\e1dbf98d6c43dcc3ef09d0d4d1f484de\transformed\gotrue-kt-debug\AndroidManifest.xml:6:5-44
+MERGED from [io.github.jan-tennert.supabase:gotrue-kt-android-debug:2.5.4] C:\Users\faisa\.gradle\caches\8.9\transforms\e1dbf98d6c43dcc3ef09d0d4d1f484de\transformed\gotrue-kt-debug\AndroidManifest.xml:6:5-44
+MERGED from [io.github.jan-tennert.supabase:supabase-kt-android-debug:2.5.4] C:\Users\faisa\.gradle\caches\8.9\transforms\d82bdb7b1f7530462e26d83665c40d8f\transformed\supabase-kt-debug\AndroidManifest.xml:5:5-44
+MERGED from [io.github.jan-tennert.supabase:supabase-kt-android-debug:2.5.4] C:\Users\faisa\.gradle\caches\8.9\transforms\d82bdb7b1f7530462e26d83665c40d8f\transformed\supabase-kt-debug\AndroidManifest.xml:5:5-44
+MERGED from [androidx.emoji2:emoji2:1.3.0] C:\Users\faisa\.gradle\caches\8.9\transforms\7b27c514fcd4b73caa0701ca158feb8b\transformed\emoji2-1.3.0\AndroidManifest.xml:21:5-44
+MERGED from [androidx.emoji2:emoji2:1.3.0] C:\Users\faisa\.gradle\caches\8.9\transforms\7b27c514fcd4b73caa0701ca158feb8b\transformed\emoji2-1.3.0\AndroidManifest.xml:21:5-44
+MERGED from [androidx.lifecycle:lifecycle-process:2.8.7] C:\Users\faisa\.gradle\caches\8.9\transforms\24bb6170ccba83c30df9adbdcccb1ae2\transformed\lifecycle-process-2.8.7\AndroidManifest.xml:21:5-44
+MERGED from [androidx.lifecycle:lifecycle-process:2.8.7] C:\Users\faisa\.gradle\caches\8.9\transforms\24bb6170ccba83c30df9adbdcccb1ae2\transformed\lifecycle-process-2.8.7\AndroidManifest.xml:21:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-core-ktx:2.8.7] C:\Users\faisa\.gradle\caches\8.9\transforms\f32c51606bbbba497e75f3abbbd87c00\transformed\lifecycle-livedata-core-ktx-2.8.7\AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-core-ktx:2.8.7] C:\Users\faisa\.gradle\caches\8.9\transforms\f32c51606bbbba497e75f3abbbd87c00\transformed\lifecycle-livedata-core-ktx-2.8.7\AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime-ktx-android:2.8.7] C:\Users\faisa\.gradle\caches\8.9\transforms\90f0292174ae5e23eaa41208c7e9a31a\transformed\lifecycle-runtime-ktx-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime-ktx-android:2.8.7] C:\Users\faisa\.gradle\caches\8.9\transforms\90f0292174ae5e23eaa41208c7e9a31a\transformed\lifecycle-runtime-ktx-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel:2.8.7] C:\Users\faisa\.gradle\caches\8.9\transforms\3e8853524ec7008007408d05bc2f4ed3\transformed\lifecycle-viewmodel-2.8.7\AndroidManifest.xml:4:5-43
+MERGED from [androidx.lifecycle:lifecycle-viewmodel:2.8.7] C:\Users\faisa\.gradle\caches\8.9\transforms\3e8853524ec7008007408d05bc2f4ed3\transformed\lifecycle-viewmodel-2.8.7\AndroidManifest.xml:4:5-43
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-android:2.8.7] C:\Users\faisa\.gradle\caches\8.9\transforms\8f0149ef349a3257131ff1b93704114c\transformed\lifecycle-viewmodel-release\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-android:2.8.7] C:\Users\faisa\.gradle\caches\8.9\transforms\8f0149ef349a3257131ff1b93704114c\transformed\lifecycle-viewmodel-release\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime-android:2.8.7] C:\Users\faisa\.gradle\caches\8.9\transforms\1264ea342e41a1c26882b07e3e0cec8e\transformed\lifecycle-runtime-release\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime-android:2.8.7] C:\Users\faisa\.gradle\caches\8.9\transforms\1264ea342e41a1c26882b07e3e0cec8e\transformed\lifecycle-runtime-release\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-service:2.8.7] C:\Users\faisa\.gradle\caches\8.9\transforms\d8dce2c3674c11770637029b58c10123\transformed\lifecycle-service-2.8.7\AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-service:2.8.7] C:\Users\faisa\.gradle\caches\8.9\transforms\d8dce2c3674c11770637029b58c10123\transformed\lifecycle-service-2.8.7\AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata:2.8.7] C:\Users\faisa\.gradle\caches\8.9\transforms\ee153eeb3903ff03e183af99c2dd939e\transformed\lifecycle-livedata-2.8.7\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata:2.8.7] C:\Users\faisa\.gradle\caches\8.9\transforms\ee153eeb3903ff03e183af99c2dd939e\transformed\lifecycle-livedata-2.8.7\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-ktx:2.8.7] C:\Users\faisa\.gradle\caches\8.9\transforms\ee055fc20c7f8bf943fa7da167060faf\transformed\lifecycle-viewmodel-ktx-2.8.7\AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-ktx:2.8.7] C:\Users\faisa\.gradle\caches\8.9\transforms\ee055fc20c7f8bf943fa7da167060faf\transformed\lifecycle-viewmodel-ktx-2.8.7\AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-savedstate:2.8.7] C:\Users\faisa\.gradle\caches\8.9\transforms\c046c0d2ed472df14d01c86385fa8fb0\transformed\lifecycle-viewmodel-savedstate-2.8.7\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-savedstate:2.8.7] C:\Users\faisa\.gradle\caches\8.9\transforms\c046c0d2ed472df14d01c86385fa8fb0\transformed\lifecycle-viewmodel-savedstate-2.8.7\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.8.7] C:\Users\faisa\.gradle\caches\8.9\transforms\e9e4d568893764fa52d2241a77a119c9\transformed\lifecycle-livedata-core-2.8.7\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.8.7] C:\Users\faisa\.gradle\caches\8.9\transforms\e9e4d568893764fa52d2241a77a119c9\transformed\lifecycle-livedata-core-2.8.7\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime-compose-android:2.8.7] C:\Users\faisa\.gradle\caches\8.9\transforms\3565fa88b64ff5b1e3dd73d069725367\transformed\lifecycle-runtime-compose-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime-compose-android:2.8.7] C:\Users\faisa\.gradle\caches\8.9\transforms\3565fa88b64ff5b1e3dd73d069725367\transformed\lifecycle-runtime-compose-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-compose-android:2.8.7] C:\Users\faisa\.gradle\caches\8.9\transforms\12c192c2e2a25015dba1852021079cae\transformed\lifecycle-viewmodel-compose-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-compose-android:2.8.7] C:\Users\faisa\.gradle\caches\8.9\transforms\12c192c2e2a25015dba1852021079cae\transformed\lifecycle-viewmodel-compose-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.material:material-icons-extended-android:1.7.6] C:\Users\faisa\.gradle\caches\8.9\transforms\808dfaa24efdfcc90fd6d2305f1e6f23\transformed\material-icons-extended-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.material:material-icons-extended-android:1.7.6] C:\Users\faisa\.gradle\caches\8.9\transforms\808dfaa24efdfcc90fd6d2305f1e6f23\transformed\material-icons-extended-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.material:material-icons-core-android:1.7.6] C:\Users\faisa\.gradle\caches\8.9\transforms\6fd6ff937792bd4ec19bfbe6b5a1bec5\transformed\material-icons-core-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.material:material-icons-core-android:1.7.6] C:\Users\faisa\.gradle\caches\8.9\transforms\6fd6ff937792bd4ec19bfbe6b5a1bec5\transformed\material-icons-core-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-android:1.7.6] C:\Users\faisa\.gradle\caches\8.9\transforms\bc77b365bd9914e0a3bcd104cb77b817\transformed\ui-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-android:1.7.6] C:\Users\faisa\.gradle\caches\8.9\transforms\bc77b365bd9914e0a3bcd104cb77b817\transformed\ui-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.viewpager:viewpager:1.0.0] C:\Users\faisa\.gradle\caches\8.9\transforms\f73edcd3398d5789043ebd68e77de457\transformed\viewpager-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.viewpager:viewpager:1.0.0] C:\Users\faisa\.gradle\caches\8.9\transforms\f73edcd3398d5789043ebd68e77de457\transformed\viewpager-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.appcompat:appcompat-resources:1.2.0] C:\Users\faisa\.gradle\caches\8.9\transforms\ffb82d9f7f205713e11e4f81d4acf8d2\transformed\appcompat-resources-1.2.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.appcompat:appcompat-resources:1.2.0] C:\Users\faisa\.gradle\caches\8.9\transforms\ffb82d9f7f205713e11e4f81d4acf8d2\transformed\appcompat-resources-1.2.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.drawerlayout:drawerlayout:1.0.0] C:\Users\faisa\.gradle\caches\8.9\transforms\ff218d7abb69e6918f3e44a9f0493904\transformed\drawerlayout-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.drawerlayout:drawerlayout:1.0.0] C:\Users\faisa\.gradle\caches\8.9\transforms\ff218d7abb69e6918f3e44a9f0493904\transformed\drawerlayout-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.browser:browser:1.8.0] C:\Users\faisa\.gradle\caches\8.9\transforms\ded1f2260863626ea384645a1b09aa3a\transformed\browser-1.8.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.browser:browser:1.8.0] C:\Users\faisa\.gradle\caches\8.9\transforms\ded1f2260863626ea384645a1b09aa3a\transformed\browser-1.8.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.autofill:autofill:1.0.0] C:\Users\faisa\.gradle\caches\8.9\transforms\29ae50430d32cc4ba02fdd63f92a8d4b\transformed\autofill-1.0.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.autofill:autofill:1.0.0] C:\Users\faisa\.gradle\caches\8.9\transforms\29ae50430d32cc4ba02fdd63f92a8d4b\transformed\autofill-1.0.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.graphics:graphics-path:1.0.1] C:\Users\faisa\.gradle\caches\8.9\transforms\8ab4388d03ed245cd8e1517de80ea358\transformed\graphics-path-1.0.1\AndroidManifest.xml:5:5-44
+MERGED from [androidx.graphics:graphics-path:1.0.1] C:\Users\faisa\.gradle\caches\8.9\transforms\8ab4388d03ed245cd8e1517de80ea358\transformed\graphics-path-1.0.1\AndroidManifest.xml:5:5-44
+MERGED from [androidx.customview:customview:1.0.0] C:\Users\faisa\.gradle\caches\8.9\transforms\dd205b21469313e90f6c852e4e27f84d\transformed\customview-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.customview:customview:1.0.0] C:\Users\faisa\.gradle\caches\8.9\transforms\dd205b21469313e90f6c852e4e27f84d\transformed\customview-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.vectordrawable:vectordrawable-animated:1.1.0] C:\Users\faisa\.gradle\caches\8.9\transforms\f40609d99338f9fa7467d6f246cb0fc5\transformed\vectordrawable-animated-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.vectordrawable:vectordrawable-animated:1.1.0] C:\Users\faisa\.gradle\caches\8.9\transforms\f40609d99338f9fa7467d6f246cb0fc5\transformed\vectordrawable-animated-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.vectordrawable:vectordrawable:1.1.0] C:\Users\faisa\.gradle\caches\8.9\transforms\7e72e02183b092c8fde6c5973706e5f1\transformed\vectordrawable-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.vectordrawable:vectordrawable:1.1.0] C:\Users\faisa\.gradle\caches\8.9\transforms\7e72e02183b092c8fde6c5973706e5f1\transformed\vectordrawable-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.core:core:1.15.0] C:\Users\faisa\.gradle\caches\8.9\transforms\453af01b435a16401c32221f0fa4624a\transformed\core-1.15.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.core:core:1.15.0] C:\Users\faisa\.gradle\caches\8.9\transforms\453af01b435a16401c32221f0fa4624a\transformed\core-1.15.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.customview:customview-poolingcontainer:1.0.0] C:\Users\faisa\.gradle\caches\8.9\transforms\fa40df80e01688fb060cd607bab8a32a\transformed\customview-poolingcontainer-1.0.0\AndroidManifest.xml:20:5-21:38
+MERGED from [androidx.customview:customview-poolingcontainer:1.0.0] C:\Users\faisa\.gradle\caches\8.9\transforms\fa40df80e01688fb060cd607bab8a32a\transformed\customview-poolingcontainer-1.0.0\AndroidManifest.xml:20:5-21:38
+MERGED from [androidx.core:core-ktx:1.15.0] C:\Users\faisa\.gradle\caches\8.9\transforms\8e8dadba0abe6303e7f4994d616f0274\transformed\core-ktx-1.15.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.core:core-ktx:1.15.0] C:\Users\faisa\.gradle\caches\8.9\transforms\8e8dadba0abe6303e7f4994d616f0274\transformed\core-ktx-1.15.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.room:room-runtime:2.6.1] C:\Users\faisa\.gradle\caches\8.9\transforms\c3af29fe7bba6d9f93c8fa062400d1c7\transformed\room-runtime-2.6.1\AndroidManifest.xml:21:5-44
+MERGED from [androidx.room:room-runtime:2.6.1] C:\Users\faisa\.gradle\caches\8.9\transforms\c3af29fe7bba6d9f93c8fa062400d1c7\transformed\room-runtime-2.6.1\AndroidManifest.xml:21:5-44
+MERGED from [androidx.room:room-ktx:2.6.1] C:\Users\faisa\.gradle\caches\8.9\transforms\4123dbedf107cb4881c9ac1f8b1eb827\transformed\room-ktx-2.6.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.room:room-ktx:2.6.1] C:\Users\faisa\.gradle\caches\8.9\transforms\4123dbedf107cb4881c9ac1f8b1eb827\transformed\room-ktx-2.6.1\AndroidManifest.xml:20:5-44
+MERGED from [net.zetetic:android-database-sqlcipher:4.5.4] C:\Users\faisa\.gradle\caches\8.9\transforms\4c13a3819387bc3a7b344958a1314bbb\transformed\android-database-sqlcipher-4.5.4\AndroidManifest.xml:5:5-7:41
+MERGED from [net.zetetic:android-database-sqlcipher:4.5.4] C:\Users\faisa\.gradle\caches\8.9\transforms\4c13a3819387bc3a7b344958a1314bbb\transformed\android-database-sqlcipher-4.5.4\AndroidManifest.xml:5:5-7:41
+MERGED from [androidx.sqlite:sqlite-framework-android:2.5.0] C:\Users\faisa\.gradle\caches\8.9\transforms\1574e8779ef97ac697978e5a129c4ee4\transformed\sqlite-framework-release\AndroidManifest.xml:20:5-44
+MERGED from [androidx.sqlite:sqlite-framework-android:2.5.0] C:\Users\faisa\.gradle\caches\8.9\transforms\1574e8779ef97ac697978e5a129c4ee4\transformed\sqlite-framework-release\AndroidManifest.xml:20:5-44
+MERGED from [androidx.sqlite:sqlite-android:2.5.0] C:\Users\faisa\.gradle\caches\8.9\transforms\00bd4f8299ec9e72548f32370986ee00\transformed\sqlite-release\AndroidManifest.xml:20:5-44
+MERGED from [androidx.sqlite:sqlite-android:2.5.0] C:\Users\faisa\.gradle\caches\8.9\transforms\00bd4f8299ec9e72548f32370986ee00\transformed\sqlite-release\AndroidManifest.xml:20:5-44
+MERGED from [androidx.sqlite:sqlite-ktx:2.5.0] C:\Users\faisa\.gradle\caches\8.9\transforms\ca5d2ea2f05e5ec9db236c847e7805e6\transformed\sqlite-ktx-2.5.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.sqlite:sqlite-ktx:2.5.0] C:\Users\faisa\.gradle\caches\8.9\transforms\ca5d2ea2f05e5ec9db236c847e7805e6\transformed\sqlite-ktx-2.5.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.datastore:datastore-core-android:1.1.2] C:\Users\faisa\.gradle\caches\8.9\transforms\0059f0bd15e6805f59e5997b558614a2\transformed\datastore-core-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.datastore:datastore-core-android:1.1.2] C:\Users\faisa\.gradle\caches\8.9\transforms\0059f0bd15e6805f59e5997b558614a2\transformed\datastore-core-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.datastore:datastore-android:1.1.2] C:\Users\faisa\.gradle\caches\8.9\transforms\6af94c03a3d2c3a1070a057fabd2b84c\transformed\datastore-release\AndroidManifest.xml:20:5-44
+MERGED from [androidx.datastore:datastore-android:1.1.2] C:\Users\faisa\.gradle\caches\8.9\transforms\6af94c03a3d2c3a1070a057fabd2b84c\transformed\datastore-release\AndroidManifest.xml:20:5-44
+MERGED from [androidx.datastore:datastore-preferences-android:1.1.2] C:\Users\faisa\.gradle\caches\8.9\transforms\7a1a44d5cdde8a2795c72b3ed610f9c3\transformed\datastore-preferences-release\AndroidManifest.xml:20:5-44
+MERGED from [androidx.datastore:datastore-preferences-android:1.1.2] C:\Users\faisa\.gradle\caches\8.9\transforms\7a1a44d5cdde8a2795c72b3ed610f9c3\transformed\datastore-preferences-release\AndroidManifest.xml:20:5-44
+MERGED from [androidx.compose.runtime:runtime-saveable-android:1.7.6] C:\Users\faisa\.gradle\caches\8.9\transforms\acc1cd522d44f5927d70255acb011897\transformed\runtime-saveable-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.runtime:runtime-saveable-android:1.7.6] C:\Users\faisa\.gradle\caches\8.9\transforms\acc1cd522d44f5927d70255acb011897\transformed\runtime-saveable-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.runtime:runtime-android:1.7.6] C:\Users\faisa\.gradle\caches\8.9\transforms\c8e73958bb79695b237528f6be7f2134\transformed\runtime-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.runtime:runtime-android:1.7.6] C:\Users\faisa\.gradle\caches\8.9\transforms\c8e73958bb79695b237528f6be7f2134\transformed\runtime-release\AndroidManifest.xml:5:5-44
+MERGED from [com.russhwolf:multiplatform-settings-coroutines-android-debug:1.1.1] C:\Users\faisa\.gradle\caches\8.9\transforms\c240ad541e340211d4fee3dd6683cdf9\transformed\multiplatform-settings-coroutines-debug\AndroidManifest.xml:5:5-44
+MERGED from [com.russhwolf:multiplatform-settings-coroutines-android-debug:1.1.1] C:\Users\faisa\.gradle\caches\8.9\transforms\c240ad541e340211d4fee3dd6683cdf9\transformed\multiplatform-settings-coroutines-debug\AndroidManifest.xml:5:5-44
+MERGED from [androidx.security:security-crypto:1.1.0-alpha06] C:\Users\faisa\.gradle\caches\8.9\transforms\7a52ddc554e815f8d580a17b52847c46\transformed\security-crypto-1.1.0-alpha06\AndroidManifest.xml:20:5-44
+MERGED from [androidx.security:security-crypto:1.1.0-alpha06] C:\Users\faisa\.gradle\caches\8.9\transforms\7a52ddc554e815f8d580a17b52847c46\transformed\security-crypto-1.1.0-alpha06\AndroidManifest.xml:20:5-44
+MERGED from [androidx.arch.core:core-runtime:2.2.0] C:\Users\faisa\.gradle\caches\8.9\transforms\335aab159891b8e6be5670331414502f\transformed\core-runtime-2.2.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.arch.core:core-runtime:2.2.0] C:\Users\faisa\.gradle\caches\8.9\transforms\335aab159891b8e6be5670331414502f\transformed\core-runtime-2.2.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.interpolator:interpolator:1.0.0] C:\Users\faisa\.gradle\caches\8.9\transforms\7b316192c362940772b48758ca60062e\transformed\interpolator-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.interpolator:interpolator:1.0.0] C:\Users\faisa\.gradle\caches\8.9\transforms\7b316192c362940772b48758ca60062e\transformed\interpolator-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\faisa\.gradle\caches\8.9\transforms\4839a20c82caaa1ba3d60275d4985568\transformed\profileinstaller-1.3.1\AndroidManifest.xml:21:5-44
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\faisa\.gradle\caches\8.9\transforms\4839a20c82caaa1ba3d60275d4985568\transformed\profileinstaller-1.3.1\AndroidManifest.xml:21:5-44
+MERGED from [com.russhwolf:multiplatform-settings-no-arg-android-debug:1.1.1] C:\Users\faisa\.gradle\caches\8.9\transforms\3ea604c1a6ba0d419ba7530932de26a0\transformed\multiplatform-settings-no-arg-debug\AndroidManifest.xml:21:5-44
+MERGED from [com.russhwolf:multiplatform-settings-no-arg-android-debug:1.1.1] C:\Users\faisa\.gradle\caches\8.9\transforms\3ea604c1a6ba0d419ba7530932de26a0\transformed\multiplatform-settings-no-arg-debug\AndroidManifest.xml:21:5-44
+MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\faisa\.gradle\caches\8.9\transforms\92b1b792f703c15deb6658ed26368dc8\transformed\startup-runtime-1.1.1\AndroidManifest.xml:21:5-23:41
+MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\faisa\.gradle\caches\8.9\transforms\92b1b792f703c15deb6658ed26368dc8\transformed\startup-runtime-1.1.1\AndroidManifest.xml:21:5-23:41
+MERGED from [androidx.tracing:tracing-ktx:1.2.0] C:\Users\faisa\.gradle\caches\8.9\transforms\93ee69d68886d0fa25ad55f58898768c\transformed\tracing-ktx-1.2.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.tracing:tracing-ktx:1.2.0] C:\Users\faisa\.gradle\caches\8.9\transforms\93ee69d68886d0fa25ad55f58898768c\transformed\tracing-ktx-1.2.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.tracing:tracing:1.2.0] C:\Users\faisa\.gradle\caches\8.9\transforms\705472210e949c5b4f9b53d2834293c9\transformed\tracing-1.2.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.tracing:tracing:1.2.0] C:\Users\faisa\.gradle\caches\8.9\transforms\705472210e949c5b4f9b53d2834293c9\transformed\tracing-1.2.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] C:\Users\faisa\.gradle\caches\8.9\transforms\6f02a5364973ae5ab75701952907fa1b\transformed\versionedparcelable-1.1.1\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] C:\Users\faisa\.gradle\caches\8.9\transforms\6f02a5364973ae5ab75701952907fa1b\transformed\versionedparcelable-1.1.1\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.cursoradapter:cursoradapter:1.0.0] C:\Users\faisa\.gradle\caches\8.9\transforms\ecb3cdc2cba23ad82c4559194a62bfb5\transformed\cursoradapter-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.cursoradapter:cursoradapter:1.0.0] C:\Users\faisa\.gradle\caches\8.9\transforms\ecb3cdc2cba23ad82c4559194a62bfb5\transformed\cursoradapter-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.annotation:annotation-experimental:1.4.1] C:\Users\faisa\.gradle\caches\8.9\transforms\07586a85fda10c4ed481ebd9544b5764\transformed\annotation-experimental-1.4.1\AndroidManifest.xml:5:5-44
+MERGED from [androidx.annotation:annotation-experimental:1.4.1] C:\Users\faisa\.gradle\caches\8.9\transforms\07586a85fda10c4ed481ebd9544b5764\transformed\annotation-experimental-1.4.1\AndroidManifest.xml:5:5-44
+MERGED from [com.soywiz.korlibs.krypto:krypto-android:4.0.10] C:\Users\faisa\.gradle\caches\8.9\transforms\37a15a822dc1ec6cc018421a7e2fd730\transformed\krypto-debug\AndroidManifest.xml:5:5-7:41
+MERGED from [com.soywiz.korlibs.krypto:krypto-android:4.0.10] C:\Users\faisa\.gradle\caches\8.9\transforms\37a15a822dc1ec6cc018421a7e2fd730\transformed\krypto-debug\AndroidManifest.xml:5:5-7:41
+MERGED from [co.touchlab:kermit-android-debug:2.0.4] C:\Users\faisa\.gradle\caches\8.9\transforms\6e7caea1eb1cf9438714a9ee61f10cb4\transformed\kermit-debug\AndroidManifest.xml:5:5-44
+MERGED from [co.touchlab:kermit-android-debug:2.0.4] C:\Users\faisa\.gradle\caches\8.9\transforms\6e7caea1eb1cf9438714a9ee61f10cb4\transformed\kermit-debug\AndroidManifest.xml:5:5-44
+MERGED from [com.russhwolf:multiplatform-settings-android-debug:1.1.1] C:\Users\faisa\.gradle\caches\8.9\transforms\40280ee4035801f901c183c0789bcb6d\transformed\multiplatform-settings-debug\AndroidManifest.xml:5:5-44
+MERGED from [com.russhwolf:multiplatform-settings-android-debug:1.1.1] C:\Users\faisa\.gradle\caches\8.9\transforms\40280ee4035801f901c183c0789bcb6d\transformed\multiplatform-settings-debug\AndroidManifest.xml:5:5-44
+MERGED from [co.touchlab:kermit-core-android-debug:2.0.4] C:\Users\faisa\.gradle\caches\8.9\transforms\36cdc74c8c65c3e17832cbb99c1a4cc8\transformed\kermit-core-debug\AndroidManifest.xml:5:5-44
+MERGED from [co.touchlab:kermit-core-android-debug:2.0.4] C:\Users\faisa\.gradle\caches\8.9\transforms\36cdc74c8c65c3e17832cbb99c1a4cc8\transformed\kermit-core-debug\AndroidManifest.xml:5:5-44
+MERGED from [com.google.dagger:dagger-lint-aar:2.53] C:\Users\faisa\.gradle\caches\8.9\transforms\612afe5ecf1bb6f37983719a53408740\transformed\dagger-lint-aar-2.53\AndroidManifest.xml:18:3-42
+MERGED from [com.google.dagger:dagger-lint-aar:2.53] C:\Users\faisa\.gradle\caches\8.9\transforms\612afe5ecf1bb6f37983719a53408740\transformed\dagger-lint-aar-2.53\AndroidManifest.xml:18:3-42
+	android:targetSdkVersion
+		INJECTED from D:\Women's App\Ora\app\src\main\AndroidManifest.xml
+	android:minSdkVersion
+		INJECTED from D:\Women's App\Ora\app\src\main\AndroidManifest.xml
+activity#androidx.glance.appwidget.action.ActionTrampolineActivity
+ADDED from [androidx.glance:glance-appwidget:1.1.1] C:\Users\faisa\.gradle\caches\8.9\transforms\031b4dc404b609a19cc91116665e68b2\transformed\glance-appwidget-1.1.1\AndroidManifest.xml:23:9-28:62
+	android:enabled
+		ADDED from [androidx.glance:glance-appwidget:1.1.1] C:\Users\faisa\.gradle\caches\8.9\transforms\031b4dc404b609a19cc91116665e68b2\transformed\glance-appwidget-1.1.1\AndroidManifest.xml:25:13-35
+	android:excludeFromRecents
+		ADDED from [androidx.glance:glance-appwidget:1.1.1] C:\Users\faisa\.gradle\caches\8.9\transforms\031b4dc404b609a19cc91116665e68b2\transformed\glance-appwidget-1.1.1\AndroidManifest.xml:26:13-46
+	android:exported
+		ADDED from [androidx.glance:glance-appwidget:1.1.1] C:\Users\faisa\.gradle\caches\8.9\transforms\031b4dc404b609a19cc91116665e68b2\transformed\glance-appwidget-1.1.1\AndroidManifest.xml:27:13-37
+	android:theme
+		ADDED from [androidx.glance:glance-appwidget:1.1.1] C:\Users\faisa\.gradle\caches\8.9\transforms\031b4dc404b609a19cc91116665e68b2\transformed\glance-appwidget-1.1.1\AndroidManifest.xml:28:13-59
+	android:name
+		ADDED from [androidx.glance:glance-appwidget:1.1.1] C:\Users\faisa\.gradle\caches\8.9\transforms\031b4dc404b609a19cc91116665e68b2\transformed\glance-appwidget-1.1.1\AndroidManifest.xml:24:13-85
+activity#androidx.glance.appwidget.action.InvisibleActionTrampolineActivity
+ADDED from [androidx.glance:glance-appwidget:1.1.1] C:\Users\faisa\.gradle\caches\8.9\transforms\031b4dc404b609a19cc91116665e68b2\transformed\glance-appwidget-1.1.1\AndroidManifest.xml:29:9-36:81
+	android:enabled
+		ADDED from [androidx.glance:glance-appwidget:1.1.1] C:\Users\faisa\.gradle\caches\8.9\transforms\031b4dc404b609a19cc91116665e68b2\transformed\glance-appwidget-1.1.1\AndroidManifest.xml:31:13-35
+	android:launchMode
+		ADDED from [androidx.glance:glance-appwidget:1.1.1] C:\Users\faisa\.gradle\caches\8.9\transforms\031b4dc404b609a19cc91116665e68b2\transformed\glance-appwidget-1.1.1\AndroidManifest.xml:33:13-48
+	android:noHistory
+		ADDED from [androidx.glance:glance-appwidget:1.1.1] C:\Users\faisa\.gradle\caches\8.9\transforms\031b4dc404b609a19cc91116665e68b2\transformed\glance-appwidget-1.1.1\AndroidManifest.xml:34:13-37
+	android:exported
+		ADDED from [androidx.glance:glance-appwidget:1.1.1] C:\Users\faisa\.gradle\caches\8.9\transforms\031b4dc404b609a19cc91116665e68b2\transformed\glance-appwidget-1.1.1\AndroidManifest.xml:32:13-37
+	android:theme
+		ADDED from [androidx.glance:glance-appwidget:1.1.1] C:\Users\faisa\.gradle\caches\8.9\transforms\031b4dc404b609a19cc91116665e68b2\transformed\glance-appwidget-1.1.1\AndroidManifest.xml:36:13-78
+	android:taskAffinity
+		ADDED from [androidx.glance:glance-appwidget:1.1.1] C:\Users\faisa\.gradle\caches\8.9\transforms\031b4dc404b609a19cc91116665e68b2\transformed\glance-appwidget-1.1.1\AndroidManifest.xml:35:13-91
+	android:name
+		ADDED from [androidx.glance:glance-appwidget:1.1.1] C:\Users\faisa\.gradle\caches\8.9\transforms\031b4dc404b609a19cc91116665e68b2\transformed\glance-appwidget-1.1.1\AndroidManifest.xml:30:13-94
+receiver#androidx.glance.appwidget.action.ActionCallbackBroadcastReceiver
+ADDED from [androidx.glance:glance-appwidget:1.1.1] C:\Users\faisa\.gradle\caches\8.9\transforms\031b4dc404b609a19cc91116665e68b2\transformed\glance-appwidget-1.1.1\AndroidManifest.xml:38:9-41:40
+	android:enabled
+		ADDED from [androidx.glance:glance-appwidget:1.1.1] C:\Users\faisa\.gradle\caches\8.9\transforms\031b4dc404b609a19cc91116665e68b2\transformed\glance-appwidget-1.1.1\AndroidManifest.xml:40:13-35
+	android:exported
+		ADDED from [androidx.glance:glance-appwidget:1.1.1] C:\Users\faisa\.gradle\caches\8.9\transforms\031b4dc404b609a19cc91116665e68b2\transformed\glance-appwidget-1.1.1\AndroidManifest.xml:41:13-37
+	android:name
+		ADDED from [androidx.glance:glance-appwidget:1.1.1] C:\Users\faisa\.gradle\caches\8.9\transforms\031b4dc404b609a19cc91116665e68b2\transformed\glance-appwidget-1.1.1\AndroidManifest.xml:39:13-92
+receiver#androidx.glance.appwidget.UnmanagedSessionReceiver
+ADDED from [androidx.glance:glance-appwidget:1.1.1] C:\Users\faisa\.gradle\caches\8.9\transforms\031b4dc404b609a19cc91116665e68b2\transformed\glance-appwidget-1.1.1\AndroidManifest.xml:42:9-45:40
+	android:enabled
+		ADDED from [androidx.glance:glance-appwidget:1.1.1] C:\Users\faisa\.gradle\caches\8.9\transforms\031b4dc404b609a19cc91116665e68b2\transformed\glance-appwidget-1.1.1\AndroidManifest.xml:44:13-35
+	android:exported
+		ADDED from [androidx.glance:glance-appwidget:1.1.1] C:\Users\faisa\.gradle\caches\8.9\transforms\031b4dc404b609a19cc91116665e68b2\transformed\glance-appwidget-1.1.1\AndroidManifest.xml:45:13-37
+	android:name
+		ADDED from [androidx.glance:glance-appwidget:1.1.1] C:\Users\faisa\.gradle\caches\8.9\transforms\031b4dc404b609a19cc91116665e68b2\transformed\glance-appwidget-1.1.1\AndroidManifest.xml:43:13-78
+receiver#androidx.glance.appwidget.MyPackageReplacedReceiver
+ADDED from [androidx.glance:glance-appwidget:1.1.1] C:\Users\faisa\.gradle\caches\8.9\transforms\031b4dc404b609a19cc91116665e68b2\transformed\glance-appwidget-1.1.1\AndroidManifest.xml:46:9-53:20
+	android:enabled
+		ADDED from [androidx.glance:glance-appwidget:1.1.1] C:\Users\faisa\.gradle\caches\8.9\transforms\031b4dc404b609a19cc91116665e68b2\transformed\glance-appwidget-1.1.1\AndroidManifest.xml:48:13-35
+	android:exported
+		ADDED from [androidx.glance:glance-appwidget:1.1.1] C:\Users\faisa\.gradle\caches\8.9\transforms\031b4dc404b609a19cc91116665e68b2\transformed\glance-appwidget-1.1.1\AndroidManifest.xml:49:13-37
+	android:name
+		ADDED from [androidx.glance:glance-appwidget:1.1.1] C:\Users\faisa\.gradle\caches\8.9\transforms\031b4dc404b609a19cc91116665e68b2\transformed\glance-appwidget-1.1.1\AndroidManifest.xml:47:13-79
+intent-filter#action:name:android.intent.action.MY_PACKAGE_REPLACED
+ADDED from [androidx.glance:glance-appwidget:1.1.1] C:\Users\faisa\.gradle\caches\8.9\transforms\031b4dc404b609a19cc91116665e68b2\transformed\glance-appwidget-1.1.1\AndroidManifest.xml:50:13-52:29
+action#android.intent.action.MY_PACKAGE_REPLACED
+ADDED from [androidx.glance:glance-appwidget:1.1.1] C:\Users\faisa\.gradle\caches\8.9\transforms\031b4dc404b609a19cc91116665e68b2\transformed\glance-appwidget-1.1.1\AndroidManifest.xml:51:17-84
+	android:name
+		ADDED from [androidx.glance:glance-appwidget:1.1.1] C:\Users\faisa\.gradle\caches\8.9\transforms\031b4dc404b609a19cc91116665e68b2\transformed\glance-appwidget-1.1.1\AndroidManifest.xml:51:25-81
+service#androidx.glance.appwidget.GlanceRemoteViewsService
+ADDED from [androidx.glance:glance-appwidget:1.1.1] C:\Users\faisa\.gradle\caches\8.9\transforms\031b4dc404b609a19cc91116665e68b2\transformed\glance-appwidget-1.1.1\AndroidManifest.xml:55:9-58:72
+	android:exported
+		ADDED from [androidx.glance:glance-appwidget:1.1.1] C:\Users\faisa\.gradle\caches\8.9\transforms\031b4dc404b609a19cc91116665e68b2\transformed\glance-appwidget-1.1.1\AndroidManifest.xml:57:13-36
+	android:permission
+		ADDED from [androidx.glance:glance-appwidget:1.1.1] C:\Users\faisa\.gradle\caches\8.9\transforms\031b4dc404b609a19cc91116665e68b2\transformed\glance-appwidget-1.1.1\AndroidManifest.xml:58:13-69
+	android:name
+		ADDED from [androidx.glance:glance-appwidget:1.1.1] C:\Users\faisa\.gradle\caches\8.9\transforms\031b4dc404b609a19cc91116665e68b2\transformed\glance-appwidget-1.1.1\AndroidManifest.xml:56:13-78
+uses-permission#android.permission.WAKE_LOCK
+ADDED from [androidx.work:work-runtime:2.10.0] C:\Users\faisa\.gradle\caches\8.9\transforms\3bf06bc4c1bd36b84e10dd92e31d7b44\transformed\work-runtime-2.10.0\AndroidManifest.xml:23:5-68
+	android:name
+		ADDED from [androidx.work:work-runtime:2.10.0] C:\Users\faisa\.gradle\caches\8.9\transforms\3bf06bc4c1bd36b84e10dd92e31d7b44\transformed\work-runtime-2.10.0\AndroidManifest.xml:23:22-65
+uses-permission#android.permission.ACCESS_NETWORK_STATE
+ADDED from [androidx.work:work-runtime:2.10.0] C:\Users\faisa\.gradle\caches\8.9\transforms\3bf06bc4c1bd36b84e10dd92e31d7b44\transformed\work-runtime-2.10.0\AndroidManifest.xml:24:5-79
+	android:name
+		ADDED from [androidx.work:work-runtime:2.10.0] C:\Users\faisa\.gradle\caches\8.9\transforms\3bf06bc4c1bd36b84e10dd92e31d7b44\transformed\work-runtime-2.10.0\AndroidManifest.xml:24:22-76
+uses-permission#android.permission.RECEIVE_BOOT_COMPLETED
+ADDED from [androidx.work:work-runtime:2.10.0] C:\Users\faisa\.gradle\caches\8.9\transforms\3bf06bc4c1bd36b84e10dd92e31d7b44\transformed\work-runtime-2.10.0\AndroidManifest.xml:25:5-81
+	android:name
+		ADDED from [androidx.work:work-runtime:2.10.0] C:\Users\faisa\.gradle\caches\8.9\transforms\3bf06bc4c1bd36b84e10dd92e31d7b44\transformed\work-runtime-2.10.0\AndroidManifest.xml:25:22-78
+uses-permission#android.permission.FOREGROUND_SERVICE
+ADDED from [androidx.work:work-runtime:2.10.0] C:\Users\faisa\.gradle\caches\8.9\transforms\3bf06bc4c1bd36b84e10dd92e31d7b44\transformed\work-runtime-2.10.0\AndroidManifest.xml:26:5-77
+	android:name
+		ADDED from [androidx.work:work-runtime:2.10.0] C:\Users\faisa\.gradle\caches\8.9\transforms\3bf06bc4c1bd36b84e10dd92e31d7b44\transformed\work-runtime-2.10.0\AndroidManifest.xml:26:22-74
+service#androidx.work.impl.background.systemalarm.SystemAlarmService
+ADDED from [androidx.work:work-runtime:2.10.0] C:\Users\faisa\.gradle\caches\8.9\transforms\3bf06bc4c1bd36b84e10dd92e31d7b44\transformed\work-runtime-2.10.0\AndroidManifest.xml:39:9-45:35
+	android:enabled
+		ADDED from [androidx.work:work-runtime:2.10.0] C:\Users\faisa\.gradle\caches\8.9\transforms\3bf06bc4c1bd36b84e10dd92e31d7b44\transformed\work-runtime-2.10.0\AndroidManifest.xml:42:13-72
+	android:exported
+		ADDED from [androidx.work:work-runtime:2.10.0] C:\Users\faisa\.gradle\caches\8.9\transforms\3bf06bc4c1bd36b84e10dd92e31d7b44\transformed\work-runtime-2.10.0\AndroidManifest.xml:43:13-37
+	tools:ignore
+		ADDED from [androidx.work:work-runtime:2.10.0] C:\Users\faisa\.gradle\caches\8.9\transforms\3bf06bc4c1bd36b84e10dd92e31d7b44\transformed\work-runtime-2.10.0\AndroidManifest.xml:44:13-60
+	tools:targetApi
+		ADDED from [androidx.work:work-runtime:2.10.0] C:\Users\faisa\.gradle\caches\8.9\transforms\3bf06bc4c1bd36b84e10dd92e31d7b44\transformed\work-runtime-2.10.0\AndroidManifest.xml:45:13-32
+	android:directBootAware
+		ADDED from [androidx.work:work-runtime:2.10.0] C:\Users\faisa\.gradle\caches\8.9\transforms\3bf06bc4c1bd36b84e10dd92e31d7b44\transformed\work-runtime-2.10.0\AndroidManifest.xml:41:13-44
+	android:name
+		ADDED from [androidx.work:work-runtime:2.10.0] C:\Users\faisa\.gradle\caches\8.9\transforms\3bf06bc4c1bd36b84e10dd92e31d7b44\transformed\work-runtime-2.10.0\AndroidManifest.xml:40:13-88
+service#androidx.work.impl.background.systemjob.SystemJobService
+ADDED from [androidx.work:work-runtime:2.10.0] C:\Users\faisa\.gradle\caches\8.9\transforms\3bf06bc4c1bd36b84e10dd92e31d7b44\transformed\work-runtime-2.10.0\AndroidManifest.xml:46:9-52:35
+	android:enabled
+		ADDED from [androidx.work:work-runtime:2.10.0] C:\Users\faisa\.gradle\caches\8.9\transforms\3bf06bc4c1bd36b84e10dd92e31d7b44\transformed\work-runtime-2.10.0\AndroidManifest.xml:49:13-70
+	android:exported
+		ADDED from [androidx.work:work-runtime:2.10.0] C:\Users\faisa\.gradle\caches\8.9\transforms\3bf06bc4c1bd36b84e10dd92e31d7b44\transformed\work-runtime-2.10.0\AndroidManifest.xml:50:13-36
+	android:permission
+		ADDED from [androidx.work:work-runtime:2.10.0] C:\Users\faisa\.gradle\caches\8.9\transforms\3bf06bc4c1bd36b84e10dd92e31d7b44\transformed\work-runtime-2.10.0\AndroidManifest.xml:51:13-69
+	tools:targetApi
+		ADDED from [androidx.work:work-runtime:2.10.0] C:\Users\faisa\.gradle\caches\8.9\transforms\3bf06bc4c1bd36b84e10dd92e31d7b44\transformed\work-runtime-2.10.0\AndroidManifest.xml:52:13-32
+	android:directBootAware
+		ADDED from [androidx.work:work-runtime:2.10.0] C:\Users\faisa\.gradle\caches\8.9\transforms\3bf06bc4c1bd36b84e10dd92e31d7b44\transformed\work-runtime-2.10.0\AndroidManifest.xml:48:13-44
+	android:name
+		ADDED from [androidx.work:work-runtime:2.10.0] C:\Users\faisa\.gradle\caches\8.9\transforms\3bf06bc4c1bd36b84e10dd92e31d7b44\transformed\work-runtime-2.10.0\AndroidManifest.xml:47:13-84
+service#androidx.work.impl.foreground.SystemForegroundService
+ADDED from [androidx.work:work-runtime:2.10.0] C:\Users\faisa\.gradle\caches\8.9\transforms\3bf06bc4c1bd36b84e10dd92e31d7b44\transformed\work-runtime-2.10.0\AndroidManifest.xml:53:9-59:35
+	android:enabled
+		ADDED from [androidx.work:work-runtime:2.10.0] C:\Users\faisa\.gradle\caches\8.9\transforms\3bf06bc4c1bd36b84e10dd92e31d7b44\transformed\work-runtime-2.10.0\AndroidManifest.xml:56:13-77
+	android:exported
+		ADDED from [androidx.work:work-runtime:2.10.0] C:\Users\faisa\.gradle\caches\8.9\transforms\3bf06bc4c1bd36b84e10dd92e31d7b44\transformed\work-runtime-2.10.0\AndroidManifest.xml:57:13-37
+	tools:ignore
+		ADDED from [androidx.work:work-runtime:2.10.0] C:\Users\faisa\.gradle\caches\8.9\transforms\3bf06bc4c1bd36b84e10dd92e31d7b44\transformed\work-runtime-2.10.0\AndroidManifest.xml:58:13-60
+	tools:targetApi
+		ADDED from [androidx.work:work-runtime:2.10.0] C:\Users\faisa\.gradle\caches\8.9\transforms\3bf06bc4c1bd36b84e10dd92e31d7b44\transformed\work-runtime-2.10.0\AndroidManifest.xml:59:13-32
+	android:directBootAware
+		ADDED from [androidx.work:work-runtime:2.10.0] C:\Users\faisa\.gradle\caches\8.9\transforms\3bf06bc4c1bd36b84e10dd92e31d7b44\transformed\work-runtime-2.10.0\AndroidManifest.xml:55:13-44
+	android:name
+		ADDED from [androidx.work:work-runtime:2.10.0] C:\Users\faisa\.gradle\caches\8.9\transforms\3bf06bc4c1bd36b84e10dd92e31d7b44\transformed\work-runtime-2.10.0\AndroidManifest.xml:54:13-81
+receiver#androidx.work.impl.utils.ForceStopRunnable$BroadcastReceiver
+ADDED from [androidx.work:work-runtime:2.10.0] C:\Users\faisa\.gradle\caches\8.9\transforms\3bf06bc4c1bd36b84e10dd92e31d7b44\transformed\work-runtime-2.10.0\AndroidManifest.xml:61:9-66:35
+	android:enabled
+		ADDED from [androidx.work:work-runtime:2.10.0] C:\Users\faisa\.gradle\caches\8.9\transforms\3bf06bc4c1bd36b84e10dd92e31d7b44\transformed\work-runtime-2.10.0\AndroidManifest.xml:64:13-35
+	android:exported
+		ADDED from [androidx.work:work-runtime:2.10.0] C:\Users\faisa\.gradle\caches\8.9\transforms\3bf06bc4c1bd36b84e10dd92e31d7b44\transformed\work-runtime-2.10.0\AndroidManifest.xml:65:13-37
+	tools:targetApi
+		ADDED from [androidx.work:work-runtime:2.10.0] C:\Users\faisa\.gradle\caches\8.9\transforms\3bf06bc4c1bd36b84e10dd92e31d7b44\transformed\work-runtime-2.10.0\AndroidManifest.xml:66:13-32
+	android:directBootAware
+		ADDED from [androidx.work:work-runtime:2.10.0] C:\Users\faisa\.gradle\caches\8.9\transforms\3bf06bc4c1bd36b84e10dd92e31d7b44\transformed\work-runtime-2.10.0\AndroidManifest.xml:63:13-44
+	android:name
+		ADDED from [androidx.work:work-runtime:2.10.0] C:\Users\faisa\.gradle\caches\8.9\transforms\3bf06bc4c1bd36b84e10dd92e31d7b44\transformed\work-runtime-2.10.0\AndroidManifest.xml:62:13-88
+receiver#androidx.work.impl.background.systemalarm.ConstraintProxy$BatteryChargingProxy
+ADDED from [androidx.work:work-runtime:2.10.0] C:\Users\faisa\.gradle\caches\8.9\transforms\3bf06bc4c1bd36b84e10dd92e31d7b44\transformed\work-runtime-2.10.0\AndroidManifest.xml:67:9-77:20
+	android:enabled
+		ADDED from [androidx.work:work-runtime:2.10.0] C:\Users\faisa\.gradle\caches\8.9\transforms\3bf06bc4c1bd36b84e10dd92e31d7b44\transformed\work-runtime-2.10.0\AndroidManifest.xml:70:13-36
+	android:exported
+		ADDED from [androidx.work:work-runtime:2.10.0] C:\Users\faisa\.gradle\caches\8.9\transforms\3bf06bc4c1bd36b84e10dd92e31d7b44\transformed\work-runtime-2.10.0\AndroidManifest.xml:71:13-37
+	tools:targetApi
+		ADDED from [androidx.work:work-runtime:2.10.0] C:\Users\faisa\.gradle\caches\8.9\transforms\3bf06bc4c1bd36b84e10dd92e31d7b44\transformed\work-runtime-2.10.0\AndroidManifest.xml:72:13-32
+	android:directBootAware
+		ADDED from [androidx.work:work-runtime:2.10.0] C:\Users\faisa\.gradle\caches\8.9\transforms\3bf06bc4c1bd36b84e10dd92e31d7b44\transformed\work-runtime-2.10.0\AndroidManifest.xml:69:13-44
+	android:name
+		ADDED from [androidx.work:work-runtime:2.10.0] C:\Users\faisa\.gradle\caches\8.9\transforms\3bf06bc4c1bd36b84e10dd92e31d7b44\transformed\work-runtime-2.10.0\AndroidManifest.xml:68:13-106
+intent-filter#action:name:android.intent.action.ACTION_POWER_CONNECTED+action:name:android.intent.action.ACTION_POWER_DISCONNECTED
+ADDED from [androidx.work:work-runtime:2.10.0] C:\Users\faisa\.gradle\caches\8.9\transforms\3bf06bc4c1bd36b84e10dd92e31d7b44\transformed\work-runtime-2.10.0\AndroidManifest.xml:73:13-76:29
+action#android.intent.action.ACTION_POWER_CONNECTED
+ADDED from [androidx.work:work-runtime:2.10.0] C:\Users\faisa\.gradle\caches\8.9\transforms\3bf06bc4c1bd36b84e10dd92e31d7b44\transformed\work-runtime-2.10.0\AndroidManifest.xml:74:17-87
+	android:name
+		ADDED from [androidx.work:work-runtime:2.10.0] C:\Users\faisa\.gradle\caches\8.9\transforms\3bf06bc4c1bd36b84e10dd92e31d7b44\transformed\work-runtime-2.10.0\AndroidManifest.xml:74:25-84
+action#android.intent.action.ACTION_POWER_DISCONNECTED
+ADDED from [androidx.work:work-runtime:2.10.0] C:\Users\faisa\.gradle\caches\8.9\transforms\3bf06bc4c1bd36b84e10dd92e31d7b44\transformed\work-runtime-2.10.0\AndroidManifest.xml:75:17-90
+	android:name
+		ADDED from [androidx.work:work-runtime:2.10.0] C:\Users\faisa\.gradle\caches\8.9\transforms\3bf06bc4c1bd36b84e10dd92e31d7b44\transformed\work-runtime-2.10.0\AndroidManifest.xml:75:25-87
+receiver#androidx.work.impl.background.systemalarm.ConstraintProxy$BatteryNotLowProxy
+ADDED from [androidx.work:work-runtime:2.10.0] C:\Users\faisa\.gradle\caches\8.9\transforms\3bf06bc4c1bd36b84e10dd92e31d7b44\transformed\work-runtime-2.10.0\AndroidManifest.xml:78:9-88:20
+	android:enabled
+		ADDED from [androidx.work:work-runtime:2.10.0] C:\Users\faisa\.gradle\caches\8.9\transforms\3bf06bc4c1bd36b84e10dd92e31d7b44\transformed\work-runtime-2.10.0\AndroidManifest.xml:81:13-36
+	android:exported
+		ADDED from [androidx.work:work-runtime:2.10.0] C:\Users\faisa\.gradle\caches\8.9\transforms\3bf06bc4c1bd36b84e10dd92e31d7b44\transformed\work-runtime-2.10.0\AndroidManifest.xml:82:13-37
+	tools:targetApi
+		ADDED from [androidx.work:work-runtime:2.10.0] C:\Users\faisa\.gradle\caches\8.9\transforms\3bf06bc4c1bd36b84e10dd92e31d7b44\transformed\work-runtime-2.10.0\AndroidManifest.xml:83:13-32
+	android:directBootAware
+		ADDED from [androidx.work:work-runtime:2.10.0] C:\Users\faisa\.gradle\caches\8.9\transforms\3bf06bc4c1bd36b84e10dd92e31d7b44\transformed\work-runtime-2.10.0\AndroidManifest.xml:80:13-44
+	android:name
+		ADDED from [androidx.work:work-runtime:2.10.0] C:\Users\faisa\.gradle\caches\8.9\transforms\3bf06bc4c1bd36b84e10dd92e31d7b44\transformed\work-runtime-2.10.0\AndroidManifest.xml:79:13-104
+intent-filter#action:name:android.intent.action.BATTERY_LOW+action:name:android.intent.action.BATTERY_OKAY
+ADDED from [androidx.work:work-runtime:2.10.0] C:\Users\faisa\.gradle\caches\8.9\transforms\3bf06bc4c1bd36b84e10dd92e31d7b44\transformed\work-runtime-2.10.0\AndroidManifest.xml:84:13-87:29
+action#android.intent.action.BATTERY_OKAY
+ADDED from [androidx.work:work-runtime:2.10.0] C:\Users\faisa\.gradle\caches\8.9\transforms\3bf06bc4c1bd36b84e10dd92e31d7b44\transformed\work-runtime-2.10.0\AndroidManifest.xml:85:17-77
+	android:name
+		ADDED from [androidx.work:work-runtime:2.10.0] C:\Users\faisa\.gradle\caches\8.9\transforms\3bf06bc4c1bd36b84e10dd92e31d7b44\transformed\work-runtime-2.10.0\AndroidManifest.xml:85:25-74
+action#android.intent.action.BATTERY_LOW
+ADDED from [androidx.work:work-runtime:2.10.0] C:\Users\faisa\.gradle\caches\8.9\transforms\3bf06bc4c1bd36b84e10dd92e31d7b44\transformed\work-runtime-2.10.0\AndroidManifest.xml:86:17-76
+	android:name
+		ADDED from [androidx.work:work-runtime:2.10.0] C:\Users\faisa\.gradle\caches\8.9\transforms\3bf06bc4c1bd36b84e10dd92e31d7b44\transformed\work-runtime-2.10.0\AndroidManifest.xml:86:25-73
+receiver#androidx.work.impl.background.systemalarm.ConstraintProxy$StorageNotLowProxy
+ADDED from [androidx.work:work-runtime:2.10.0] C:\Users\faisa\.gradle\caches\8.9\transforms\3bf06bc4c1bd36b84e10dd92e31d7b44\transformed\work-runtime-2.10.0\AndroidManifest.xml:89:9-99:20
+	android:enabled
+		ADDED from [androidx.work:work-runtime:2.10.0] C:\Users\faisa\.gradle\caches\8.9\transforms\3bf06bc4c1bd36b84e10dd92e31d7b44\transformed\work-runtime-2.10.0\AndroidManifest.xml:92:13-36
+	android:exported
+		ADDED from [androidx.work:work-runtime:2.10.0] C:\Users\faisa\.gradle\caches\8.9\transforms\3bf06bc4c1bd36b84e10dd92e31d7b44\transformed\work-runtime-2.10.0\AndroidManifest.xml:93:13-37
+	tools:targetApi
+		ADDED from [androidx.work:work-runtime:2.10.0] C:\Users\faisa\.gradle\caches\8.9\transforms\3bf06bc4c1bd36b84e10dd92e31d7b44\transformed\work-runtime-2.10.0\AndroidManifest.xml:94:13-32
+	android:directBootAware
+		ADDED from [androidx.work:work-runtime:2.10.0] C:\Users\faisa\.gradle\caches\8.9\transforms\3bf06bc4c1bd36b84e10dd92e31d7b44\transformed\work-runtime-2.10.0\AndroidManifest.xml:91:13-44
+	android:name
+		ADDED from [androidx.work:work-runtime:2.10.0] C:\Users\faisa\.gradle\caches\8.9\transforms\3bf06bc4c1bd36b84e10dd92e31d7b44\transformed\work-runtime-2.10.0\AndroidManifest.xml:90:13-104
+intent-filter#action:name:android.intent.action.DEVICE_STORAGE_LOW+action:name:android.intent.action.DEVICE_STORAGE_OK
+ADDED from [androidx.work:work-runtime:2.10.0] C:\Users\faisa\.gradle\caches\8.9\transforms\3bf06bc4c1bd36b84e10dd92e31d7b44\transformed\work-runtime-2.10.0\AndroidManifest.xml:95:13-98:29
+action#android.intent.action.DEVICE_STORAGE_LOW
+ADDED from [androidx.work:work-runtime:2.10.0] C:\Users\faisa\.gradle\caches\8.9\transforms\3bf06bc4c1bd36b84e10dd92e31d7b44\transformed\work-runtime-2.10.0\AndroidManifest.xml:96:17-83
+	android:name
+		ADDED from [androidx.work:work-runtime:2.10.0] C:\Users\faisa\.gradle\caches\8.9\transforms\3bf06bc4c1bd36b84e10dd92e31d7b44\transformed\work-runtime-2.10.0\AndroidManifest.xml:96:25-80
+action#android.intent.action.DEVICE_STORAGE_OK
+ADDED from [androidx.work:work-runtime:2.10.0] C:\Users\faisa\.gradle\caches\8.9\transforms\3bf06bc4c1bd36b84e10dd92e31d7b44\transformed\work-runtime-2.10.0\AndroidManifest.xml:97:17-82
+	android:name
+		ADDED from [androidx.work:work-runtime:2.10.0] C:\Users\faisa\.gradle\caches\8.9\transforms\3bf06bc4c1bd36b84e10dd92e31d7b44\transformed\work-runtime-2.10.0\AndroidManifest.xml:97:25-79
+receiver#androidx.work.impl.background.systemalarm.ConstraintProxy$NetworkStateProxy
+ADDED from [androidx.work:work-runtime:2.10.0] C:\Users\faisa\.gradle\caches\8.9\transforms\3bf06bc4c1bd36b84e10dd92e31d7b44\transformed\work-runtime-2.10.0\AndroidManifest.xml:100:9-109:20
+	android:enabled
+		ADDED from [androidx.work:work-runtime:2.10.0] C:\Users\faisa\.gradle\caches\8.9\transforms\3bf06bc4c1bd36b84e10dd92e31d7b44\transformed\work-runtime-2.10.0\AndroidManifest.xml:103:13-36
+	android:exported
+		ADDED from [androidx.work:work-runtime:2.10.0] C:\Users\faisa\.gradle\caches\8.9\transforms\3bf06bc4c1bd36b84e10dd92e31d7b44\transformed\work-runtime-2.10.0\AndroidManifest.xml:104:13-37
+	tools:targetApi
+		ADDED from [androidx.work:work-runtime:2.10.0] C:\Users\faisa\.gradle\caches\8.9\transforms\3bf06bc4c1bd36b84e10dd92e31d7b44\transformed\work-runtime-2.10.0\AndroidManifest.xml:105:13-32
+	android:directBootAware
+		ADDED from [androidx.work:work-runtime:2.10.0] C:\Users\faisa\.gradle\caches\8.9\transforms\3bf06bc4c1bd36b84e10dd92e31d7b44\transformed\work-runtime-2.10.0\AndroidManifest.xml:102:13-44
+	android:name
+		ADDED from [androidx.work:work-runtime:2.10.0] C:\Users\faisa\.gradle\caches\8.9\transforms\3bf06bc4c1bd36b84e10dd92e31d7b44\transformed\work-runtime-2.10.0\AndroidManifest.xml:101:13-103
+intent-filter#action:name:android.net.conn.CONNECTIVITY_CHANGE
+ADDED from [androidx.work:work-runtime:2.10.0] C:\Users\faisa\.gradle\caches\8.9\transforms\3bf06bc4c1bd36b84e10dd92e31d7b44\transformed\work-runtime-2.10.0\AndroidManifest.xml:106:13-108:29
+action#android.net.conn.CONNECTIVITY_CHANGE
+ADDED from [androidx.work:work-runtime:2.10.0] C:\Users\faisa\.gradle\caches\8.9\transforms\3bf06bc4c1bd36b84e10dd92e31d7b44\transformed\work-runtime-2.10.0\AndroidManifest.xml:107:17-79
+	android:name
+		ADDED from [androidx.work:work-runtime:2.10.0] C:\Users\faisa\.gradle\caches\8.9\transforms\3bf06bc4c1bd36b84e10dd92e31d7b44\transformed\work-runtime-2.10.0\AndroidManifest.xml:107:25-76
+receiver#androidx.work.impl.background.systemalarm.RescheduleReceiver
+ADDED from [androidx.work:work-runtime:2.10.0] C:\Users\faisa\.gradle\caches\8.9\transforms\3bf06bc4c1bd36b84e10dd92e31d7b44\transformed\work-runtime-2.10.0\AndroidManifest.xml:110:9-121:20
+	android:enabled
+		ADDED from [androidx.work:work-runtime:2.10.0] C:\Users\faisa\.gradle\caches\8.9\transforms\3bf06bc4c1bd36b84e10dd92e31d7b44\transformed\work-runtime-2.10.0\AndroidManifest.xml:113:13-36
+	android:exported
+		ADDED from [androidx.work:work-runtime:2.10.0] C:\Users\faisa\.gradle\caches\8.9\transforms\3bf06bc4c1bd36b84e10dd92e31d7b44\transformed\work-runtime-2.10.0\AndroidManifest.xml:114:13-37
+	tools:targetApi
+		ADDED from [androidx.work:work-runtime:2.10.0] C:\Users\faisa\.gradle\caches\8.9\transforms\3bf06bc4c1bd36b84e10dd92e31d7b44\transformed\work-runtime-2.10.0\AndroidManifest.xml:115:13-32
+	android:directBootAware
+		ADDED from [androidx.work:work-runtime:2.10.0] C:\Users\faisa\.gradle\caches\8.9\transforms\3bf06bc4c1bd36b84e10dd92e31d7b44\transformed\work-runtime-2.10.0\AndroidManifest.xml:112:13-44
+	android:name
+		ADDED from [androidx.work:work-runtime:2.10.0] C:\Users\faisa\.gradle\caches\8.9\transforms\3bf06bc4c1bd36b84e10dd92e31d7b44\transformed\work-runtime-2.10.0\AndroidManifest.xml:111:13-88
+intent-filter#action:name:android.intent.action.BOOT_COMPLETED+action:name:android.intent.action.TIMEZONE_CHANGED+action:name:android.intent.action.TIME_SET
+ADDED from [androidx.work:work-runtime:2.10.0] C:\Users\faisa\.gradle\caches\8.9\transforms\3bf06bc4c1bd36b84e10dd92e31d7b44\transformed\work-runtime-2.10.0\AndroidManifest.xml:116:13-120:29
+action#android.intent.action.BOOT_COMPLETED
+ADDED from [androidx.work:work-runtime:2.10.0] C:\Users\faisa\.gradle\caches\8.9\transforms\3bf06bc4c1bd36b84e10dd92e31d7b44\transformed\work-runtime-2.10.0\AndroidManifest.xml:117:17-79
+	android:name
+		ADDED from [androidx.work:work-runtime:2.10.0] C:\Users\faisa\.gradle\caches\8.9\transforms\3bf06bc4c1bd36b84e10dd92e31d7b44\transformed\work-runtime-2.10.0\AndroidManifest.xml:117:25-76
+action#android.intent.action.TIME_SET
+ADDED from [androidx.work:work-runtime:2.10.0] C:\Users\faisa\.gradle\caches\8.9\transforms\3bf06bc4c1bd36b84e10dd92e31d7b44\transformed\work-runtime-2.10.0\AndroidManifest.xml:118:17-73
+	android:name
+		ADDED from [androidx.work:work-runtime:2.10.0] C:\Users\faisa\.gradle\caches\8.9\transforms\3bf06bc4c1bd36b84e10dd92e31d7b44\transformed\work-runtime-2.10.0\AndroidManifest.xml:118:25-70
+action#android.intent.action.TIMEZONE_CHANGED
+ADDED from [androidx.work:work-runtime:2.10.0] C:\Users\faisa\.gradle\caches\8.9\transforms\3bf06bc4c1bd36b84e10dd92e31d7b44\transformed\work-runtime-2.10.0\AndroidManifest.xml:119:17-81
+	android:name
+		ADDED from [androidx.work:work-runtime:2.10.0] C:\Users\faisa\.gradle\caches\8.9\transforms\3bf06bc4c1bd36b84e10dd92e31d7b44\transformed\work-runtime-2.10.0\AndroidManifest.xml:119:25-78
+receiver#androidx.work.impl.background.systemalarm.ConstraintProxyUpdateReceiver
+ADDED from [androidx.work:work-runtime:2.10.0] C:\Users\faisa\.gradle\caches\8.9\transforms\3bf06bc4c1bd36b84e10dd92e31d7b44\transformed\work-runtime-2.10.0\AndroidManifest.xml:122:9-131:20
+	android:enabled
+		ADDED from [androidx.work:work-runtime:2.10.0] C:\Users\faisa\.gradle\caches\8.9\transforms\3bf06bc4c1bd36b84e10dd92e31d7b44\transformed\work-runtime-2.10.0\AndroidManifest.xml:125:13-72
+	android:exported
+		ADDED from [androidx.work:work-runtime:2.10.0] C:\Users\faisa\.gradle\caches\8.9\transforms\3bf06bc4c1bd36b84e10dd92e31d7b44\transformed\work-runtime-2.10.0\AndroidManifest.xml:126:13-37
+	tools:targetApi
+		ADDED from [androidx.work:work-runtime:2.10.0] C:\Users\faisa\.gradle\caches\8.9\transforms\3bf06bc4c1bd36b84e10dd92e31d7b44\transformed\work-runtime-2.10.0\AndroidManifest.xml:127:13-32
+	android:directBootAware
+		ADDED from [androidx.work:work-runtime:2.10.0] C:\Users\faisa\.gradle\caches\8.9\transforms\3bf06bc4c1bd36b84e10dd92e31d7b44\transformed\work-runtime-2.10.0\AndroidManifest.xml:124:13-44
+	android:name
+		ADDED from [androidx.work:work-runtime:2.10.0] C:\Users\faisa\.gradle\caches\8.9\transforms\3bf06bc4c1bd36b84e10dd92e31d7b44\transformed\work-runtime-2.10.0\AndroidManifest.xml:123:13-99
+intent-filter#action:name:androidx.work.impl.background.systemalarm.UpdateProxies
+ADDED from [androidx.work:work-runtime:2.10.0] C:\Users\faisa\.gradle\caches\8.9\transforms\3bf06bc4c1bd36b84e10dd92e31d7b44\transformed\work-runtime-2.10.0\AndroidManifest.xml:128:13-130:29
+action#androidx.work.impl.background.systemalarm.UpdateProxies
+ADDED from [androidx.work:work-runtime:2.10.0] C:\Users\faisa\.gradle\caches\8.9\transforms\3bf06bc4c1bd36b84e10dd92e31d7b44\transformed\work-runtime-2.10.0\AndroidManifest.xml:129:17-98
+	android:name
+		ADDED from [androidx.work:work-runtime:2.10.0] C:\Users\faisa\.gradle\caches\8.9\transforms\3bf06bc4c1bd36b84e10dd92e31d7b44\transformed\work-runtime-2.10.0\AndroidManifest.xml:129:25-95
+receiver#androidx.work.impl.diagnostics.DiagnosticsReceiver
+ADDED from [androidx.work:work-runtime:2.10.0] C:\Users\faisa\.gradle\caches\8.9\transforms\3bf06bc4c1bd36b84e10dd92e31d7b44\transformed\work-runtime-2.10.0\AndroidManifest.xml:132:9-142:20
+	android:enabled
+		ADDED from [androidx.work:work-runtime:2.10.0] C:\Users\faisa\.gradle\caches\8.9\transforms\3bf06bc4c1bd36b84e10dd92e31d7b44\transformed\work-runtime-2.10.0\AndroidManifest.xml:135:13-35
+	android:exported
+		ADDED from [androidx.work:work-runtime:2.10.0] C:\Users\faisa\.gradle\caches\8.9\transforms\3bf06bc4c1bd36b84e10dd92e31d7b44\transformed\work-runtime-2.10.0\AndroidManifest.xml:136:13-36
+	android:permission
+		ADDED from [androidx.work:work-runtime:2.10.0] C:\Users\faisa\.gradle\caches\8.9\transforms\3bf06bc4c1bd36b84e10dd92e31d7b44\transformed\work-runtime-2.10.0\AndroidManifest.xml:137:13-57
+	tools:targetApi
+		ADDED from [androidx.work:work-runtime:2.10.0] C:\Users\faisa\.gradle\caches\8.9\transforms\3bf06bc4c1bd36b84e10dd92e31d7b44\transformed\work-runtime-2.10.0\AndroidManifest.xml:138:13-32
+	android:directBootAware
+		ADDED from [androidx.work:work-runtime:2.10.0] C:\Users\faisa\.gradle\caches\8.9\transforms\3bf06bc4c1bd36b84e10dd92e31d7b44\transformed\work-runtime-2.10.0\AndroidManifest.xml:134:13-44
+	android:name
+		ADDED from [androidx.work:work-runtime:2.10.0] C:\Users\faisa\.gradle\caches\8.9\transforms\3bf06bc4c1bd36b84e10dd92e31d7b44\transformed\work-runtime-2.10.0\AndroidManifest.xml:133:13-78
+intent-filter#action:name:androidx.work.diagnostics.REQUEST_DIAGNOSTICS
+ADDED from [androidx.work:work-runtime:2.10.0] C:\Users\faisa\.gradle\caches\8.9\transforms\3bf06bc4c1bd36b84e10dd92e31d7b44\transformed\work-runtime-2.10.0\AndroidManifest.xml:139:13-141:29
+action#androidx.work.diagnostics.REQUEST_DIAGNOSTICS
+ADDED from [androidx.work:work-runtime:2.10.0] C:\Users\faisa\.gradle\caches\8.9\transforms\3bf06bc4c1bd36b84e10dd92e31d7b44\transformed\work-runtime-2.10.0\AndroidManifest.xml:140:17-88
+	android:name
+		ADDED from [androidx.work:work-runtime:2.10.0] C:\Users\faisa\.gradle\caches\8.9\transforms\3bf06bc4c1bd36b84e10dd92e31d7b44\transformed\work-runtime-2.10.0\AndroidManifest.xml:140:25-85
+service#androidx.core.widget.RemoteViewsCompatService
+ADDED from [androidx.core:core-remoteviews:1.1.0] C:\Users\faisa\.gradle\caches\8.9\transforms\af0dcc0b59277955ee5a74ea3f695f86\transformed\core-remoteviews-1.1.0\AndroidManifest.xml:24:9-27:63
+	tools:ignore
+		ADDED from [androidx.core:core-remoteviews:1.1.0] C:\Users\faisa\.gradle\caches\8.9\transforms\af0dcc0b59277955ee5a74ea3f695f86\transformed\core-remoteviews-1.1.0\AndroidManifest.xml:27:13-60
+	android:permission
+		ADDED from [androidx.core:core-remoteviews:1.1.0] C:\Users\faisa\.gradle\caches\8.9\transforms\af0dcc0b59277955ee5a74ea3f695f86\transformed\core-remoteviews-1.1.0\AndroidManifest.xml:26:13-69
+	android:name
+		ADDED from [androidx.core:core-remoteviews:1.1.0] C:\Users\faisa\.gradle\caches\8.9\transforms\af0dcc0b59277955ee5a74ea3f695f86\transformed\core-remoteviews-1.1.0\AndroidManifest.xml:25:13-73
+activity#androidx.compose.ui.tooling.PreviewActivity
+ADDED from [androidx.compose.ui:ui-tooling-android:1.7.6] C:\Users\faisa\.gradle\caches\8.9\transforms\6485b74a52cd627da80047c0f66a6b5c\transformed\ui-tooling-release\AndroidManifest.xml:23:9-25:39
+	android:exported
+		ADDED from [androidx.compose.ui:ui-tooling-android:1.7.6] C:\Users\faisa\.gradle\caches\8.9\transforms\6485b74a52cd627da80047c0f66a6b5c\transformed\ui-tooling-release\AndroidManifest.xml:25:13-36
+	android:name
+		ADDED from [androidx.compose.ui:ui-tooling-android:1.7.6] C:\Users\faisa\.gradle\caches\8.9\transforms\6485b74a52cd627da80047c0f66a6b5c\transformed\ui-tooling-release\AndroidManifest.xml:24:13-71
+meta-data#io.github.jan.supabase.gotrue.SupabaseInitializer
+ADDED from [io.github.jan-tennert.supabase:gotrue-kt-android-debug:2.5.4] C:\Users\faisa\.gradle\caches\8.9\transforms\e1dbf98d6c43dcc3ef09d0d4d1f484de\transformed\gotrue-kt-debug\AndroidManifest.xml:14:13-16:52
+	android:value
+		ADDED from [io.github.jan-tennert.supabase:gotrue-kt-android-debug:2.5.4] C:\Users\faisa\.gradle\caches\8.9\transforms\e1dbf98d6c43dcc3ef09d0d4d1f484de\transformed\gotrue-kt-debug\AndroidManifest.xml:16:17-49
+	android:name
+		ADDED from [io.github.jan-tennert.supabase:gotrue-kt-android-debug:2.5.4] C:\Users\faisa\.gradle\caches\8.9\transforms\e1dbf98d6c43dcc3ef09d0d4d1f484de\transformed\gotrue-kt-debug\AndroidManifest.xml:15:17-81
+meta-data#androidx.emoji2.text.EmojiCompatInitializer
+ADDED from [androidx.emoji2:emoji2:1.3.0] C:\Users\faisa\.gradle\caches\8.9\transforms\7b27c514fcd4b73caa0701ca158feb8b\transformed\emoji2-1.3.0\AndroidManifest.xml:29:13-31:52
+	android:value
+		ADDED from [androidx.emoji2:emoji2:1.3.0] C:\Users\faisa\.gradle\caches\8.9\transforms\7b27c514fcd4b73caa0701ca158feb8b\transformed\emoji2-1.3.0\AndroidManifest.xml:31:17-49
+	android:name
+		ADDED from [androidx.emoji2:emoji2:1.3.0] C:\Users\faisa\.gradle\caches\8.9\transforms\7b27c514fcd4b73caa0701ca158feb8b\transformed\emoji2-1.3.0\AndroidManifest.xml:30:17-75
+meta-data#androidx.lifecycle.ProcessLifecycleInitializer
+ADDED from [androidx.lifecycle:lifecycle-process:2.8.7] C:\Users\faisa\.gradle\caches\8.9\transforms\24bb6170ccba83c30df9adbdcccb1ae2\transformed\lifecycle-process-2.8.7\AndroidManifest.xml:29:13-31:52
+	android:value
+		ADDED from [androidx.lifecycle:lifecycle-process:2.8.7] C:\Users\faisa\.gradle\caches\8.9\transforms\24bb6170ccba83c30df9adbdcccb1ae2\transformed\lifecycle-process-2.8.7\AndroidManifest.xml:31:17-49
+	android:name
+		ADDED from [androidx.lifecycle:lifecycle-process:2.8.7] C:\Users\faisa\.gradle\caches\8.9\transforms\24bb6170ccba83c30df9adbdcccb1ae2\transformed\lifecycle-process-2.8.7\AndroidManifest.xml:30:17-78
+permission#${applicationId}.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.15.0] C:\Users\faisa\.gradle\caches\8.9\transforms\453af01b435a16401c32221f0fa4624a\transformed\core-1.15.0\AndroidManifest.xml:22:5-24:47
+	android:protectionLevel
+		ADDED from [androidx.core:core:1.15.0] C:\Users\faisa\.gradle\caches\8.9\transforms\453af01b435a16401c32221f0fa4624a\transformed\core-1.15.0\AndroidManifest.xml:24:9-44
+	android:name
+		ADDED from [androidx.core:core:1.15.0] C:\Users\faisa\.gradle\caches\8.9\transforms\453af01b435a16401c32221f0fa4624a\transformed\core-1.15.0\AndroidManifest.xml:23:9-81
+permission#com.ora.health.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.15.0] C:\Users\faisa\.gradle\caches\8.9\transforms\453af01b435a16401c32221f0fa4624a\transformed\core-1.15.0\AndroidManifest.xml:22:5-24:47
+	android:protectionLevel
+		ADDED from [androidx.core:core:1.15.0] C:\Users\faisa\.gradle\caches\8.9\transforms\453af01b435a16401c32221f0fa4624a\transformed\core-1.15.0\AndroidManifest.xml:24:9-44
+	android:name
+		ADDED from [androidx.core:core:1.15.0] C:\Users\faisa\.gradle\caches\8.9\transforms\453af01b435a16401c32221f0fa4624a\transformed\core-1.15.0\AndroidManifest.xml:23:9-81
+uses-permission#${applicationId}.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.15.0] C:\Users\faisa\.gradle\caches\8.9\transforms\453af01b435a16401c32221f0fa4624a\transformed\core-1.15.0\AndroidManifest.xml:26:5-97
+	android:name
+		ADDED from [androidx.core:core:1.15.0] C:\Users\faisa\.gradle\caches\8.9\transforms\453af01b435a16401c32221f0fa4624a\transformed\core-1.15.0\AndroidManifest.xml:26:22-94
+uses-permission#com.ora.health.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.15.0] C:\Users\faisa\.gradle\caches\8.9\transforms\453af01b435a16401c32221f0fa4624a\transformed\core-1.15.0\AndroidManifest.xml:26:5-97
+	android:name
+		ADDED from [androidx.core:core:1.15.0] C:\Users\faisa\.gradle\caches\8.9\transforms\453af01b435a16401c32221f0fa4624a\transformed\core-1.15.0\AndroidManifest.xml:26:22-94
+service#androidx.room.MultiInstanceInvalidationService
+ADDED from [androidx.room:room-runtime:2.6.1] C:\Users\faisa\.gradle\caches\8.9\transforms\c3af29fe7bba6d9f93c8fa062400d1c7\transformed\room-runtime-2.6.1\AndroidManifest.xml:24:9-28:63
+	android:exported
+		ADDED from [androidx.room:room-runtime:2.6.1] C:\Users\faisa\.gradle\caches\8.9\transforms\c3af29fe7bba6d9f93c8fa062400d1c7\transformed\room-runtime-2.6.1\AndroidManifest.xml:27:13-37
+	tools:ignore
+		ADDED from [androidx.room:room-runtime:2.6.1] C:\Users\faisa\.gradle\caches\8.9\transforms\c3af29fe7bba6d9f93c8fa062400d1c7\transformed\room-runtime-2.6.1\AndroidManifest.xml:28:13-60
+	android:directBootAware
+		ADDED from [androidx.room:room-runtime:2.6.1] C:\Users\faisa\.gradle\caches\8.9\transforms\c3af29fe7bba6d9f93c8fa062400d1c7\transformed\room-runtime-2.6.1\AndroidManifest.xml:26:13-43
+	android:name
+		ADDED from [androidx.room:room-runtime:2.6.1] C:\Users\faisa\.gradle\caches\8.9\transforms\c3af29fe7bba6d9f93c8fa062400d1c7\transformed\room-runtime-2.6.1\AndroidManifest.xml:25:13-74
+meta-data#androidx.profileinstaller.ProfileInstallerInitializer
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\faisa\.gradle\caches\8.9\transforms\4839a20c82caaa1ba3d60275d4985568\transformed\profileinstaller-1.3.1\AndroidManifest.xml:29:13-31:52
+	android:value
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\faisa\.gradle\caches\8.9\transforms\4839a20c82caaa1ba3d60275d4985568\transformed\profileinstaller-1.3.1\AndroidManifest.xml:31:17-49
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\faisa\.gradle\caches\8.9\transforms\4839a20c82caaa1ba3d60275d4985568\transformed\profileinstaller-1.3.1\AndroidManifest.xml:30:17-85
+receiver#androidx.profileinstaller.ProfileInstallReceiver
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\faisa\.gradle\caches\8.9\transforms\4839a20c82caaa1ba3d60275d4985568\transformed\profileinstaller-1.3.1\AndroidManifest.xml:34:9-52:20
+	android:enabled
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\faisa\.gradle\caches\8.9\transforms\4839a20c82caaa1ba3d60275d4985568\transformed\profileinstaller-1.3.1\AndroidManifest.xml:37:13-35
+	android:exported
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\faisa\.gradle\caches\8.9\transforms\4839a20c82caaa1ba3d60275d4985568\transformed\profileinstaller-1.3.1\AndroidManifest.xml:38:13-36
+	android:permission
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\faisa\.gradle\caches\8.9\transforms\4839a20c82caaa1ba3d60275d4985568\transformed\profileinstaller-1.3.1\AndroidManifest.xml:39:13-57
+	android:directBootAware
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\faisa\.gradle\caches\8.9\transforms\4839a20c82caaa1ba3d60275d4985568\transformed\profileinstaller-1.3.1\AndroidManifest.xml:36:13-44
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\faisa\.gradle\caches\8.9\transforms\4839a20c82caaa1ba3d60275d4985568\transformed\profileinstaller-1.3.1\AndroidManifest.xml:35:13-76
+intent-filter#action:name:androidx.profileinstaller.action.INSTALL_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\faisa\.gradle\caches\8.9\transforms\4839a20c82caaa1ba3d60275d4985568\transformed\profileinstaller-1.3.1\AndroidManifest.xml:40:13-42:29
+action#androidx.profileinstaller.action.INSTALL_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\faisa\.gradle\caches\8.9\transforms\4839a20c82caaa1ba3d60275d4985568\transformed\profileinstaller-1.3.1\AndroidManifest.xml:41:17-91
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\faisa\.gradle\caches\8.9\transforms\4839a20c82caaa1ba3d60275d4985568\transformed\profileinstaller-1.3.1\AndroidManifest.xml:41:25-88
+intent-filter#action:name:androidx.profileinstaller.action.SKIP_FILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\faisa\.gradle\caches\8.9\transforms\4839a20c82caaa1ba3d60275d4985568\transformed\profileinstaller-1.3.1\AndroidManifest.xml:43:13-45:29
+action#androidx.profileinstaller.action.SKIP_FILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\faisa\.gradle\caches\8.9\transforms\4839a20c82caaa1ba3d60275d4985568\transformed\profileinstaller-1.3.1\AndroidManifest.xml:44:17-85
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\faisa\.gradle\caches\8.9\transforms\4839a20c82caaa1ba3d60275d4985568\transformed\profileinstaller-1.3.1\AndroidManifest.xml:44:25-82
+intent-filter#action:name:androidx.profileinstaller.action.SAVE_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\faisa\.gradle\caches\8.9\transforms\4839a20c82caaa1ba3d60275d4985568\transformed\profileinstaller-1.3.1\AndroidManifest.xml:46:13-48:29
+action#androidx.profileinstaller.action.SAVE_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\faisa\.gradle\caches\8.9\transforms\4839a20c82caaa1ba3d60275d4985568\transformed\profileinstaller-1.3.1\AndroidManifest.xml:47:17-88
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\faisa\.gradle\caches\8.9\transforms\4839a20c82caaa1ba3d60275d4985568\transformed\profileinstaller-1.3.1\AndroidManifest.xml:47:25-85
+intent-filter#action:name:androidx.profileinstaller.action.BENCHMARK_OPERATION
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\faisa\.gradle\caches\8.9\transforms\4839a20c82caaa1ba3d60275d4985568\transformed\profileinstaller-1.3.1\AndroidManifest.xml:49:13-51:29
+action#androidx.profileinstaller.action.BENCHMARK_OPERATION
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\faisa\.gradle\caches\8.9\transforms\4839a20c82caaa1ba3d60275d4985568\transformed\profileinstaller-1.3.1\AndroidManifest.xml:50:17-95
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\faisa\.gradle\caches\8.9\transforms\4839a20c82caaa1ba3d60275d4985568\transformed\profileinstaller-1.3.1\AndroidManifest.xml:50:25-92
+meta-data#com.russhwolf.settings.SettingsInitializer
+ADDED from [com.russhwolf:multiplatform-settings-no-arg-android-debug:1.1.1] C:\Users\faisa\.gradle\caches\8.9\transforms\3ea604c1a6ba0d419ba7530932de26a0\transformed\multiplatform-settings-no-arg-debug\AndroidManifest.xml:29:13-31:52
+	android:value
+		ADDED from [com.russhwolf:multiplatform-settings-no-arg-android-debug:1.1.1] C:\Users\faisa\.gradle\caches\8.9\transforms\3ea604c1a6ba0d419ba7530932de26a0\transformed\multiplatform-settings-no-arg-debug\AndroidManifest.xml:31:17-49
+	android:name
+		ADDED from [com.russhwolf:multiplatform-settings-no-arg-android-debug:1.1.1] C:\Users\faisa\.gradle\caches\8.9\transforms\3ea604c1a6ba0d419ba7530932de26a0\transformed\multiplatform-settings-no-arg-debug\AndroidManifest.xml:30:17-74

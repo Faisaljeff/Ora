@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Cycle-ring motif — outer arc in deep sage, inner dot in warm terracotta -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Outer ring -->
+    <path
+        android:strokeWidth="7"
+        android:strokeColor="#2F5D54"
+        android:strokeLineCap="round"
+        android:fillColor="#00000000"
+        android:pathData="M54,20 A34,34 0 1,1 53.99,20" />
+
+    <!-- Inner arc (270 degrees) -->
+    <path
+        android:strokeWidth="4.5"
+        android:strokeColor="#4E8377"
+        android:strokeLineCap="round"
+        android:fillColor="#00000000"
+        android:pathData="M54,28 A26,26 0 1,0 80,54" />
+
+    <!-- Today marker dot -->
+    <path
+        android:fillColor="#C97B5A"
+        android:pathData="M80,54 m-5,0 a5,5 0 1,0 10,0 a5,5 0 1,0 -10,0" />
+</vector>

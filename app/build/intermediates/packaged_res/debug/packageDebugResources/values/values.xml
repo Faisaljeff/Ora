@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Ora</string>
+    <string name="widget_description">Your cycle day and phase at a glance.</string>
+    <style name="Theme.Ora" parent="android:Theme.Material.Light.NoActionBar"/>
+</resources>

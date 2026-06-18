@@ -1,0 +1,84 @@
+com.ora.health.app-datastore-core-release-0 C:\Users\faisa\.gradle\caches\8.9\transforms\0059f0bd15e6805f59e5997b558614a2\transformed\datastore-core-release\res
+com.ora.health.app-sqlite-release-1 C:\Users\faisa\.gradle\caches\8.9\transforms\00bd4f8299ec9e72548f32370986ee00\transformed\sqlite-release\res
+com.ora.health.app-navigation-runtime-2.8.5-2 C:\Users\faisa\.gradle\caches\8.9\transforms\0227398eae540d32a680ec3050fe8a46\transformed\navigation-runtime-2.8.5\res
+com.ora.health.app-glance-appwidget-1.1.1-3 C:\Users\faisa\.gradle\caches\8.9\transforms\031b4dc404b609a19cc91116665e68b2\transformed\glance-appwidget-1.1.1\res
+com.ora.health.app-annotation-experimental-1.4.1-4 C:\Users\faisa\.gradle\caches\8.9\transforms\07586a85fda10c4ed481ebd9544b5764\transformed\annotation-experimental-1.4.1\res
+com.ora.health.app-lifecycle-runtime-release-5 C:\Users\faisa\.gradle\caches\8.9\transforms\1264ea342e41a1c26882b07e3e0cec8e\transformed\lifecycle-runtime-release\res
+com.ora.health.app-lifecycle-viewmodel-compose-release-6 C:\Users\faisa\.gradle\caches\8.9\transforms\12c192c2e2a25015dba1852021079cae\transformed\lifecycle-viewmodel-compose-release\res
+com.ora.health.app-sqlite-framework-release-7 C:\Users\faisa\.gradle\caches\8.9\transforms\1574e8779ef97ac697978e5a129c4ee4\transformed\sqlite-framework-release\res
+com.ora.health.app-savedstate-1.2.1-8 C:\Users\faisa\.gradle\caches\8.9\transforms\18aacfc3b388ebecba7124350bcf41d5\transformed\savedstate-1.2.1\res
+com.ora.health.app-ui-geometry-release-9 C:\Users\faisa\.gradle\caches\8.9\transforms\23db5a64243d969b7772facfbd4785e6\transformed\ui-geometry-release\res
+com.ora.health.app-lifecycle-process-2.8.7-10 C:\Users\faisa\.gradle\caches\8.9\transforms\24bb6170ccba83c30df9adbdcccb1ae2\transformed\lifecycle-process-2.8.7\res
+com.ora.health.app-core-runtime-2.2.0-11 C:\Users\faisa\.gradle\caches\8.9\transforms\335aab159891b8e6be5670331414502f\transformed\core-runtime-2.2.0\res
+com.ora.health.app-lifecycle-runtime-compose-release-12 C:\Users\faisa\.gradle\caches\8.9\transforms\3565fa88b64ff5b1e3dd73d069725367\transformed\lifecycle-runtime-compose-release\res
+com.ora.health.app-biometric-1.2.0-alpha05-13 C:\Users\faisa\.gradle\caches\8.9\transforms\377f41221eb70db543aeb045a08cf7cb\transformed\biometric-1.2.0-alpha05\res
+com.ora.health.app-navigation-common-2.8.5-14 C:\Users\faisa\.gradle\caches\8.9\transforms\38a64b816bc22ada98bdd9eca4b1a978\transformed\navigation-common-2.8.5\res
+com.ora.health.app-hilt-navigation-compose-1.2.0-15 C:\Users\faisa\.gradle\caches\8.9\transforms\39c8df7bcbb39a02f02e798e378fec4d\transformed\hilt-navigation-compose-1.2.0\res
+com.ora.health.app-work-runtime-2.10.0-16 C:\Users\faisa\.gradle\caches\8.9\transforms\3bf06bc4c1bd36b84e10dd92e31d7b44\transformed\work-runtime-2.10.0\res
+com.ora.health.app-work-runtime-ktx-2.10.0-17 C:\Users\faisa\.gradle\caches\8.9\transforms\3ef9fc28fa348581ac564626d2cc803a\transformed\work-runtime-ktx-2.10.0\res
+com.ora.health.app-room-ktx-2.6.1-18 C:\Users\faisa\.gradle\caches\8.9\transforms\4123dbedf107cb4881c9ac1f8b1eb827\transformed\room-ktx-2.6.1\res
+com.ora.health.app-core-1.15.0-19 C:\Users\faisa\.gradle\caches\8.9\transforms\453af01b435a16401c32221f0fa4624a\transformed\core-1.15.0\res
+com.ora.health.app-profileinstaller-1.3.1-20 C:\Users\faisa\.gradle\caches\8.9\transforms\4839a20c82caaa1ba3d60275d4985568\transformed\profileinstaller-1.3.1\res
+com.ora.health.app-android-database-sqlcipher-4.5.4-21 C:\Users\faisa\.gradle\caches\8.9\transforms\4c13a3819387bc3a7b344958a1314bbb\transformed\android-database-sqlcipher-4.5.4\res
+com.ora.health.app-ui-text-release-22 C:\Users\faisa\.gradle\caches\8.9\transforms\4d577b1853ab2430aaad930cb23da7b9\transformed\ui-text-release\res
+com.ora.health.app-navigation-runtime-ktx-2.8.5-23 C:\Users\faisa\.gradle\caches\8.9\transforms\533dc65c76cd20071b96165c56e2770d\transformed\navigation-runtime-ktx-2.8.5\res
+com.ora.health.app-navigation-compose-2.8.5-24 C:\Users\faisa\.gradle\caches\8.9\transforms\579940790f281e5a49a401f8d0a2de37\transformed\navigation-compose-2.8.5\res
+com.ora.health.app-ui-tooling-release-25 C:\Users\faisa\.gradle\caches\8.9\transforms\6485b74a52cd627da80047c0f66a6b5c\transformed\ui-tooling-release\res
+com.ora.health.app-datastore-release-26 C:\Users\faisa\.gradle\caches\8.9\transforms\6af94c03a3d2c3a1070a057fabd2b84c\transformed\datastore-release\res
+com.ora.health.app-foundation-release-27 C:\Users\faisa\.gradle\caches\8.9\transforms\6c69891fa5f8a7f38e7bd1506e0cacb7\transformed\foundation-release\res
+com.ora.health.app-material-icons-core-release-28 C:\Users\faisa\.gradle\caches\8.9\transforms\6fd6ff937792bd4ec19bfbe6b5a1bec5\transformed\material-icons-core-release\res
+com.ora.health.app-tracing-1.2.0-29 C:\Users\faisa\.gradle\caches\8.9\transforms\705472210e949c5b4f9b53d2834293c9\transformed\tracing-1.2.0\res
+com.ora.health.app-appcompat-1.2.0-30 C:\Users\faisa\.gradle\caches\8.9\transforms\713b78f375fc59d7ddce9d4199535c7b\transformed\appcompat-1.2.0\res
+com.ora.health.app-datastore-preferences-release-31 C:\Users\faisa\.gradle\caches\8.9\transforms\7a1a44d5cdde8a2795c72b3ed610f9c3\transformed\datastore-preferences-release\res
+com.ora.health.app-security-crypto-1.1.0-alpha06-32 C:\Users\faisa\.gradle\caches\8.9\transforms\7a52ddc554e815f8d580a17b52847c46\transformed\security-crypto-1.1.0-alpha06\res
+com.ora.health.app-emoji2-1.3.0-33 C:\Users\faisa\.gradle\caches\8.9\transforms\7b27c514fcd4b73caa0701ca158feb8b\transformed\emoji2-1.3.0\res
+com.ora.health.app-material-icons-extended-release-34 C:\Users\faisa\.gradle\caches\8.9\transforms\808dfaa24efdfcc90fd6d2305f1e6f23\transformed\material-icons-extended-release\res
+com.ora.health.app-graphics-path-1.0.1-35 C:\Users\faisa\.gradle\caches\8.9\transforms\8ab4388d03ed245cd8e1517de80ea358\transformed\graphics-path-1.0.1\res
+com.ora.health.app-activity-compose-1.9.3-36 C:\Users\faisa\.gradle\caches\8.9\transforms\8e53184538ae453a6d1292286122120c\transformed\activity-compose-1.9.3\res
+com.ora.health.app-core-ktx-1.15.0-37 C:\Users\faisa\.gradle\caches\8.9\transforms\8e8dadba0abe6303e7f4994d616f0274\transformed\core-ktx-1.15.0\res
+com.ora.health.app-lifecycle-viewmodel-release-38 C:\Users\faisa\.gradle\caches\8.9\transforms\8f0149ef349a3257131ff1b93704114c\transformed\lifecycle-viewmodel-release\res
+com.ora.health.app-lifecycle-runtime-ktx-release-39 C:\Users\faisa\.gradle\caches\8.9\transforms\90f0292174ae5e23eaa41208c7e9a31a\transformed\lifecycle-runtime-ktx-release\res
+com.ora.health.app-startup-runtime-1.1.1-40 C:\Users\faisa\.gradle\caches\8.9\transforms\92b1b792f703c15deb6658ed26368dc8\transformed\startup-runtime-1.1.1\res
+com.ora.health.app-tracing-ktx-1.2.0-41 C:\Users\faisa\.gradle\caches\8.9\transforms\93ee69d68886d0fa25ad55f58898768c\transformed\tracing-ktx-1.2.0\res
+com.ora.health.app-ui-tooling-data-release-42 C:\Users\faisa\.gradle\caches\8.9\transforms\97d2154e47a8911f60c487209e88a709\transformed\ui-tooling-data-release\res
+com.ora.health.app-material3-release-43 C:\Users\faisa\.gradle\caches\8.9\transforms\999fd708bcb3ab9ae3514e827a6c0e48\transformed\material3-release\res
+com.ora.health.app-material-ripple-release-44 C:\Users\faisa\.gradle\caches\8.9\transforms\a093c52b0395bba09526642bf40635bf\transformed\material-ripple-release\res
+com.ora.health.app-animation-core-release-45 C:\Users\faisa\.gradle\caches\8.9\transforms\a10f040610a14118fb0cb726c2e77073\transformed\animation-core-release\res
+com.ora.health.app-glance-1.1.1-46 C:\Users\faisa\.gradle\caches\8.9\transforms\a1b0541d709de18cc38b4755ad739607\transformed\glance-1.1.1\res
+com.ora.health.app-runtime-saveable-release-47 C:\Users\faisa\.gradle\caches\8.9\transforms\acc1cd522d44f5927d70255acb011897\transformed\runtime-saveable-release\res
+com.ora.health.app-core-remoteviews-1.1.0-48 C:\Users\faisa\.gradle\caches\8.9\transforms\af0dcc0b59277955ee5a74ea3f695f86\transformed\core-remoteviews-1.1.0\res
+com.ora.health.app-ui-release-49 C:\Users\faisa\.gradle\caches\8.9\transforms\bc77b365bd9914e0a3bcd104cb77b817\transformed\ui-release\res
+com.ora.health.app-ui-util-release-50 C:\Users\faisa\.gradle\caches\8.9\transforms\bdad5014595c4424691500c77a309033\transformed\ui-util-release\res
+com.ora.health.app-animation-release-51 C:\Users\faisa\.gradle\caches\8.9\transforms\bf971ac638d720955f019d17d6956102\transformed\animation-release\res
+com.ora.health.app-lifecycle-viewmodel-savedstate-2.8.7-52 C:\Users\faisa\.gradle\caches\8.9\transforms\c046c0d2ed472df14d01c86385fa8fb0\transformed\lifecycle-viewmodel-savedstate-2.8.7\res
+com.ora.health.app-material-release-53 C:\Users\faisa\.gradle\caches\8.9\transforms\c0f94ca9c97ddd0b610dd6e3496ab22d\transformed\material-release\res
+com.ora.health.app-hilt-work-1.2.0-54 C:\Users\faisa\.gradle\caches\8.9\transforms\c25dbd8bd17d232b18fd549a3f8e1cd7\transformed\hilt-work-1.2.0\res
+com.ora.health.app-room-runtime-2.6.1-55 C:\Users\faisa\.gradle\caches\8.9\transforms\c3af29fe7bba6d9f93c8fa062400d1c7\transformed\room-runtime-2.6.1\res
+com.ora.health.app-runtime-release-56 C:\Users\faisa\.gradle\caches\8.9\transforms\c8e73958bb79695b237528f6be7f2134\transformed\runtime-release\res
+com.ora.health.app-sqlite-ktx-2.5.0-57 C:\Users\faisa\.gradle\caches\8.9\transforms\ca5d2ea2f05e5ec9db236c847e7805e6\transformed\sqlite-ktx-2.5.0\res
+com.ora.health.app-hilt-navigation-1.2.0-58 C:\Users\faisa\.gradle\caches\8.9\transforms\cabc076f9e21ebf20f755a89207c3c0b\transformed\hilt-navigation-1.2.0\res
+com.ora.health.app-fragment-1.5.1-59 C:\Users\faisa\.gradle\caches\8.9\transforms\cccb30c3c692feeb0dded4ee96f84934\transformed\fragment-1.5.1\res
+com.ora.health.app-ui-unit-release-60 C:\Users\faisa\.gradle\caches\8.9\transforms\d8034ac41929f85c572acae81f92b523\transformed\ui-unit-release\res
+com.ora.health.app-lifecycle-service-2.8.7-61 C:\Users\faisa\.gradle\caches\8.9\transforms\d8dce2c3674c11770637029b58c10123\transformed\lifecycle-service-2.8.7\res
+com.ora.health.app-ui-graphics-release-62 C:\Users\faisa\.gradle\caches\8.9\transforms\dbb9877dbee6f767f7e9eced9cd19d08\transformed\ui-graphics-release\res
+com.ora.health.app-savedstate-ktx-1.2.1-63 C:\Users\faisa\.gradle\caches\8.9\transforms\dc9d1c182bd4d4cd96eb35aadd6265e9\transformed\savedstate-ktx-1.2.1\res
+com.ora.health.app-activity-ktx-1.9.3-64 C:\Users\faisa\.gradle\caches\8.9\transforms\de6477f66ccd5aa01c7e87e3e9180fb9\transformed\activity-ktx-1.9.3\res
+com.ora.health.app-browser-1.8.0-65 C:\Users\faisa\.gradle\caches\8.9\transforms\ded1f2260863626ea384645a1b09aa3a\transformed\browser-1.8.0\res
+com.ora.health.app-lifecycle-livedata-core-2.8.7-66 C:\Users\faisa\.gradle\caches\8.9\transforms\e9e4d568893764fa52d2241a77a119c9\transformed\lifecycle-livedata-core-2.8.7\res
+com.ora.health.app-foundation-layout-release-67 C:\Users\faisa\.gradle\caches\8.9\transforms\ed2dde040812a096087eb5a5b2e89a8a\transformed\foundation-layout-release\res
+com.ora.health.app-lifecycle-viewmodel-ktx-2.8.7-68 C:\Users\faisa\.gradle\caches\8.9\transforms\ee055fc20c7f8bf943fa7da167060faf\transformed\lifecycle-viewmodel-ktx-2.8.7\res
+com.ora.health.app-lifecycle-livedata-2.8.7-69 C:\Users\faisa\.gradle\caches\8.9\transforms\ee153eeb3903ff03e183af99c2dd939e\transformed\lifecycle-livedata-2.8.7\res
+com.ora.health.app-ui-tooling-preview-release-70 C:\Users\faisa\.gradle\caches\8.9\transforms\ef29ad48c8e5d06515b6b8adf7eadbd8\transformed\ui-tooling-preview-release\res
+com.ora.health.app-activity-1.9.3-71 C:\Users\faisa\.gradle\caches\8.9\transforms\ef53350ba4ca89d4a8ba7d7297bedf53\transformed\activity-1.9.3\res
+com.ora.health.app-lifecycle-livedata-core-ktx-2.8.7-72 C:\Users\faisa\.gradle\caches\8.9\transforms\f32c51606bbbba497e75f3abbbd87c00\transformed\lifecycle-livedata-core-ktx-2.8.7\res
+com.ora.health.app-navigation-common-ktx-2.8.5-73 C:\Users\faisa\.gradle\caches\8.9\transforms\f5c48e4be7050d4d22113ea546347a9a\transformed\navigation-common-ktx-2.8.5\res
+com.ora.health.app-customview-poolingcontainer-1.0.0-74 C:\Users\faisa\.gradle\caches\8.9\transforms\fa40df80e01688fb060cd607bab8a32a\transformed\customview-poolingcontainer-1.0.0\res
+com.ora.health.app-glance-material3-1.1.1-75 C:\Users\faisa\.gradle\caches\8.9\transforms\faaf45b6477de6bba51c8c360d8d46fc\transformed\glance-material3-1.1.1\res
+com.ora.health.app-appcompat-resources-1.2.0-76 C:\Users\faisa\.gradle\caches\8.9\transforms\ffb82d9f7f205713e11e4f81d4acf8d2\transformed\appcompat-resources-1.2.0\res
+com.ora.health.app-pngs-77 D:\Women's App\Ora\app\build\generated\res\pngs\debug
+com.ora.health.app-resValues-78 D:\Women's App\Ora\app\build\generated\res\resValues\debug
+com.ora.health.app-packageDebugResources-79 D:\Women's App\Ora\app\build\intermediates\incremental\debug\packageDebugResources\merged.dir
+com.ora.health.app-packageDebugResources-80 D:\Women's App\Ora\app\build\intermediates\incremental\debug\packageDebugResources\stripped.dir
+com.ora.health.app-debug-81 D:\Women's App\Ora\app\build\intermediates\merged_res\debug\mergeDebugResources
+com.ora.health.app-debug-82 D:\Women's App\Ora\app\src\debug\res
+com.ora.health.app-main-83 D:\Women's App\Ora\app\src\main\res
